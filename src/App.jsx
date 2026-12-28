@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
@@ -8,10 +8,9 @@ import {
   ExternalLink,
   Eye,
   FolderOpen,
-  Moon,
+  Layers,
   Package,
   Search,
-  Sun,
   Tag,
 } from 'lucide-react';
 import catalog from './data/publicCatalog.json';
@@ -20,23 +19,8 @@ export default function App() {
   const [activeTab, setActiveTab] = useState('programs');
   const [query, setQuery] = useState('');
   const [selectedDomain, setSelectedDomain] = useState('ALL');
+  const [packageFilter, setPackageFilter] = useState('all');
   const [expandedCodes, setExpandedCodes] = useState(() => new Set());
-  const [theme, setTheme] = useState(() => {
-    try {
-      return localStorage.getItem('voxber_theme') || 'light';
-    } catch {
-      return 'light';
-    }
-  });
-
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-    try {
-      localStorage.setItem('voxber_theme', theme);
-    } catch {
-      // ignore storage errors
-    }
-  }, [theme]);
 
   const normalizedQuery = query.trim().toLocaleLowerCase('tr-TR');
 
@@ -50,7 +34,7 @@ export default function App() {
         prog.code,
         prog.name,
         prog.domain,
-        ...prog.sets.map((s) => s.title),
+        ...prog.sets.map((s) => `${s.title} ${s.contentSummary || ''}`),
       ]
         .join(' ')
         .toLocaleLowerCase('tr-TR');
@@ -60,24 +44,20 @@ export default function App() {
 
   const filteredPackages = useMemo(() => {
     const all = catalog.printPackages || [];
-    if (!normalizedQuery) return all;
     return all.filter((pk) => {
+      if (packageFilter === 'alana_gore' && pk.groupType !== 'alana_gore') {
+        return false;
+      }
+      if (packageFilter === 'formata_gore' && pk.groupType === 'alana_gore') {
+        return false;
+      }
+      if (!normalizedQuery) return true;
       const hay = [pk.title, ...(pk.codes || [])]
         .join(' ')
         .toLocaleLowerCase('tr-TR');
       return hay.includes(normalizedQuery);
     });
-  }, [normalizedQuery]);
-
-  const domainPackages = useMemo(
-    () => filteredPackages.filter((p) => p.groupType === 'alana_gore'),
-    [filteredPackages]
-  );
-
-  const formatPackages = useMemo(
-    () => filteredPackages.filter((p) => p.groupType !== 'alana_gore'),
-    [filteredPackages]
-  );
+  }, [normalizedQuery, packageFilter]);
 
   const toggleProgram = (code) => {
     setExpandedCodes((prev) => {
@@ -96,427 +76,462 @@ export default function App() {
     setExpandedCodes(new Set());
   };
 
+  const selectDomainAndShowPrograms = (domainName) => {
+    setSelectedDomain(domainName);
+    setActiveTab('programs');
+  };
+
   return (
-    <div className="app-shell">
-      <header className="topbar">
-        <div className="topbar-inner">
-          <div className="brand">
-            <div className="brand-mark" aria-hidden="true">
-              <Compass size={22} />
+    <div className="hig-shell">
+      {/* macOS-style Glass Sidebar (>= 900px) */}
+      <aside className="hig-sidebar glass-surface" aria-label="Gezinme Menüsü">
+        <div className="hig-sidebar-brand">
+          <div className="hig-brand-icon" aria-hidden="true">
+            <Compass size={18} />
+          </div>
+          <span className="hig-brand-name">{catalog.brand}</span>
+        </div>
+
+        <button
+          type="button"
+          className={`hig-sidebar-row ${activeTab === 'programs' && selectedDomain === 'ALL' ? 'active' : ''}`}
+          aria-current={activeTab === 'programs' && selectedDomain === 'ALL' ? 'page' : undefined}
+          onClick={() => selectDomainAndShowPrograms('ALL')}
+        >
+          <span className="hig-sidebar-row-left">
+            <BookOpen size={18} aria-hidden="true" />
+            <span>Program Setleri</span>
+          </span>
+          <span className="hig-sidebar-count">{catalog.summary.setCount}</span>
+        </button>
+
+        <button
+          type="button"
+          className={`hig-sidebar-row ${activeTab === 'packages' ? 'active' : ''}`}
+          aria-current={activeTab === 'packages' ? 'page' : undefined}
+          onClick={() => setActiveTab('packages')}
+        >
+          <span className="hig-sidebar-row-left">
+            <Package size={18} aria-hidden="true" />
+            <span>Toplu Baskı</span>
+          </span>
+          <span className="hig-sidebar-count">{catalog.summary.packageCount}</span>
+        </button>
+
+        <div className="hig-sidebar-section">Beceri Alanları</div>
+        {catalog.domains.map((dom) => {
+          const isCurrent = activeTab === 'programs' && selectedDomain === dom.name;
+          return (
+            <button
+              key={dom.name}
+              type="button"
+              className={`hig-sidebar-row ${isCurrent ? 'active' : ''}`}
+              aria-current={isCurrent ? 'page' : undefined}
+              onClick={() => selectDomainAndShowPrograms(dom.name)}
+              title={dom.name}
+            >
+              <span className="hig-sidebar-row-left">
+                <Layers size={16} aria-hidden="true" />
+                <span>{dom.name}</span>
+              </span>
+              <span className="hig-sidebar-count">{dom.programCount}</span>
+            </button>
+          );
+        })}
+      </aside>
+
+      <div className="hig-main">
+        {/* Sticky Glass Toolbar */}
+        <header className="hig-toolbar glass-surface">
+          <div className="hig-brand">
+            <div className="hig-brand-icon" aria-hidden="true">
+              <Compass size={18} />
             </div>
-            <div>
-              <h1 className="brand-title">{catalog.brand}</h1>
-              <p className="brand-sub">Özel Eğitim Materyal &amp; Baskı Arşivi</p>
-            </div>
+            <span className="hig-brand-name">{catalog.brand}</span>
           </div>
 
-          <div className="topbar-actions">
+          <div className="hig-toolbar-actions">
             <a
-              className="btn btn-primary"
+              className="hig-btn hig-btn-prominent"
               href={catalog.driveFolderUrl}
               target="_blank"
               rel="noreferrer"
             >
-              <FolderOpen size={16} />
+              <FolderOpen size={18} aria-hidden="true" />
               <span>Drive Klasörünü Aç</span>
             </a>
-            <button
-              type="button"
-              className="btn icon-btn"
-              onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
-              title={theme === 'light' ? 'Koyu Tema' : 'Açık Tema'}
-              aria-label={theme === 'light' ? 'Koyu Tema' : 'Açık Tema'}
-            >
-              {theme === 'light' ? <Moon size={17} /> : <Sun size={17} />}
-            </button>
           </div>
-        </div>
-      </header>
+        </header>
 
-      <main className="container">
-        <section className="stats-bar" aria-label="Arşiv Özeti">
-          <div className="stat-card">
-            <div className="stat-value">{catalog.summary.domainCount}</div>
-            <div className="stat-label">Beceri Alanı</div>
-          </div>
-          <div className="stat-card">
-            <div className="stat-value">{catalog.summary.programCount}</div>
-            <div className="stat-label">Program</div>
-          </div>
-          <div className="stat-card">
-            <div className="stat-value">{catalog.summary.setCount}</div>
-            <div className="stat-label">Öğretim Seti (PDF)</div>
-          </div>
-          <div className="stat-card">
-            <div className="stat-value">{catalog.summary.packageCount}</div>
-            <div className="stat-label">Toplu Baskı Paketi</div>
-          </div>
-        </section>
-
-        <section className="controls-card">
-          <div className="tabs-row" role="tablist">
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'programs'}
-              className={`tab-btn ${activeTab === 'programs' ? 'active' : ''}`}
-              onClick={() => setActiveTab('programs')}
-            >
-              <BookOpen size={16} />
-              <span>Programlara Göre Setler ({catalog.summary.setCount})</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'packages'}
-              className={`tab-btn ${activeTab === 'packages' ? 'active' : ''}`}
-              onClick={() => setActiveTab('packages')}
-            >
-              <Package size={16} />
-              <span>
-                Toplu Baskı Paketleri ({catalog.summary.packageCount} + Etiketler)
-              </span>
-            </button>
+        <main className="hig-content">
+          <div className="hig-hero">
+            <h1 className="hig-large-title">
+              {activeTab === 'programs'
+                ? selectedDomain === 'ALL'
+                  ? 'Öğretim Setleri'
+                  : selectedDomain
+                : 'Toplu Baskı Paketleri'}
+            </h1>
+            <p className="hig-subtitle">
+              {catalog.summary.domainCount} beceri alanı ·{' '}
+              {catalog.summary.programCount} program ·{' '}
+              {catalog.summary.setCount} öğretim seti ·{' '}
+              {catalog.summary.packageCount} baskı paketi
+            </p>
           </div>
 
-          <div className="filter-row">
-            <div className="search-box">
-              <Search size={17} />
-              <input
-                type="search"
-                className="input"
-                placeholder="Kod, program adı, beceri alanı veya set ara (ör. İD.010, rakamlar)..."
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-              />
-            </div>
-
-            {activeTab === 'programs' && (
-              <select
-                className="select"
-                aria-label="Beceri Alanı Filtresi"
-                value={selectedDomain}
-                onChange={(e) => setSelectedDomain(e.target.value)}
-              >
-                <option value="ALL">
-                  Tüm Beceri Alanları ({catalog.summary.programCount} program)
-                </option>
-                {catalog.domains.map((dom) => (
-                  <option key={dom.name} value={dom.name}>
-                    {dom.name} ({dom.programCount})
-                  </option>
-                ))}
-              </select>
-            )}
+          <div className="hig-search-wrap">
+            <Search size={18} className="hig-search-icon" aria-hidden="true" />
+            <input
+              type="search"
+              className="hig-field"
+              aria-label="Materyal ara"
+              placeholder="Kod, program, set adı veya içerik ara (ör. Taşıtlar, 0-5, İD.010)..."
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
           </div>
 
           {activeTab === 'programs' && (
-            <div
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                gap: 8,
-                flexWrap: 'wrap',
-                fontSize: '0.84rem',
-                color: 'var(--text-muted)',
-              }}
-            >
-              <span>
-                Gösterilen: <strong>{filteredPrograms.length}</strong> program
-              </span>
-              <div style={{ display: 'flex', gap: 8 }}>
-                <button type="button" className="btn btn-sm" onClick={expandAllVisible}>
-                  Tümünü Aç
-                </button>
-                <button type="button" className="btn btn-sm" onClick={collapseAll}>
-                  Tümünü Kapat
-                </button>
+            <>
+              <div className="hig-mobile-domain-wrap">
+                <select
+                  className="hig-select"
+                  aria-label="Beceri Alanı Seç"
+                  value={selectedDomain}
+                  onChange={(e) => setSelectedDomain(e.target.value)}
+                >
+                  <option value="ALL">
+                    Tüm Beceri Alanları ({catalog.summary.programCount} program)
+                  </option>
+                  {catalog.domains.map((dom) => (
+                    <option key={dom.name} value={dom.name}>
+                      {dom.name} ({dom.programCount})
+                    </option>
+                  ))}
+                </select>
               </div>
-            </div>
-          )}
-        </section>
 
-        {activeTab === 'programs' && (
-          <section className="program-list">
-            {filteredPrograms.length === 0 ? (
-              <div className="stat-card" style={{ textAlign: 'center', padding: 32 }}>
-                Arama kriterine uygun program bulunamadı.
+              <div className="hig-list-header">
+                <span>{filteredPrograms.length} program</span>
+                <div className="hig-list-actions">
+                  <button
+                    type="button"
+                    className="hig-link-btn"
+                    onClick={expandAllVisible}
+                  >
+                    Tümünü Aç
+                  </button>
+                  <button
+                    type="button"
+                    className="hig-link-btn"
+                    onClick={collapseAll}
+                  >
+                    Tümünü Kapat
+                  </button>
+                </div>
               </div>
-            ) : (
-              filteredPrograms.map((prog) => {
-                const isOpen =
-                  expandedCodes.has(prog.code) || Boolean(normalizedQuery);
-                return (
-                  <article key={prog.code} className="program-card">
-                    <button
-                      type="button"
-                      className="program-header"
-                      aria-expanded={isOpen}
-                      onClick={() => toggleProgram(prog.code)}
-                    >
-                      <div className="program-meta">
-                        <div className="badge-row">
-                          <span className="badge badge-code">{prog.code}</span>
-                          <span className="badge">{prog.domain}</span>
-                          {prog.cardSizeCm && (
-                            <span className="badge badge-code">
-                              {prog.cardSizeCm}
-                            </span>
-                          )}
-                        </div>
-                        <h2 className="program-title">{prog.name}</h2>
-                      </div>
 
-                      <div className="program-right">
-                        <span>{prog.sets.length} set</span>
-                        {isOpen ? (
-                          <ChevronDown size={18} />
-                        ) : (
-                          <ChevronRight size={18} />
-                        )}
-                      </div>
-                    </button>
+              {filteredPrograms.length === 0 ? (
+                <div className="hig-grouped-list" style={{ padding: 24, textAlign: 'center' }}>
+                  <p className="hig-subtitle">
+                    Arama ölçütüne uygun materyal bulunamadı.
+                  </p>
+                </div>
+              ) : (
+                <div className="hig-grouped-list">
+                  {filteredPrograms.map((prog) => {
+                    const isOpen =
+                      expandedCodes.has(prog.code) || Boolean(normalizedQuery);
+                    return (
+                      <section key={prog.code} className="hig-group-item">
+                        <button
+                          type="button"
+                          className="hig-row-btn"
+                          aria-expanded={isOpen}
+                          onClick={() => toggleProgram(prog.code)}
+                        >
+                          <div className="hig-row-main">
+                            <div className="hig-row-kicker">
+                              <span className="hig-code-pill">{prog.code}</span>
+                              <span>{prog.domain}</span>
+                              {prog.cardSizeCm && <span>· {prog.cardSizeCm}</span>}
+                            </div>
+                            <h2 className="hig-row-title">{prog.name}</h2>
+                          </div>
 
-                    {isOpen && (
-                      <div className="program-body">
-                        {prog.sets.length > 0 && (
-                          <div className="sets-grid">
-                            {prog.sets.map((s) => (
-                              <div key={s.id} className="set-card">
-                                {s.thumbUrl && (
+                          <span className="hig-row-trailing">
+                            <span>{prog.sets.length} set</span>
+                            {isOpen ? (
+                              <ChevronDown size={18} className="hig-chevron" aria-hidden="true" />
+                            ) : (
+                              <ChevronRight size={18} className="hig-chevron" aria-hidden="true" />
+                            )}
+                          </span>
+                        </button>
+
+                        {isOpen && (
+                          <div className="hig-program-panel">
+                            {prog.sets.length > 0 && (
+                              <div className="hig-sets-grid">
+                                {prog.sets.map((s) => (
+                                  <article key={s.id} className="hig-card">
+                                    {s.thumbUrl && (
+                                      <a
+                                        className="hig-thumb"
+                                        href={s.previewUrl}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        aria-label={`${s.title} önizle`}
+                                      >
+                                        <img
+                                          src={s.thumbUrl}
+                                          alt={s.title}
+                                          loading="lazy"
+                                        />
+                                      </a>
+                                    )}
+                                    <div className="hig-card-body">
+                                      <h3 className="hig-card-title">{s.title}</h3>
+                                      {s.contentSummary && (
+                                        <p className="hig-card-summary">
+                                          {s.contentSummary}
+                                        </p>
+                                      )}
+                                      <div className="hig-card-meta">
+                                        {s.sizeMb} MB · PDF
+                                      </div>
+                                      <div className="hig-card-actions">
+                                        <a
+                                          className="hig-btn hig-btn-tinted"
+                                          href={s.previewUrl}
+                                          target="_blank"
+                                          rel="noreferrer"
+                                        >
+                                          <Eye size={16} aria-hidden="true" />
+                                          <span>Önizle</span>
+                                        </a>
+                                        <a
+                                          className="hig-btn hig-btn-plain"
+                                          href={s.downloadUrl}
+                                          target="_blank"
+                                          rel="noreferrer"
+                                        >
+                                          <Download size={16} aria-hidden="true" />
+                                          <span>İndir</span>
+                                        </a>
+                                      </div>
+                                    </div>
+                                  </article>
+                                ))}
+                              </div>
+                            )}
+
+                            {prog.externalLinks?.length > 0 && (
+                              <div className="hig-ext-strip">
+                                <span className="hig-ext-label">
+                                  Harici Kaynak (sobe.org.tr):
+                                </span>
+                                {prog.externalLinks.map((ext) => (
                                   <a
-                                    className="thumb-link"
-                                    href={s.previewUrl}
+                                    key={ext.url}
+                                    className="hig-ext-link"
+                                    href={ext.url}
                                     target="_blank"
                                     rel="noreferrer"
-                                    title={`${s.title} önizle`}
                                   >
-                                    <img
-                                      src={s.thumbUrl}
-                                      alt={s.title}
-                                      loading="lazy"
-                                    />
+                                    <ExternalLink size={12} aria-hidden="true" />
+                                    <span>{ext.title}</span>
                                   </a>
-                                )}
-                                <div className="set-info">
-                                  <div className="set-title">{s.title}</div>
-                                  <div className="set-sub">
-                                    {s.sizeMb} MB · PDF
-                                  </div>
-                                  <div className="set-actions">
-                                    <a
-                                      className="btn btn-sm btn-primary"
-                                      href={s.previewUrl}
-                                      target="_blank"
-                                      rel="noreferrer"
-                                    >
-                                      <Eye size={14} />
-                                      <span>Önizle</span>
-                                    </a>
-                                    <a
-                                      className="btn btn-sm"
-                                      href={s.downloadUrl}
-                                      target="_blank"
-                                      rel="noreferrer"
-                                    >
-                                      <Download size={14} />
-                                      <span>İndir</span>
-                                    </a>
-                                  </div>
-                                </div>
+                                ))}
                               </div>
-                            ))}
+                            )}
                           </div>
                         )}
+                      </section>
+                    );
+                  })}
+                </div>
+              )}
+            </>
+          )}
 
-                        {prog.externalLinks?.length > 0 && (
-                          <div className="ext-strip">
-                            <span className="ext-label">
-                              Harici Kaynak (sobe.org.tr):
-                            </span>
-                            {prog.externalLinks.map((ext) => (
-                              <a
-                                key={ext.url}
-                                className="ext-pill"
-                                href={ext.url}
-                                target="_blank"
-                                rel="noreferrer"
-                              >
-                                <ExternalLink size={12} />
-                                <span>{ext.title}</span>
-                              </a>
-                            ))}
-                          </div>
-                        )}
-                      </div>
-                    )}
-                  </article>
-                );
-              })
-            )}
-          </section>
-        )}
+          {activeTab === 'packages' && (
+            <>
+              <div
+                className="hig-segmented"
+                role="tablist"
+                aria-label="Paket Türü"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={packageFilter === 'all'}
+                  className={`hig-segment ${packageFilter === 'all' ? 'active' : ''}`}
+                  onClick={() => setPackageFilter('all')}
+                >
+                  Tümü
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={packageFilter === 'alana_gore'}
+                  className={`hig-segment ${packageFilter === 'alana_gore' ? 'active' : ''}`}
+                  onClick={() => setPackageFilter('alana_gore')}
+                >
+                  Alana Göre
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={packageFilter === 'formata_gore'}
+                  className={`hig-segment ${packageFilter === 'formata_gore' ? 'active' : ''}`}
+                  onClick={() => setPackageFilter('formata_gore')}
+                >
+                  Formata Göre
+                </button>
+              </div>
 
-        {activeTab === 'packages' && (
-          <section>
-            {catalog.labelsPdf && (
-              <>
-                <h2 className="pkg-section-title">
-                  <Tag size={16} style={{ verticalAlign: 'text-bottom' }} /> Sınıf
-                  Dolabı &amp; Kutu Etiketleri
-                </h2>
-                <div className="pkg-grid" style={{ marginBottom: 18 }}>
-                  <div className="pkg-card">
-                    {catalog.labelsPdf.thumbUrl && (
-                      <a
-                        className="thumb-link"
-                        href={catalog.labelsPdf.previewUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <img
-                          src={catalog.labelsPdf.thumbUrl}
-                          alt={catalog.labelsPdf.title}
-                          loading="lazy"
-                        />
-                      </a>
-                    )}
-                    <div className="set-info">
-                      <div className="set-title">{catalog.labelsPdf.title}</div>
-                      <div className="set-sub">
-                        {catalog.labelsPdf.totalPages} sayfa ·{' '}
-                        {catalog.labelsPdf.sizeMb} MB
-                      </div>
-                      <div className="set-actions">
+              {catalog.labelsPdf && (
+                <>
+                  <div className="hig-list-header">
+                    <span>
+                      <Tag size={13} style={{ verticalAlign: 'text-bottom' }} aria-hidden="true" />{' '}
+                      Sınıf Dolabı &amp; Kutu Etiketleri
+                    </span>
+                  </div>
+                  <div className="hig-sets-grid" style={{ marginBottom: 20, paddingTop: 0 }}>
+                    <article className="hig-card">
+                      {catalog.labelsPdf.thumbUrl && (
                         <a
-                          className="btn btn-sm btn-primary"
+                          className="hig-thumb"
                           href={catalog.labelsPdf.previewUrl}
                           target="_blank"
                           rel="noreferrer"
+                          aria-label={`${catalog.labelsPdf.title} önizle`}
                         >
-                          <Eye size={14} />
-                          <span>Önizle</span>
-                        </a>
-                        <a
-                          className="btn btn-sm"
-                          href={catalog.labelsPdf.downloadUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          <Download size={14} />
-                          <span>İndir</span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </>
-            )}
-
-            <h2 className="pkg-section-title">
-              Alana Göre Toplu Baskı Paketleri ({domainPackages.length})
-            </h2>
-            <div className="pkg-grid">
-              {domainPackages.map((pk) => (
-                <div key={pk.id} className="pkg-card">
-                  {pk.thumbUrl && (
-                    <a
-                      className="thumb-link"
-                      href={pk.previewUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      <img src={pk.thumbUrl} alt={pk.title} loading="lazy" />
-                    </a>
-                  )}
-                  <div className="set-info">
-                    <div className="set-title">{pk.title}</div>
-                    <div className="set-sub">
-                      {pk.setCount} set · {pk.totalPages} sayfa · {pk.sizeMb} MB
-                    </div>
-                    <div className="set-actions">
-                      <a
-                        className="btn btn-sm btn-primary"
-                        href={pk.previewUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <Eye size={14} />
-                        <span>Önizle</span>
-                      </a>
-                      <a
-                        className="btn btn-sm"
-                        href={pk.downloadUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <Download size={14} />
-                        <span>İndir</span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            {formatPackages.length > 0 && (
-              <>
-                <h2 className="pkg-section-title">
-                  Formata Göre Toplu Baskı Paketleri ({formatPackages.length})
-                </h2>
-                <div className="pkg-grid">
-                  {formatPackages.map((pk) => (
-                    <div key={pk.id} className="pkg-card">
-                      {pk.thumbUrl && (
-                        <a
-                          className="thumb-link"
-                          href={pk.previewUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                        >
-                          <img src={pk.thumbUrl} alt={pk.title} loading="lazy" />
+                          <img
+                            src={catalog.labelsPdf.thumbUrl}
+                            alt={catalog.labelsPdf.title}
+                            loading="lazy"
+                          />
                         </a>
                       )}
-                      <div className="set-info">
-                        <div className="set-title">{pk.title}</div>
-                        <div className="set-sub">
-                          {pk.setCount} set · {pk.totalPages} sayfa · {pk.sizeMb} MB
+                      <div className="hig-card-body">
+                        <h3 className="hig-card-title">{catalog.labelsPdf.title}</h3>
+                        <div className="hig-card-meta">
+                          {catalog.labelsPdf.totalPages} sayfa ·{' '}
+                          {catalog.labelsPdf.sizeMb} MB
                         </div>
-                        <div className="set-actions">
+                        <div className="hig-card-actions">
                           <a
-                            className="btn btn-sm btn-primary"
-                            href={pk.previewUrl}
+                            className="hig-btn hig-btn-tinted"
+                            href={catalog.labelsPdf.previewUrl}
                             target="_blank"
                             rel="noreferrer"
                           >
-                            <Eye size={14} />
+                            <Eye size={16} aria-hidden="true" />
                             <span>Önizle</span>
                           </a>
                           <a
-                            className="btn btn-sm"
-                            href={pk.downloadUrl}
+                            className="hig-btn hig-btn-plain"
+                            href={catalog.labelsPdf.downloadUrl}
                             target="_blank"
                             rel="noreferrer"
                           >
-                            <Download size={14} />
+                            <Download size={16} aria-hidden="true" />
                             <span>İndir</span>
                           </a>
                         </div>
                       </div>
-                    </div>
-                  ))}
-                </div>
-              </>
-            )}
-          </section>
-        )}
-      </main>
+                    </article>
+                  </div>
+                </>
+              )}
 
-      <footer className="footer">
-        Voxber Eğitim Pusulası — Özel Eğitim Materyal Arşivi. Salt-okunur
-        görüntüleme ve indirme amaçlıdır.
-      </footer>
+              <div className="hig-list-header">
+                <span>{filteredPackages.length} baskı paketi</span>
+              </div>
+              <div className="hig-sets-grid" style={{ paddingTop: 0 }}>
+                {filteredPackages.map((pk) => (
+                  <article key={pk.id} className="hig-card">
+                    {pk.thumbUrl && (
+                      <a
+                        className="hig-thumb"
+                        href={pk.previewUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${pk.title} önizle`}
+                      >
+                        <img src={pk.thumbUrl} alt={pk.title} loading="lazy" />
+                      </a>
+                    )}
+                    <div className="hig-card-body">
+                      <h3 className="hig-card-title">{pk.title}</h3>
+                      {pk.codes?.length > 0 && (
+                        <p className="hig-card-summary">
+                          Programlar: {pk.codes.slice(0, 6).join(', ')}
+                          {pk.codes.length > 6 ? ` +${pk.codes.length - 6}` : ''}
+                        </p>
+                      )}
+                      <div className="hig-card-meta">
+                        {pk.setCount} set · {pk.totalPages} sayfa · {pk.sizeMb} MB
+                      </div>
+                      <div className="hig-card-actions">
+                        <a
+                          className="hig-btn hig-btn-tinted"
+                          href={pk.previewUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <Eye size={16} aria-hidden="true" />
+                          <span>Önizle</span>
+                        </a>
+                        <a
+                          className="hig-btn hig-btn-plain"
+                          href={pk.downloadUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <Download size={16} aria-hidden="true" />
+                          <span>İndir</span>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </>
+          )}
+
+          <footer className="hig-footer">
+            Voxber Eğitim Pusulası — Özel Eğitim Materyal Arşivi. Salt-okunur
+            görüntüleme ve indirme amaçlıdır.
+          </footer>
+        </main>
+      </div>
+
+      {/* iOS-style Floating Glass Tab Bar (< 900px) */}
+      <nav className="hig-tabbar glass-surface" aria-label="Ana Sekmeler">
+        <button
+          type="button"
+          className={`hig-tab ${activeTab === 'programs' ? 'active' : ''}`}
+          aria-current={activeTab === 'programs' ? 'page' : undefined}
+          onClick={() => setActiveTab('programs')}
+        >
+          <BookOpen size={20} aria-hidden="true" />
+          <span>Setler</span>
+        </button>
+        <button
+          type="button"
+          className={`hig-tab ${activeTab === 'packages' ? 'active' : ''}`}
+          aria-current={activeTab === 'packages' ? 'page' : undefined}
+          onClick={() => setActiveTab('packages')}
+        >
+          <Package size={20} aria-hidden="true" />
+          <span>Paketler</span>
+        </button>
+      </nav>
     </div>
   );
 }
