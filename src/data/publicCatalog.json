@@ -1,0 +1,4477 @@
+{
+  "brand": "Voxber Eğitim Pusulası",
+  "driveFolderUrl": "https://drive.google.com/drive/folders/1tmG3yikhq9ECUhun3XYgSx4YTpxIcKSC",
+  "summary": {
+    "domainCount": 14,
+    "programCount": 89,
+    "setCount": 245,
+    "packageCount": 28,
+    "externalLinkCount": 71
+  },
+  "domains": [
+    {
+      "name": "Akran Etkileşimi ve Oyun Becerileri",
+      "programCount": 4,
+      "setCount": 4
+    },
+    {
+      "name": "Alıcı Dil Becerileri",
+      "programCount": 10,
+      "setCount": 41
+    },
+    {
+      "name": "Etkinlik Çizelgesi Becerileri",
+      "programCount": 6,
+      "setCount": 6
+    },
+    {
+      "name": "Eşleme Becerileri",
+      "programCount": 7,
+      "setCount": 73
+    },
+    {
+      "name": "Matematik Becerileri",
+      "programCount": 4,
+      "setCount": 15
+    },
+    {
+      "name": "Motor Taklit Becerileri",
+      "programCount": 2,
+      "setCount": 2
+    },
+    {
+      "name": "Sanat ve İnce Motor Becerileri",
+      "programCount": 3,
+      "setCount": 9
+    },
+    {
+      "name": "Serbest Zaman ve Oyun Becerileri",
+      "programCount": 5,
+      "setCount": 9
+    },
+    {
+      "name": "Ses Taklit Becerileri",
+      "programCount": 2,
+      "setCount": 4
+    },
+    {
+      "name": "Sosyal Beceriler",
+      "programCount": 3,
+      "setCount": 5
+    },
+    {
+      "name": "Yazma ve Çizgi Becerileri",
+      "programCount": 1,
+      "setCount": 4
+    },
+    {
+      "name": "Yönerge Takip Becerileri",
+      "programCount": 2,
+      "setCount": 3
+    },
+    {
+      "name": "Özbakım ve Günlük Yaşam Becerileri",
+      "programCount": 7,
+      "setCount": 7
+    },
+    {
+      "name": "İfade Edici Dil Becerileri",
+      "programCount": 33,
+      "setCount": 63
+    }
+  ],
+  "programs": [
+    {
+      "code": "EB.022",
+      "name": "Resim Eşleme",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "6.0x6.0",
+      "sets": [
+        {
+          "id": "EB022_Set01",
+          "title": "Pasta, Motosiklet, Yılan, Makas",
+          "tier": "legacy",
+          "driveId": "1r-l8QxFDC8wluwfln386xhAJ1wl388aX",
+          "driveName": "Voxber_Pilot1_EB022_Resim_Esleme.pdf",
+          "sizeMb": 12.61,
+          "thumbUrl": "./thumbnails/thumb_ee322c5b7f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1r-l8QxFDC8wluwfln386xhAJ1wl388aX/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1r-l8QxFDC8wluwfln386xhAJ1wl388aX"
+        },
+        {
+          "id": "EB022_Set02",
+          "title": "Ağaç, Anne, Araba, Arı",
+          "tier": "legacy",
+          "driveId": "13POastX1BoT9AweWQWb9nsplwkM-04V5",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set02_Agac_Anne_Araba_Ari.pdf",
+          "sizeMb": 5.83,
+          "thumbUrl": "./thumbnails/thumb_373a3388ae.webp",
+          "previewUrl": "https://drive.google.com/file/d/13POastX1BoT9AweWQWb9nsplwkM-04V5/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13POastX1BoT9AweWQWb9nsplwkM-04V5"
+        },
+        {
+          "id": "EB022_Set03",
+          "title": "Baba, Balık, Bisiklet, Karınca",
+          "tier": "legacy",
+          "driveId": "15LESD9TreZqKDZSGpqbmYqWxVB-_zv5y",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set03_Baba_Balik_Bisiklet_Karinca.pdf",
+          "sizeMb": 6.01,
+          "thumbUrl": "./thumbnails/thumb_807bcc4c6c.webp",
+          "previewUrl": "https://drive.google.com/file/d/15LESD9TreZqKDZSGpqbmYqWxVB-_zv5y/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=15LESD9TreZqKDZSGpqbmYqWxVB-_zv5y"
+        },
+        {
+          "id": "EB022_Set04",
+          "title": "Karpuz, Köpek, Kuş, Masa",
+          "tier": "legacy",
+          "driveId": "16jsTQL1zlqJs2-B-HPpj7b8GvqxHQ6ci",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set04_Karpuz_Kopek_Kus_Masa.pdf",
+          "sizeMb": 6.13,
+          "thumbUrl": "./thumbnails/thumb_fe22c8fcd4.webp",
+          "previewUrl": "https://drive.google.com/file/d/16jsTQL1zlqJs2-B-HPpj7b8GvqxHQ6ci/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16jsTQL1zlqJs2-B-HPpj7b8GvqxHQ6ci"
+        },
+        {
+          "id": "EB022_Set05",
+          "title": "Motor, Tavşan, Tavuk, Top",
+          "tier": "legacy",
+          "driveId": "1LhkkQvibIj3QBJZaMoO8wFXQwq4nmicJ",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set05_Motor_Tavsan_Tavuk_Top.pdf",
+          "sizeMb": 3.74,
+          "thumbUrl": "./thumbnails/thumb_b56144ff3c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LhkkQvibIj3QBJZaMoO8wFXQwq4nmicJ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LhkkQvibIj3QBJZaMoO8wFXQwq4nmicJ"
+        },
+        {
+          "id": "EB022_Set06",
+          "title": "Üzüm, Çorap, Dinazor, İnek",
+          "tier": "legacy",
+          "driveId": "1JJsbfDoV3rk6-apsoGqGCZe21GJ-FDe_",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set06_Uzum_Corap_Dinazor_Inek.pdf",
+          "sizeMb": 3.98,
+          "thumbUrl": "./thumbnails/thumb_79fb776646.webp",
+          "previewUrl": "https://drive.google.com/file/d/1JJsbfDoV3rk6-apsoGqGCZe21GJ-FDe_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1JJsbfDoV3rk6-apsoGqGCZe21GJ-FDe_"
+        },
+        {
+          "id": "EB022_Set07",
+          "title": "Koyun, Ayakkabı, Biber, Bıçak",
+          "tier": "legacy",
+          "driveId": "1xmcnkDJWsiwKyRZP8iB6qQFfD-XfCwS_",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set07_Koyun_Ayakkabi_Biber_Bicak.pdf",
+          "sizeMb": 3.14,
+          "thumbUrl": "./thumbnails/thumb_c4d0d4c52b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1xmcnkDJWsiwKyRZP8iB6qQFfD-XfCwS_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xmcnkDJWsiwKyRZP8iB6qQFfD-XfCwS_"
+        },
+        {
+          "id": "EB022_Set08",
+          "title": "Domates, Kiraz, Mandalina, Maymun",
+          "tier": "legacy",
+          "driveId": "1PqnTZesAou_y9Jk6G5eljx_D4B56l060",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set08_Domates_Kiraz_Mandalina_Maymun.pdf",
+          "sizeMb": 3.26,
+          "thumbUrl": "./thumbnails/thumb_3bb72b939a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1PqnTZesAou_y9Jk6G5eljx_D4B56l060/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1PqnTZesAou_y9Jk6G5eljx_D4B56l060"
+        },
+        {
+          "id": "EB022_Set09",
+          "title": "Ördek, Salatalık, Tabak, Açacak",
+          "tier": "legacy",
+          "driveId": "1HRCZks5-kpu0au-Wju-SkoHVHNeN9sO-",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set09_Ordek_Salatalik_Tabak_Acacak.pdf",
+          "sizeMb": 3.32,
+          "thumbUrl": "./thumbnails/thumb_665c837cb1.webp",
+          "previewUrl": "https://drive.google.com/file/d/1HRCZks5-kpu0au-Wju-SkoHVHNeN9sO-/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1HRCZks5-kpu0au-Wju-SkoHVHNeN9sO-"
+        },
+        {
+          "id": "EB022_Set10",
+          "title": "Ağız, Elma, Ambulans, Ananas",
+          "tier": "legacy",
+          "driveId": "1v01ZjBvSMnWn-LQitsJ62BpgSF0LGywF",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set10_Agiz_Elma_Ambulans_Ananas.pdf",
+          "sizeMb": 3.66,
+          "thumbUrl": "./thumbnails/thumb_77619973c0.webp",
+          "previewUrl": "https://drive.google.com/file/d/1v01ZjBvSMnWn-LQitsJ62BpgSF0LGywF/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1v01ZjBvSMnWn-LQitsJ62BpgSF0LGywF"
+        },
+        {
+          "id": "EB022_Set11",
+          "title": "Artı, Atkı, Ayak, Ayakkabı",
+          "tier": "legacy",
+          "driveId": "1x-K8LEtjKWzQSbbDo5ggZWa4pF12JRca",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set11_Arti_Atki_Ayak_Ayakkabi.pdf",
+          "sizeMb": 3.27,
+          "thumbUrl": "./thumbnails/thumb_14f6e4498d.webp",
+          "previewUrl": "https://drive.google.com/file/d/1x-K8LEtjKWzQSbbDo5ggZWa4pF12JRca/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1x-K8LEtjKWzQSbbDo5ggZWa4pF12JRca"
+        },
+        {
+          "id": "EB022_Set12",
+          "title": "Ayı, Ayıcık, Ayran, Ayva",
+          "tier": "legacy",
+          "driveId": "1Av1PguryqPbAeH7n-RRLGmTyqo6zBOp_",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set12_Ayi_Ayicik_Ayran_Ayva.pdf",
+          "sizeMb": 4.91,
+          "thumbUrl": "./thumbnails/thumb_cc688357f8.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Av1PguryqPbAeH7n-RRLGmTyqo6zBOp_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Av1PguryqPbAeH7n-RRLGmTyqo6zBOp_"
+        },
+        {
+          "id": "EB022_Set13",
+          "title": "Bal, Balina, Balık kraker, Balon",
+          "tier": "legacy",
+          "driveId": "1DSbeSVePDE6CYh7rsntFpqrTj_g0tzm4",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set13_Bal_Balina_Balik_kraker_Balon.pdf",
+          "sizeMb": 2.8,
+          "thumbUrl": "./thumbnails/thumb_69be9a8d52.webp",
+          "previewUrl": "https://drive.google.com/file/d/1DSbeSVePDE6CYh7rsntFpqrTj_g0tzm4/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1DSbeSVePDE6CYh7rsntFpqrTj_g0tzm4"
+        },
+        {
+          "id": "EB022_Set14",
+          "title": "Balon balığı, Baloncuk, Bardak, Baş",
+          "tier": "legacy",
+          "driveId": "16KqsbwGq451aG6CG-2A0McfsbOjKlZsC",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set14_Balon_baligi_Baloncuk_Bardak_Bas.pdf",
+          "sizeMb": 3.62,
+          "thumbUrl": "./thumbnails/thumb_61a247d5ca.webp",
+          "previewUrl": "https://drive.google.com/file/d/16KqsbwGq451aG6CG-2A0McfsbOjKlZsC/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16KqsbwGq451aG6CG-2A0McfsbOjKlZsC"
+        },
+        {
+          "id": "EB022_Set15",
+          "title": "Bayrak, Bebek, Bebek arabası, Biberon",
+          "tier": "legacy",
+          "driveId": "1CpVTd18O4V7kp-7CPMvPrM4f7BJsx4HY",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set15_Bayrak_Bebek_Bebek_arabasi_Biberon.pdf",
+          "sizeMb": 3.15,
+          "thumbUrl": "./thumbnails/thumb_eff20c909b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1CpVTd18O4V7kp-7CPMvPrM4f7BJsx4HY/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1CpVTd18O4V7kp-7CPMvPrM4f7BJsx4HY"
+        },
+        {
+          "id": "EB022_Set16",
+          "title": "Bilgisayar, Bir çocuk, Armut, Kavun",
+          "tier": "legacy",
+          "driveId": "19apTtzYYtrmxQaHdn3Gp_Q-JCvS8Wiga",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set16_Bilgisayar_Bir_cocuk_Armut_Kavun.pdf",
+          "sizeMb": 3.17,
+          "thumbUrl": "./thumbnails/thumb_12ecb9295b.webp",
+          "previewUrl": "https://drive.google.com/file/d/19apTtzYYtrmxQaHdn3Gp_Q-JCvS8Wiga/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19apTtzYYtrmxQaHdn3Gp_Q-JCvS8Wiga"
+        },
+        {
+          "id": "EB022_Set17",
+          "title": "Bisküvi, Bavul, Boğa, Bonibon",
+          "tier": "legacy",
+          "driveId": "1bMeQ6uLLbfj54HLLJ0IQMwYl0xOSNsXJ",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set17_Biskuvi_Bavul_Boga_Bonibon.pdf",
+          "sizeMb": 3.65,
+          "thumbUrl": "./thumbnails/thumb_5f24a432fc.webp",
+          "previewUrl": "https://drive.google.com/file/d/1bMeQ6uLLbfj54HLLJ0IQMwYl0xOSNsXJ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1bMeQ6uLLbfj54HLLJ0IQMwYl0xOSNsXJ"
+        },
+        {
+          "id": "EB022_Set18",
+          "title": "Bowling oyunu, Boya, Baykuş, Bulut",
+          "tier": "legacy",
+          "driveId": "1h3kRJLs7N2oJlyO4jSbpGMECV-DwtGL3",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set18_Bowling_oyunu_Boya_Baykus_Bulut.pdf",
+          "sizeMb": 2.75,
+          "thumbUrl": "./thumbnails/thumb_9f1658afc2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1h3kRJLs7N2oJlyO4jSbpGMECV-DwtGL3/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1h3kRJLs7N2oJlyO4jSbpGMECV-DwtGL3"
+        },
+        {
+          "id": "EB022_Set19",
+          "title": "Burun, Buzdolabı, Çamaşır makinesi, Çanta",
+          "tier": "legacy",
+          "driveId": "1ef4w2aMJLc82-oEI9QfDk7eCo66uZaU5",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set19_Burun_Buzdolabi_Camasir_makinesi_Canta.pdf",
+          "sizeMb": 3.25,
+          "thumbUrl": "./thumbnails/thumb_f601446cf7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ef4w2aMJLc82-oEI9QfDk7eCo66uZaU5/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ef4w2aMJLc82-oEI9QfDk7eCo66uZaU5"
+        },
+        {
+          "id": "EB022_Set20",
+          "title": "Ceket, Meyve suyu, Çatal, Kaşık",
+          "tier": "legacy",
+          "driveId": "1FuFV_nKJZc3dVQXkPNUOaqwU6UIElfsF",
+          "driveName": "Voxber_Resim_Esleme_EB022_Set20_Ceket_Meyve_suyu_Catal_Kasik.pdf",
+          "sizeMb": 2.17,
+          "thumbUrl": "./thumbnails/thumb_43a9b77270.webp",
+          "previewUrl": "https://drive.google.com/file/d/1FuFV_nKJZc3dVQXkPNUOaqwU6UIElfsF/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1FuFV_nKJZc3dVQXkPNUOaqwU6UIElfsF"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SIRALI EŞLEME KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/Jr6qgPDt7vsbyg1gpTiRWobWowuDMEbqgZQanbe9.pdf"
+        },
+        {
+          "title": "EŞLEME KARTLARI MATERYALİ",
+          "url": "https://www.sobe.org.tr/storage/files/eLGDnko3lfYKtTN45iUyKFPitvQoGPPS2QM1NzVH.pdf"
+        }
+      ]
+    },
+    {
+      "code": "ADB.042",
+      "name": "Resim Ayırt Etme",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "7.0x7.0",
+      "sets": [
+        {
+          "id": "ADB042_Set01",
+          "title": "Çilek, Koltuk, Ütü, Süzgeç",
+          "tier": "legacy",
+          "driveId": "1bNxggcKSPiiE2Hi00VxctlsDR_-3IqJj",
+          "driveName": "Voxber_Pilot2_ADB042_Resim_Ayirt_Etme.pdf",
+          "sizeMb": 13.49,
+          "thumbUrl": "./thumbnails/thumb_743799a0e7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1bNxggcKSPiiE2Hi00VxctlsDR_-3IqJj/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1bNxggcKSPiiE2Hi00VxctlsDR_-3IqJj"
+        },
+        {
+          "id": "ADB042_Set02",
+          "title": "Çekiç, Çivi, Peçete, Pense",
+          "tier": "legacy",
+          "driveId": "1XZo3Jqr1RcQ3hwaj43F8iw-XuQNGb6Ao",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set02_Cekic_Civi_Pecete_Pense.pdf",
+          "sizeMb": 2.73,
+          "thumbUrl": "./thumbnails/thumb_7c8d04b48e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1XZo3Jqr1RcQ3hwaj43F8iw-XuQNGb6Ao/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1XZo3Jqr1RcQ3hwaj43F8iw-XuQNGb6Ao"
+        },
+        {
+          "id": "ADB042_Set03",
+          "title": "Suluk, Tablet, Tornavida, Abla",
+          "tier": "legacy",
+          "driveId": "1MmXsEeZUYeZ9cngwQHjjRrhg0bgRHWbh",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set03_Suluk_Tablet_Tornavida_Abla.pdf",
+          "sizeMb": 5.06,
+          "thumbUrl": "./thumbnails/thumb_50e224f66a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1MmXsEeZUYeZ9cngwQHjjRrhg0bgRHWbh/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1MmXsEeZUYeZ9cngwQHjjRrhg0bgRHWbh"
+        },
+        {
+          "id": "ADB042_Set04",
+          "title": "Ağlıyor, Airfry, Akvaryum, Alışveriş merkezi",
+          "tier": "legacy",
+          "driveId": "1OASzSOJ9588UhwPZdzLl28f7Gq3pT3LH",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set04_Agliyor_Airfry_Akvaryum_Alisveris_merkezi.pdf",
+          "sizeMb": 9.75,
+          "thumbUrl": "./thumbnails/thumb_56da8c3b33.webp",
+          "previewUrl": "https://drive.google.com/file/d/1OASzSOJ9588UhwPZdzLl28f7Gq3pT3LH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1OASzSOJ9588UhwPZdzLl28f7Gq3pT3LH"
+        },
+        {
+          "id": "ADB042_Set05",
+          "title": "Anneanne, Araba sürüyor, Aşçı, Asker",
+          "tier": "legacy",
+          "driveId": "1IG4sHEC6lt8IMTN6Z-gxnT5a66yB-afW",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set05_Anneanne_Araba_suruyor_Asci_Asker.pdf",
+          "sizeMb": 4.37,
+          "thumbUrl": "./thumbnails/thumb_e431f394af.webp",
+          "previewUrl": "https://drive.google.com/file/d/1IG4sHEC6lt8IMTN6Z-gxnT5a66yB-afW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1IG4sHEC6lt8IMTN6Z-gxnT5a66yB-afW"
+        },
+        {
+          "id": "ADB042_Set06",
+          "title": "Aspiratör, Atlet, Atlı karınca, Otobüs",
+          "tier": "legacy",
+          "driveId": "1LC0gfuDuXb1tgJjpivTiTpH4GV0uwf02",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set06_Aspirator_Atlet_Atli_karinca_Otobus.pdf",
+          "sizeMb": 3.88,
+          "thumbUrl": "./thumbnails/thumb_a69aa4c4ef.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LC0gfuDuXb1tgJjpivTiTpH4GV0uwf02/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LC0gfuDuXb1tgJjpivTiTpH4GV0uwf02"
+        },
+        {
+          "id": "ADB042_Set07",
+          "title": "Avukat, Ayakkabılık, Ayakkabı, Ay dede",
+          "tier": "legacy",
+          "driveId": "1Fk9fkJXYGg-aCj6_pK4YDY57G0OOega-",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set07_Avukat_Ayakkabilik_Ayakkabi_Ay_dede.pdf",
+          "sizeMb": 2.88,
+          "thumbUrl": "./thumbnails/thumb_4f75b293bf.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Fk9fkJXYGg-aCj6_pK4YDY57G0OOega-/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Fk9fkJXYGg-aCj6_pK4YDY57G0OOega-"
+        },
+        {
+          "id": "ADB042_Set08",
+          "title": "Ayıcıklı tişört, Ayna, Bakkal amca, Balon",
+          "tier": "legacy",
+          "driveId": "1LvhIKZbbnXv5-WwHvChey7nJl4FW5_jd",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set08_Ayicikli_tisort_Ayna_Bakkal_amca_Balon.pdf",
+          "sizeMb": 3.14,
+          "thumbUrl": "./thumbnails/thumb_a06945e508.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LvhIKZbbnXv5-WwHvChey7nJl4FW5_jd/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LvhIKZbbnXv5-WwHvChey7nJl4FW5_jd"
+        },
+        {
+          "id": "ADB042_Set09",
+          "title": "Banka, Bant, Basketbol sahası, Battaniye",
+          "tier": "legacy",
+          "driveId": "1qtW--AAVbp5lA9dvglRlBnyUIglaLFhy",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set09_Banka_Bant_Basketbol_sahasi_Battaniye.pdf",
+          "sizeMb": 3.72,
+          "thumbUrl": "./thumbnails/thumb_c7ce4388ff.webp",
+          "previewUrl": "https://drive.google.com/file/d/1qtW--AAVbp5lA9dvglRlBnyUIglaLFhy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1qtW--AAVbp5lA9dvglRlBnyUIglaLFhy"
+        },
+        {
+          "id": "ADB042_Set10",
+          "title": "Benzinlik, Berber, Beslenme çantası, Boncuk",
+          "tier": "legacy",
+          "driveId": "1sQKX-hmhcxt7ZLUs9Z-WZ6Qay8Ti_8FK",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set10_Benzinlik_Berber_Beslenme_cantasi_Boncuk.pdf",
+          "sizeMb": 2.92,
+          "thumbUrl": "./thumbnails/thumb_545300be86.webp",
+          "previewUrl": "https://drive.google.com/file/d/1sQKX-hmhcxt7ZLUs9Z-WZ6Qay8Ti_8FK/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1sQKX-hmhcxt7ZLUs9Z-WZ6Qay8Ti_8FK"
+        },
+        {
+          "id": "ADB042_Set11",
+          "title": "Bonibon, Boru, Boya kalemleri, Brokoli",
+          "tier": "legacy",
+          "driveId": "1pXM7loagA-8yIfk2c0mlP06CGbpOh_Ds",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set11_Bonibon_Boru_Boya_kalemleri_Brokoli.pdf",
+          "sizeMb": 3.48,
+          "thumbUrl": "./thumbnails/thumb_258d4d9be8.webp",
+          "previewUrl": "https://drive.google.com/file/d/1pXM7loagA-8yIfk2c0mlP06CGbpOh_Ds/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1pXM7loagA-8yIfk2c0mlP06CGbpOh_Ds"
+        },
+        {
+          "id": "ADB042_Set12",
+          "title": "Bulaşık makinesi, Buzdolabı, Çamaşır askısı, Çamaşır makinesi",
+          "tier": "legacy",
+          "driveId": "1z-9-mY3VnX-XhheG2aneAhpgHBqdjJvZ",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set12_Bulasik_makinesi_Buzdolabi_Camasir_askisi_Camasir_makinesi.pdf",
+          "sizeMb": 3.62,
+          "thumbUrl": "./thumbnails/thumb_5957ce8fa2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1z-9-mY3VnX-XhheG2aneAhpgHBqdjJvZ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1z-9-mY3VnX-XhheG2aneAhpgHBqdjJvZ"
+        },
+        {
+          "id": "ADB042_Set13",
+          "title": "Çamaşır sepeti, Cami, Çarpışan araba, Çatal",
+          "tier": "legacy",
+          "driveId": "1kjGSwIWXPP6A62A5Nmf824cg4IOuwDMq",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set13_Camasir_sepeti_Cami_Carpisan_araba_Catal.pdf",
+          "sizeMb": 3.37,
+          "thumbUrl": "./thumbnails/thumb_07e1e38ea4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1kjGSwIWXPP6A62A5Nmf824cg4IOuwDMq/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1kjGSwIWXPP6A62A5Nmf824cg4IOuwDMq"
+        },
+        {
+          "id": "ADB042_Set14",
+          "title": "Çay bardağı, Çaydanlık, Çay kaşığı, Çay tabağı",
+          "tier": "legacy",
+          "driveId": "1TwMp0c7gr5csZG0SODIfkhqLWuhX_l1r",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set14_Cay_bardagi_Caydanlik_Cay_kasigi_Cay_tabagi.pdf",
+          "sizeMb": 2.43,
+          "thumbUrl": "./thumbnails/thumb_c339703f09.webp",
+          "previewUrl": "https://drive.google.com/file/d/1TwMp0c7gr5csZG0SODIfkhqLWuhX_l1r/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1TwMp0c7gr5csZG0SODIfkhqLWuhX_l1r"
+        },
+        {
+          "id": "ADB042_Set15",
+          "title": "Ceket, Çekmece, Çerçeve, Cetvel",
+          "tier": "legacy",
+          "driveId": "1gXNIup4Dt1Zfi5whw2F4P4KGXdgWAOer",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set15_Ceket_Cekmece_Cerceve_Cetvel.pdf",
+          "sizeMb": 3.98,
+          "thumbUrl": "./thumbnails/thumb_eab8eec5d4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1gXNIup4Dt1Zfi5whw2F4P4KGXdgWAOer/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1gXNIup4Dt1Zfi5whw2F4P4KGXdgWAOer"
+        },
+        {
+          "id": "ADB042_Set16",
+          "title": "Çiftlik, Çikolata, Çim, Cips",
+          "tier": "legacy",
+          "driveId": "1v7fzFHJruUH--P-ExewVmoAQPZ4wP4Vl",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set16_Ciftlik_Cikolata_Cim_Cips.pdf",
+          "sizeMb": 3.84,
+          "thumbUrl": "./thumbnails/thumb_20c594b53f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1v7fzFHJruUH--P-ExewVmoAQPZ4wP4Vl/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1v7fzFHJruUH--P-ExewVmoAQPZ4wP4Vl"
+        },
+        {
+          "id": "ADB042_Set17",
+          "title": "Civciv, Çim biçme makinesi, Çocuk, Çöl",
+          "tier": "legacy",
+          "driveId": "1n-5kBVFNWNDZHogxGKNwOD1KqLe6bF62",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set17_Civciv_Cim_bicme_makinesi_Cocuk_Col.pdf",
+          "sizeMb": 3.06,
+          "thumbUrl": "./thumbnails/thumb_60929a5fc6.webp",
+          "previewUrl": "https://drive.google.com/file/d/1n-5kBVFNWNDZHogxGKNwOD1KqLe6bF62/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1n-5kBVFNWNDZHogxGKNwOD1KqLe6bF62"
+        },
+        {
+          "id": "ADB042_Set18",
+          "title": "Çöp, Çorba, Çubuk, Dağ",
+          "tier": "legacy",
+          "driveId": "1qbl7S08P_qJKYjCH5zEaGEQuq6zpGdkV",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set18_Cop_Corba_Cubuk_Dag.pdf",
+          "sizeMb": 2.98,
+          "thumbUrl": "./thumbnails/thumb_c0d0cbc710.webp",
+          "previewUrl": "https://drive.google.com/file/d/1qbl7S08P_qJKYjCH5zEaGEQuq6zpGdkV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1qbl7S08P_qJKYjCH5zEaGEQuq6zpGdkV"
+        },
+        {
+          "id": "ADB042_Set19",
+          "title": "Dayı, Dede, Deniz gözlüğü, Deve",
+          "tier": "legacy",
+          "driveId": "1jvuUDM0pXx5WWsjljTCaPTCX8dyG6MJL",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set19_Dayi_Dede_Deniz_gozlugu_Deve.pdf",
+          "sizeMb": 2.93,
+          "thumbUrl": "./thumbnails/thumb_74da2f3bfe.webp",
+          "previewUrl": "https://drive.google.com/file/d/1jvuUDM0pXx5WWsjljTCaPTCX8dyG6MJL/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1jvuUDM0pXx5WWsjljTCaPTCX8dyG6MJL"
+        },
+        {
+          "id": "ADB042_Set20",
+          "title": "Diş, Dişçi, Divan, Dolap",
+          "tier": "legacy",
+          "driveId": "1ZnMAFjvKHEKiJAbry5NBmEWyw1EcfPV5",
+          "driveName": "Voxber_Resim_Ayirt_Etme_ADB042_Set20_Dis_Disci_Divan_Dolap.pdf",
+          "sizeMb": 3.04,
+          "thumbUrl": "./thumbnails/thumb_2c3ca4e7b4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZnMAFjvKHEKiJAbry5NBmEWyw1EcfPV5/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZnMAFjvKHEKiJAbry5NBmEWyw1EcfPV5"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "DUYGULARI TANIMA ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/LSbAIMJ5ACV5nOTKkdPfUsf60OKs9Eiv1AMqtDQX.pdf"
+        },
+        {
+          "title": "YANLIŞ OLANI BUL ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ajDHtTKlmZCyF9YKa5TLvphAUiuOIbX2Q5MlVTBl.pdf"
+        },
+        {
+          "title": "MESLEKLERİ SINIFLANDIRIYORUM",
+          "url": "https://www.sobe.org.tr/storage/files/sKGdlwAutbme5M5OW19nGGhNDJfV377isRXyRHdU.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EB.033",
+      "name": "Sınıflandırma",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "5.0x5.0 + Kolaj",
+      "sets": [
+        {
+          "id": "EB033_Set01",
+          "title": "EB033_Set01",
+          "tier": "legacy",
+          "driveId": "1pyFsPSIXaTGN5NCLMPHRQUNgYQcbbNyN",
+          "driveName": "Voxber_Pilot3_EB033_Siniflandirma_Tasit_Muzik.pdf",
+          "sizeMb": 20.67,
+          "thumbUrl": "./thumbnails/thumb_14a5af56ab.webp",
+          "previewUrl": "https://drive.google.com/file/d/1pyFsPSIXaTGN5NCLMPHRQUNgYQcbbNyN/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1pyFsPSIXaTGN5NCLMPHRQUNgYQcbbNyN"
+        },
+        {
+          "id": "EB033_Set02",
+          "title": "EB033_Set02",
+          "tier": "legacy",
+          "driveId": "1blcXE6gDgg6sGpgs5U5gPecO-bmQf93G",
+          "driveName": "Voxber_Siniflandirma_EB033_Set02_Orman_Hayvanlari_Ciftlik_Hayvanlari.pdf",
+          "sizeMb": 19.25,
+          "thumbUrl": "./thumbnails/thumb_7c058493ba.webp",
+          "previewUrl": "https://drive.google.com/file/d/1blcXE6gDgg6sGpgs5U5gPecO-bmQf93G/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1blcXE6gDgg6sGpgs5U5gPecO-bmQf93G"
+        },
+        {
+          "id": "EB033_Set03",
+          "title": "EB033_Set03",
+          "tier": "legacy",
+          "driveId": "1R4rH9vrfSldGrADV5zK67KHFa_3lGMhm",
+          "driveName": "Voxber_Siniflandirma_EB033_Set03_Kis_Meyveleri_Yaz_Meyveleri.pdf",
+          "sizeMb": 21.08,
+          "thumbUrl": "./thumbnails/thumb_fe32395f86.webp",
+          "previewUrl": "https://drive.google.com/file/d/1R4rH9vrfSldGrADV5zK67KHFa_3lGMhm/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1R4rH9vrfSldGrADV5zK67KHFa_3lGMhm"
+        },
+        {
+          "id": "EB033_Set04",
+          "title": "EB033_Set04",
+          "tier": "legacy",
+          "driveId": "1lrD9lyQWYfcqB-T2oOnek4o1HoA9Iryk",
+          "driveName": "Voxber_Siniflandirma_EB033_Set04_Sebzeler_Firin_Urunleri.pdf",
+          "sizeMb": 17.48,
+          "thumbUrl": "./thumbnails/thumb_1cfdae1b61.webp",
+          "previewUrl": "https://drive.google.com/file/d/1lrD9lyQWYfcqB-T2oOnek4o1HoA9Iryk/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1lrD9lyQWYfcqB-T2oOnek4o1HoA9Iryk"
+        },
+        {
+          "id": "EB033_Set05",
+          "title": "EB033_Set05",
+          "tier": "legacy",
+          "driveId": "10DL2SM29l6S9AIktiBN31ojOsYD24H3l",
+          "driveName": "Voxber_Siniflandirma_EB033_Set05_Marangoz_Aletleri_Okul_Gerecleri.pdf",
+          "sizeMb": 7.41,
+          "thumbUrl": "./thumbnails/thumb_3d39b26d8f.webp",
+          "previewUrl": "https://drive.google.com/file/d/10DL2SM29l6S9AIktiBN31ojOsYD24H3l/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10DL2SM29l6S9AIktiBN31ojOsYD24H3l"
+        },
+        {
+          "id": "EB033_Set06",
+          "title": "EB033_Set06",
+          "tier": "legacy",
+          "driveId": "1afnycZGvBGNrJZqOlKgp68t3xwGJnzLt",
+          "driveName": "Voxber_Siniflandirma_EB033_Set06_Spor_Toplari_Ekipman_Kamp_Esyalari.pdf",
+          "sizeMb": 14.14,
+          "thumbUrl": "./thumbnails/thumb_4bde80ae69.webp",
+          "previewUrl": "https://drive.google.com/file/d/1afnycZGvBGNrJZqOlKgp68t3xwGJnzLt/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1afnycZGvBGNrJZqOlKgp68t3xwGJnzLt"
+        },
+        {
+          "id": "EB033_Set07",
+          "title": "EB033_Set07",
+          "tier": "legacy",
+          "driveId": "1TGgWAUkwJb70RA-87B6vfzU2ThFBxY6m",
+          "driveName": "Voxber_Siniflandirma_EB033_Set07_Mobilyalar_Elektronik_Cihazlar.pdf",
+          "sizeMb": 13.35,
+          "thumbUrl": "./thumbnails/thumb_80232c20de.webp",
+          "previewUrl": "https://drive.google.com/file/d/1TGgWAUkwJb70RA-87B6vfzU2ThFBxY6m/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1TGgWAUkwJb70RA-87B6vfzU2ThFBxY6m"
+        },
+        {
+          "id": "EB033_Set08",
+          "title": "EB033_Set08",
+          "tier": "legacy",
+          "driveId": "10opqeu-NLWJoNtmN9hdgMZMvlbnTkV69",
+          "driveName": "Voxber_Siniflandirma_EB033_Set08_Bocekler_Kuslar.pdf",
+          "sizeMb": 14.18,
+          "thumbUrl": "./thumbnails/thumb_1c3e5e8fad.webp",
+          "previewUrl": "https://drive.google.com/file/d/10opqeu-NLWJoNtmN9hdgMZMvlbnTkV69/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10opqeu-NLWJoNtmN9hdgMZMvlbnTkV69"
+        },
+        {
+          "id": "EB033_Set09",
+          "title": "EB033_Set09",
+          "tier": "legacy",
+          "driveId": "1uzd1sjch8EdhJYmj7_la5hMDt1Lhfk_k",
+          "driveName": "Voxber_Siniflandirma_EB033_Set09_Deniz_Tasitlari_Hava_Tasitlari.pdf",
+          "sizeMb": 11.22,
+          "thumbUrl": "./thumbnails/thumb_6b70a51b3a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1uzd1sjch8EdhJYmj7_la5hMDt1Lhfk_k/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1uzd1sjch8EdhJYmj7_la5hMDt1Lhfk_k"
+        },
+        {
+          "id": "EB033_Set10",
+          "title": "EB033_Set10",
+          "tier": "legacy",
+          "driveId": "17XmPq533x8n8FwhnQ4HWCdVcXK9gwaa4",
+          "driveName": "Voxber_Siniflandirma_EB033_Set10_Ayakkabilar_Aksesuarlar.pdf",
+          "sizeMb": 12.75,
+          "thumbUrl": "./thumbnails/thumb_359266432d.webp",
+          "previewUrl": "https://drive.google.com/file/d/17XmPq533x8n8FwhnQ4HWCdVcXK9gwaa4/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=17XmPq533x8n8FwhnQ4HWCdVcXK9gwaa4"
+        },
+        {
+          "id": "EB033_Set11",
+          "title": "EB033_Set11",
+          "tier": "legacy",
+          "driveId": "1EFijnNrhqOHtxZw8oWqtpVVmXz3vGnfy",
+          "driveName": "Voxber_Siniflandirma_EB033_Set11_Doktor_Malzemeleri_Itfaiye_Malzemeleri.pdf",
+          "sizeMb": 10.46,
+          "thumbUrl": "./thumbnails/thumb_7167780528.webp",
+          "previewUrl": "https://drive.google.com/file/d/1EFijnNrhqOHtxZw8oWqtpVVmXz3vGnfy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1EFijnNrhqOHtxZw8oWqtpVVmXz3vGnfy"
+        },
+        {
+          "id": "EB033_Set12",
+          "title": "EB033_Set12",
+          "tier": "legacy",
+          "driveId": "16EH_z_mXyV4CSPf8Sf8OVQRKVhOd2Iv6",
+          "driveName": "Voxber_Siniflandirma_EB033_Set12_Mutfak_Aletleri_Temizlik_Malzemeleri.pdf",
+          "sizeMb": 10.11,
+          "thumbUrl": "./thumbnails/thumb_7816ee83d4.webp",
+          "previewUrl": "https://drive.google.com/file/d/16EH_z_mXyV4CSPf8Sf8OVQRKVhOd2Iv6/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16EH_z_mXyV4CSPf8Sf8OVQRKVhOd2Iv6"
+        },
+        {
+          "id": "EB033_Set13",
+          "title": "EB033_Set13",
+          "tier": "legacy",
+          "driveId": "1ld3sTUHV-_Tvp2oUtmJ-WmGxUc2UqbUV",
+          "driveName": "Voxber_Siniflandirma_EB033_Set13_Deniz_Canlilari_Surungenler.pdf",
+          "sizeMb": 9.59,
+          "thumbUrl": "./thumbnails/thumb_5bd16b6ed9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ld3sTUHV-_Tvp2oUtmJ-WmGxUc2UqbUV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ld3sTUHV-_Tvp2oUtmJ-WmGxUc2UqbUV"
+        },
+        {
+          "id": "EB033_Set14",
+          "title": "EB033_Set14",
+          "tier": "legacy",
+          "driveId": "1fEwz3KhuuG1z6jiZUCEv3w9n516qH1NK",
+          "driveName": "Voxber_Siniflandirma_EB033_Set14_Cicekler_Agaclar_Yapraklar.pdf",
+          "sizeMb": 16.03,
+          "thumbUrl": "./thumbnails/thumb_ccdc6970d3.webp",
+          "previewUrl": "https://drive.google.com/file/d/1fEwz3KhuuG1z6jiZUCEv3w9n516qH1NK/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1fEwz3KhuuG1z6jiZUCEv3w9n516qH1NK"
+        },
+        {
+          "id": "EB033_Set15",
+          "title": "EB033_Set15",
+          "tier": "legacy",
+          "driveId": "1-Bw9kO_B1Bvd7Wif4fRxH2I1m4Jh845Q",
+          "driveName": "Voxber_Siniflandirma_EB033_Set15_Kahvaltiliklar_Icecekler.pdf",
+          "sizeMb": 13.33,
+          "thumbUrl": "./thumbnails/thumb_bfac0f6b21.webp",
+          "previewUrl": "https://drive.google.com/file/d/1-Bw9kO_B1Bvd7Wif4fRxH2I1m4Jh845Q/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1-Bw9kO_B1Bvd7Wif4fRxH2I1m4Jh845Q"
+        },
+        {
+          "id": "EB033_Set16",
+          "title": "EB033_Set16",
+          "tier": "legacy",
+          "driveId": "1SS2WR6JGmWys9LTpWqvfIH3MeIA2wPc7",
+          "driveName": "Voxber_Siniflandirma_EB033_Set16_Oyuncaklar_Sanat_Malzemeleri.pdf",
+          "sizeMb": 14.78,
+          "thumbUrl": "./thumbnails/thumb_c85d2b4a63.webp",
+          "previewUrl": "https://drive.google.com/file/d/1SS2WR6JGmWys9LTpWqvfIH3MeIA2wPc7/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1SS2WR6JGmWys9LTpWqvfIH3MeIA2wPc7"
+        },
+        {
+          "id": "EB033_Set17",
+          "title": "EB033_Set17",
+          "tier": "legacy",
+          "driveId": "19uKlmGnkVq1N2to3QAqle6QXS7XxPL-i",
+          "driveName": "Voxber_Siniflandirma_EB033_Set17_Takilar_Saat_Zaman.pdf",
+          "sizeMb": 11.88,
+          "thumbUrl": "./thumbnails/thumb_44f4e3f923.webp",
+          "previewUrl": "https://drive.google.com/file/d/19uKlmGnkVq1N2to3QAqle6QXS7XxPL-i/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19uKlmGnkVq1N2to3QAqle6QXS7XxPL-i"
+        },
+        {
+          "id": "EB033_Set18",
+          "title": "EB033_Set18",
+          "tier": "legacy",
+          "driveId": "15ASKtN0-9Utt6k-6UlvurI9v6d5HdQXY",
+          "driveName": "Voxber_Siniflandirma_EB033_Set18_Tatlilar_Kuruyemisler.pdf",
+          "sizeMb": 12.37,
+          "thumbUrl": "./thumbnails/thumb_403347e564.webp",
+          "previewUrl": "https://drive.google.com/file/d/15ASKtN0-9Utt6k-6UlvurI9v6d5HdQXY/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=15ASKtN0-9Utt6k-6UlvurI9v6d5HdQXY"
+        },
+        {
+          "id": "EB033_Set19",
+          "title": "EB033_Set19",
+          "tier": "legacy",
+          "driveId": "1o3ajIw-xHwVsmslNnG-GHzWcpdW8gFp1",
+          "driveName": "Voxber_Siniflandirma_EB033_Set19_Uzay_Gokyuzu_Doga_Olaylari.pdf",
+          "sizeMb": 12.01,
+          "thumbUrl": "./thumbnails/thumb_0b75569f41.webp",
+          "previewUrl": "https://drive.google.com/file/d/1o3ajIw-xHwVsmslNnG-GHzWcpdW8gFp1/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1o3ajIw-xHwVsmslNnG-GHzWcpdW8gFp1"
+        },
+        {
+          "id": "EB033_Set20",
+          "title": "EB033_Set20",
+          "tier": "legacy",
+          "driveId": "1HY9ghzzNkREN9t99m-cn6VKyTLdZec37",
+          "driveName": "Voxber_Siniflandirma_EB033_Set20_Bahce_Esyalari_Bebek_Esyalari.pdf",
+          "sizeMb": 9.92,
+          "thumbUrl": "./thumbnails/thumb_65b8f0aae0.webp",
+          "previewUrl": "https://drive.google.com/file/d/1HY9ghzzNkREN9t99m-cn6VKyTLdZec37/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1HY9ghzzNkREN9t99m-cn6VKyTLdZec37"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SINIFLANDIRMA KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/5UaLauH0kBTWlb7ORzkGZ5NcrkKi7qnpdRkY6LwI.pdf"
+        },
+        {
+          "title": "SEMBOL PANOLARI",
+          "url": "https://www.sobe.org.tr/storage/files/Qyt16PDek0rSlP6153DgMaZDuxQDFMNicdGv1q8C.pdf"
+        },
+        {
+          "title": "SÖZCÜKLERİ YAKALA OYUNU",
+          "url": "https://www.sobe.org.tr/storage/files/bWO8AkSMZJEccMVkKE9N3WjYcbU42HRTknOcf1ah.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EB.008",
+      "name": "İlişki Kurma",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "6.0x6.0",
+      "sets": [
+        {
+          "id": "EB008_Set01",
+          "title": "EB008_Set01",
+          "tier": "legacy",
+          "driveId": "1anjz7UTrafdJXOv__OwkXd2_S2ibBq6L",
+          "driveName": "Voxber_Pilot4_EB008_Iliski_Kurma.pdf",
+          "sizeMb": 15.29,
+          "thumbUrl": "./thumbnails/thumb_a62da4858e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1anjz7UTrafdJXOv__OwkXd2_S2ibBq6L/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1anjz7UTrafdJXOv__OwkXd2_S2ibBq6L"
+        },
+        {
+          "id": "EB008_Set02",
+          "title": "EB008_Set02",
+          "tier": "legacy",
+          "driveId": "1JEAjZz7zZDheEEBb5ScqthE_cwRxVIiY",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set02_Kitap_Ressam_Sincap_Ilac_dolabi.pdf",
+          "sizeMb": 7.89,
+          "thumbUrl": "./thumbnails/thumb_c19e73651e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1JEAjZz7zZDheEEBb5ScqthE_cwRxVIiY/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1JEAjZz7zZDheEEBb5ScqthE_cwRxVIiY"
+        },
+        {
+          "id": "EB008_Set03",
+          "title": "EB008_Set03",
+          "tier": "legacy",
+          "driveId": "1Vw_74cMsUACS6mZaRLPqAGGondUhhV4K",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set03_Basket_topu_Goz_Pencere_Yastik.pdf",
+          "sizeMb": 13.3,
+          "thumbUrl": "./thumbnails/thumb_d4aa5acd70.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Vw_74cMsUACS6mZaRLPqAGGondUhhV4K/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Vw_74cMsUACS6mZaRLPqAGGondUhhV4K"
+        },
+        {
+          "id": "EB008_Set04",
+          "title": "EB008_Set04",
+          "tier": "legacy",
+          "driveId": "1-HlZORmBtBfgCfCCg8i20EIFX13uAwWs",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set04_Dil_Fare_Kar_Kova.pdf",
+          "sizeMb": 6.95,
+          "thumbUrl": "./thumbnails/thumb_25851bad0c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1-HlZORmBtBfgCfCCg8i20EIFX13uAwWs/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1-HlZORmBtBfgCfCCg8i20EIFX13uAwWs"
+        },
+        {
+          "id": "EB008_Set05",
+          "title": "EB008_Set05",
+          "tier": "legacy",
+          "driveId": "1RCbKrieOm3h-04hNXR8IniJnT0OrZV4B",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set05_Kulak_Kurbaga_Televizyon_Tirnak_makasi.pdf",
+          "sizeMb": 6.75,
+          "thumbUrl": "./thumbnails/thumb_fd54c249f7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1RCbKrieOm3h-04hNXR8IniJnT0OrZV4B/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1RCbKrieOm3h-04hNXR8IniJnT0OrZV4B"
+        },
+        {
+          "id": "EB008_Set06",
+          "title": "EB008_Set06",
+          "tier": "legacy",
+          "driveId": "1Zd9PjKgSZOz3TL2fEdwxNYKrdGQcaAOs",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set06_Vilada_Yapistirici_Ampul_Astronot.pdf",
+          "sizeMb": 4.79,
+          "thumbUrl": "./thumbnails/thumb_8a37058be2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Zd9PjKgSZOz3TL2fEdwxNYKrdGQcaAOs/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Zd9PjKgSZOz3TL2fEdwxNYKrdGQcaAOs"
+        },
+        {
+          "id": "EB008_Set07",
+          "title": "EB008_Set07",
+          "tier": "legacy",
+          "driveId": "1uusMQe9Dr9XHOfLjEoTOxL5gcq6Ppq7X",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set07_Bahcivan_Balta_Bornoz_Bulasik_makinesi.pdf",
+          "sizeMb": 7.76,
+          "thumbUrl": "./thumbnails/thumb_6fe8cad1df.webp",
+          "previewUrl": "https://drive.google.com/file/d/1uusMQe9Dr9XHOfLjEoTOxL5gcq6Ppq7X/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1uusMQe9Dr9XHOfLjEoTOxL5gcq6Ppq7X"
+        },
+        {
+          "id": "EB008_Set08",
+          "title": "EB008_Set08",
+          "tier": "legacy",
+          "driveId": "1ym7Nxdgm1FAWSISQMJVpsi-xbb4sUBHI",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set08_Camasir_Camasir_makinesi_Capa_Cuzdan.pdf",
+          "sizeMb": 9.85,
+          "thumbUrl": "./thumbnails/thumb_412c395210.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ym7Nxdgm1FAWSISQMJVpsi-xbb4sUBHI/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ym7Nxdgm1FAWSISQMJVpsi-xbb4sUBHI"
+        },
+        {
+          "id": "EB008_Set09",
+          "title": "EB008_Set09",
+          "tier": "legacy",
+          "driveId": "16NTLG1AY-g1vJorRAe-IKMmqkd7HiAy7",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set09_Deterjan_Doktor_Elektrikli_supurge_El_yikama.pdf",
+          "sizeMb": 6.05,
+          "thumbUrl": "./thumbnails/thumb_380af03e32.webp",
+          "previewUrl": "https://drive.google.com/file/d/16NTLG1AY-g1vJorRAe-IKMmqkd7HiAy7/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16NTLG1AY-g1vJorRAe-IKMmqkd7HiAy7"
+        },
+        {
+          "id": "EB008_Set10",
+          "title": "EB008_Set10",
+          "tier": "legacy",
+          "driveId": "1CTpOetoQCm3M_tMI8uky1XVNeVRR66gW",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set10_Firin_Fotografci_Futbolcu_Gunes.pdf",
+          "sizeMb": 7.3,
+          "thumbUrl": "./thumbnails/thumb_7924795fb7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1CTpOetoQCm3M_tMI8uky1XVNeVRR66gW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1CTpOetoQCm3M_tMI8uky1XVNeVRR66gW"
+        },
+        {
+          "id": "EB008_Set11",
+          "title": "EB008_Set11",
+          "tier": "legacy",
+          "driveId": "1BCQbGQ55rsDz1K263jQYao4yZgn9PKZR",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set11_Hirsiz_Itfaiye_arabasi_Itfaiye_Kafa.pdf",
+          "sizeMb": 6.54,
+          "thumbUrl": "./thumbnails/thumb_fa3ca6d2a9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1BCQbGQ55rsDz1K263jQYao4yZgn9PKZR/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1BCQbGQ55rsDz1K263jQYao4yZgn9PKZR"
+        },
+        {
+          "id": "EB008_Set12",
+          "title": "EB008_Set12",
+          "tier": "legacy",
+          "driveId": "1S72N8U8LWtsJLwSkQfvtLZjhbjAcN16q",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set12_Kase_Keci_Kibrit_Kis.pdf",
+          "sizeMb": 4.92,
+          "thumbUrl": "./thumbnails/thumb_992eb51b70.webp",
+          "previewUrl": "https://drive.google.com/file/d/1S72N8U8LWtsJLwSkQfvtLZjhbjAcN16q/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1S72N8U8LWtsJLwSkQfvtLZjhbjAcN16q"
+        },
+        {
+          "id": "EB008_Set13",
+          "title": "EB008_Set13",
+          "tier": "legacy",
+          "driveId": "1yW6JDGSkwRYHrMTHdypwE3hvDXAAwbJX",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set13_Kuafor_Kunduz_Mantar_Oyun_hamuru.pdf",
+          "sizeMb": 7.06,
+          "thumbUrl": "./thumbnails/thumb_26531df16b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1yW6JDGSkwRYHrMTHdypwE3hvDXAAwbJX/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1yW6JDGSkwRYHrMTHdypwE3hvDXAAwbJX"
+        },
+        {
+          "id": "EB008_Set14",
+          "title": "EB008_Set14",
+          "tier": "legacy",
+          "driveId": "1jNliszz8-9jEn-z2A1bchjKSJL3yxIVJ",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set14_Panda_Park_Penguen_Posta.pdf",
+          "sizeMb": 7.86,
+          "thumbUrl": "./thumbnails/thumb_5f41745c6a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1jNliszz8-9jEn-z2A1bchjKSJL3yxIVJ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1jNliszz8-9jEn-z2A1bchjKSJL3yxIVJ"
+        },
+        {
+          "id": "EB008_Set15",
+          "title": "EB008_Set15",
+          "tier": "legacy",
+          "driveId": "1p68SXKXW7mGNLSzJoLwi8G8MMGcTO_bZ",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set15_Ruj_Ruzgar_Sandalye_Sulu_boya.pdf",
+          "sizeMb": 5.69,
+          "thumbUrl": "./thumbnails/thumb_fa15cf6f87.webp",
+          "previewUrl": "https://drive.google.com/file/d/1p68SXKXW7mGNLSzJoLwi8G8MMGcTO_bZ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1p68SXKXW7mGNLSzJoLwi8G8MMGcTO_bZ"
+        },
+        {
+          "id": "EB008_Set16",
+          "title": "EB008_Set16",
+          "tier": "legacy",
+          "driveId": "1Cq79FnrvV_mufXBvZ572qyNjQlolkmDG",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set16_Surahi_Tamirci_Toka_Pasta.pdf",
+          "sizeMb": 5.36,
+          "thumbUrl": "./thumbnails/thumb_2f7b78d8c4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Cq79FnrvV_mufXBvZ572qyNjQlolkmDG/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Cq79FnrvV_mufXBvZ572qyNjQlolkmDG"
+        },
+        {
+          "id": "EB008_Set17",
+          "title": "EB008_Set17",
+          "tier": "legacy",
+          "driveId": "1xQ5dX6RW6YF5b-Y3wlz9N3_UWb8f9iBn",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set17_Traktor_Trambolin_Yunus_baligi_Avize.pdf",
+          "sizeMb": 7.89,
+          "thumbUrl": "./thumbnails/thumb_dd05b2e83e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1xQ5dX6RW6YF5b-Y3wlz9N3_UWb8f9iBn/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xQ5dX6RW6YF5b-Y3wlz9N3_UWb8f9iBn"
+        },
+        {
+          "id": "EB008_Set18",
+          "title": "EB008_Set18",
+          "tier": "legacy",
+          "driveId": "1cS-rmTtvcDgb1pY8LfruNAboeGrg7cvW",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set18_Balik_Tavuk_Ari_Tavsan.pdf",
+          "sizeMb": 6.55,
+          "thumbUrl": "./thumbnails/thumb_e06346936d.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cS-rmTtvcDgb1pY8LfruNAboeGrg7cvW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cS-rmTtvcDgb1pY8LfruNAboeGrg7cvW"
+        },
+        {
+          "id": "EB008_Set19",
+          "title": "EB008_Set19",
+          "tier": "legacy",
+          "driveId": "1sibqbXmW5bG5A5vzEwjsoKp39VIzROST",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set19_Masa_Catal_Cekic_Bebek.pdf",
+          "sizeMb": 4.21,
+          "thumbUrl": "./thumbnails/thumb_3d8bc01064.webp",
+          "previewUrl": "https://drive.google.com/file/d/1sibqbXmW5bG5A5vzEwjsoKp39VIzROST/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1sibqbXmW5bG5A5vzEwjsoKp39VIzROST"
+        },
+        {
+          "id": "EB008_Set20",
+          "title": "EB008_Set20",
+          "tier": "legacy",
+          "driveId": "1cxhFYlbAJ0pEi7NrA3h2J5BzRv9Gb-T1",
+          "driveName": "Voxber_Iliski_Kurma_EB008_Set20_Ayakkabi_Burun_Ambulans_Gemi.pdf",
+          "sizeMb": 5.82,
+          "thumbUrl": "./thumbnails/thumb_3c35146cbe.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cxhFYlbAJ0pEi7NrA3h2J5BzRv9Gb-T1/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cxhFYlbAJ0pEi7NrA3h2J5BzRv9Gb-T1"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SOBE İLİŞKİLENDİRME ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/gKikaqmHr1Aslv3wTh8BWbzBY7OT4bUHWd9TMdRi.pdf"
+        },
+        {
+          "title": "İLİŞKİ KURMA ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/geYtqDyS3OlZXdFedOM0pdfWxygRL97qnlBSt0Fb.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MA.NI.1",
+      "name": "Rakam Tanıma",
+      "domain": "Matematik Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "MANI1_Set01",
+          "title": "Rakamlar 0-5 (Kolay)",
+          "tier": "v2",
+          "driveId": "1VxVHnK-DWGM_U3d6PpGAs3aG66-0gBQF",
+          "driveName": "Voxber_MA_NI_1_MANI1_Set01_Rakamlar_0_5_Kolay.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_27dadd7204.webp",
+          "previewUrl": "https://drive.google.com/file/d/1VxVHnK-DWGM_U3d6PpGAs3aG66-0gBQF/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1VxVHnK-DWGM_U3d6PpGAs3aG66-0gBQF"
+        },
+        {
+          "id": "MANI1_Set02",
+          "title": "Rakamlar 4-9 (Orta)",
+          "tier": "v2",
+          "driveId": "1nRN3gep6kXGMyesNC_7EyXBH7xrbTGYR",
+          "driveName": "Voxber_MA_NI_1_MANI1_Set02_Rakamlar_4_9_Orta.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_98d66cfa33.webp",
+          "previewUrl": "https://drive.google.com/file/d/1nRN3gep6kXGMyesNC_7EyXBH7xrbTGYR/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1nRN3gep6kXGMyesNC_7EyXBH7xrbTGYR"
+        },
+        {
+          "id": "MANI1_Set03",
+          "title": "Rakamlar 0-9 Karma (İleri)",
+          "tier": "v2",
+          "driveId": "1wVzdFG8hpZQlFBrT676P-4rpHCViwKsz",
+          "driveName": "Voxber_MA_NI_1_MANI1_Set03_Rakamlar_0_9_Karma_Ileri.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_3463fcb629.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wVzdFG8hpZQlFBrT676P-4rpHCViwKsz/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wVzdFG8hpZQlFBrT676P-4rpHCViwKsz"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TANE ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/DEUaZcezG8gdi6BYtJkupyE0b8PjM1KyYuo1kt44.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MA.NU.1",
+      "name": "Sayı Tanıma",
+      "domain": "Matematik Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "MANU1_Set01",
+          "title": "Sayılar 10-15 (Kolay)",
+          "tier": "v2",
+          "driveId": "1O5tz90zrbQgNTNwx5XaQxh03wsL3HeC_",
+          "driveName": "Voxber_MA_NU_1_MANU1_Set01_Sayilar_10_15_Kolay.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_fb9d0a884b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1O5tz90zrbQgNTNwx5XaQxh03wsL3HeC_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1O5tz90zrbQgNTNwx5XaQxh03wsL3HeC_"
+        },
+        {
+          "id": "MANU1_Set02",
+          "title": "Sayılar 16-21 (Orta)",
+          "tier": "v2",
+          "driveId": "19cBUwupzWakaJll0qHTeeJeddj2VyKSx",
+          "driveName": "Voxber_MA_NU_1_MANU1_Set02_Sayilar_16_21_Orta.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_d7d0258f5c.webp",
+          "previewUrl": "https://drive.google.com/file/d/19cBUwupzWakaJll0qHTeeJeddj2VyKSx/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19cBUwupzWakaJll0qHTeeJeddj2VyKSx"
+        },
+        {
+          "id": "MANU1_Set03",
+          "title": "Sayılar 22-33 (İleri)",
+          "tier": "v2",
+          "driveId": "1wh4540NlLGwAgJpG48J73XxHdSR-GFsv",
+          "driveName": "Voxber_MA_NU_1_MANU1_Set03_Sayilar_22_33_Ileri.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_cbf48ac66b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wh4540NlLGwAgJpG48J73XxHdSR-GFsv/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wh4540NlLGwAgJpG48J73XxHdSR-GFsv"
+        },
+        {
+          "id": "MANU1_Set04",
+          "title": "Onluklar 10-60",
+          "tier": "v2",
+          "driveId": "1xMkyTRE65LmT4nl8l__rlnqRrNOn572B",
+          "driveName": "Voxber_MA_NU_1_MANU1_Set04_Onluklar_10_60.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_2afefaa1a5.webp",
+          "previewUrl": "https://drive.google.com/file/d/1xMkyTRE65LmT4nl8l__rlnqRrNOn572B/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xMkyTRE65LmT4nl8l__rlnqRrNOn572B"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TANE ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/DEUaZcezG8gdi6BYtJkupyE0b8PjM1KyYuo1kt44.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MB.013",
+      "name": "Ritmik Sayma",
+      "domain": "Matematik Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "MB013_Set01",
+          "title": "1'er Ritmik 1-10 (Kolay)",
+          "tier": "v2",
+          "driveId": "1x4734sn7_CKSg8LK-ZE0pn0hGkOm_Wyy",
+          "driveName": "Voxber_MB_013_MB013_Set01_1_er_Ritmik_1_10_Kolay.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_7dda14ab29.webp",
+          "previewUrl": "https://drive.google.com/file/d/1x4734sn7_CKSg8LK-ZE0pn0hGkOm_Wyy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1x4734sn7_CKSg8LK-ZE0pn0hGkOm_Wyy"
+        },
+        {
+          "id": "MB013_Set02",
+          "title": "2'şer Ritmik 2-20 (Orta)",
+          "tier": "v2",
+          "driveId": "1D1wV67gf7bFNwcsgRO5CNqEn5X13QpJA",
+          "driveName": "Voxber_MB_013_MB013_Set02_2_ser_Ritmik_2_20_Orta.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_0f2dfa3429.webp",
+          "previewUrl": "https://drive.google.com/file/d/1D1wV67gf7bFNwcsgRO5CNqEn5X13QpJA/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1D1wV67gf7bFNwcsgRO5CNqEn5X13QpJA"
+        },
+        {
+          "id": "MB013_Set03",
+          "title": "5'er Ritmik 5-50 (Orta)",
+          "tier": "v2",
+          "driveId": "1mOq2EbGHIHwcdGh7PopE5f2R8xLTkj2B",
+          "driveName": "Voxber_MB_013_MB013_Set03_5_er_Ritmik_5_50_Orta.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_a6b4cbccec.webp",
+          "previewUrl": "https://drive.google.com/file/d/1mOq2EbGHIHwcdGh7PopE5f2R8xLTkj2B/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1mOq2EbGHIHwcdGh7PopE5f2R8xLTkj2B"
+        },
+        {
+          "id": "MB013_Set04",
+          "title": "10'ar Ritmik 10-100 (İleri)",
+          "tier": "v2",
+          "driveId": "1cULSOSkfDQ5_nVIr5otNNwd9DMBFGbgu",
+          "driveName": "Voxber_MB_013_MB013_Set04_10_ar_Ritmik_10_100_Ileri.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_af6c641daa.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cULSOSkfDQ5_nVIr5otNNwd9DMBFGbgu/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cULSOSkfDQ5_nVIr5otNNwd9DMBFGbgu"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TANE ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/DEUaZcezG8gdi6BYtJkupyE0b8PjM1KyYuo1kt44.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MB.039",
+      "name": "Tane",
+      "domain": "Matematik Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "MB039_Set01",
+          "title": "Tane Nokta 1-6 (Kolay)",
+          "tier": "v2",
+          "driveId": "1YCCTbE63rezS5Q0DXwUuTpUy92TFEg9a",
+          "driveName": "Voxber_MB_039_MB039_Set01_Tane_Nokta_1_6_Kolay.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_cafe8fc901.webp",
+          "previewUrl": "https://drive.google.com/file/d/1YCCTbE63rezS5Q0DXwUuTpUy92TFEg9a/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1YCCTbE63rezS5Q0DXwUuTpUy92TFEg9a"
+        },
+        {
+          "id": "MB039_Set02",
+          "title": "Tane Nokta 5-10 (İleri)",
+          "tier": "v2",
+          "driveId": "1_TeahSVxsyBskN6az24SzWEc6zJMlcDt",
+          "driveName": "Voxber_MB_039_MB039_Set02_Tane_Nokta_5_10_Ileri.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_6b00bcfe22.webp",
+          "previewUrl": "https://drive.google.com/file/d/1_TeahSVxsyBskN6az24SzWEc6zJMlcDt/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1_TeahSVxsyBskN6az24SzWEc6zJMlcDt"
+        },
+        {
+          "id": "MB039_Set03",
+          "title": "Resimli Tane 1-6 Set A",
+          "tier": "v2",
+          "driveId": "1AOBa6vnSN9oQEI8S16P8ZEOXsQ7Swhli",
+          "driveName": "Voxber_MB_039_MB039_Set03_Resimli_Tane_1_6_Set_A.pdf",
+          "sizeMb": 3.34,
+          "thumbUrl": "./thumbnails/thumb_294f1a4559.webp",
+          "previewUrl": "https://drive.google.com/file/d/1AOBa6vnSN9oQEI8S16P8ZEOXsQ7Swhli/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1AOBa6vnSN9oQEI8S16P8ZEOXsQ7Swhli"
+        },
+        {
+          "id": "MB039_Set04",
+          "title": "Resimli Tane 1-6 Set B",
+          "tier": "v2",
+          "driveId": "1UaizQnidcVnhqChsEr38z7IZGKBkLm83",
+          "driveName": "Voxber_MB_039_MB039_Set04_Resimli_Tane_1_6_Set_B.pdf",
+          "sizeMb": 3.05,
+          "thumbUrl": "./thumbnails/thumb_5320766579.webp",
+          "previewUrl": "https://drive.google.com/file/d/1UaizQnidcVnhqChsEr38z7IZGKBkLm83/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1UaizQnidcVnhqChsEr38z7IZGKBkLm83"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TANE ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/DEUaZcezG8gdi6BYtJkupyE0b8PjM1KyYuo1kt44.pdf"
+        }
+      ]
+    },
+    {
+      "code": "YZB.015",
+      "name": "Çizgi Çizme/Harf Yazma",
+      "domain": "Yazma ve Çizgi Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "YZB015_Set01",
+          "title": "Düz Çizgiler (Kolay)",
+          "tier": "v2",
+          "driveId": "1Kpp0ni8NtQ7pcJ9IkS7ddxEtHNifJLnH",
+          "driveName": "Voxber_YZB_015_YZB015_Set01_Duz_Cizgiler_Kolay.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_4f524c7c64.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Kpp0ni8NtQ7pcJ9IkS7ddxEtHNifJLnH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Kpp0ni8NtQ7pcJ9IkS7ddxEtHNifJLnH"
+        },
+        {
+          "id": "YZB015_Set02",
+          "title": "Zikzak ve Dalgalar (Orta)",
+          "tier": "v2",
+          "driveId": "1eUJhL4XCrjGu6xyhuQBXJjmOxVMlYhdW",
+          "driveName": "Voxber_YZB_015_YZB015_Set02_Zikzak_ve_Dalgalar_Orta.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_74a9eb6e5e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1eUJhL4XCrjGu6xyhuQBXJjmOxVMlYhdW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1eUJhL4XCrjGu6xyhuQBXJjmOxVMlYhdW"
+        },
+        {
+          "id": "YZB015_Set03",
+          "title": "Büyük Harfler A-M (İleri)",
+          "tier": "v2",
+          "driveId": "1D7aGLIxo8IZAs_ouN1TdIPewSXG0Rpra",
+          "driveName": "Voxber_YZB_015_YZB015_Set03_Buyuk_Harfler_A_M_Ileri.pdf",
+          "sizeMb": 2.7,
+          "thumbUrl": "./thumbnails/thumb_976f26bd65.webp",
+          "previewUrl": "https://drive.google.com/file/d/1D7aGLIxo8IZAs_ouN1TdIPewSXG0Rpra/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1D7aGLIxo8IZAs_ouN1TdIPewSXG0Rpra"
+        },
+        {
+          "id": "YZB015_Set04",
+          "title": "Büyük Harfler N-Z (İleri)",
+          "tier": "v2",
+          "driveId": "1NhK8nXLZX9_2wd2bB8Nz8R7hyHUSkdh_",
+          "driveName": "Voxber_YZB_015_YZB015_Set04_Buyuk_Harfler_N_Z_Ileri.pdf",
+          "sizeMb": 2.7,
+          "thumbUrl": "./thumbnails/thumb_208d2f4f0d.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NhK8nXLZX9_2wd2bB8Nz8R7hyHUSkdh_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NhK8nXLZX9_2wd2bB8Nz8R7hyHUSkdh_"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "OKUMAYA HAZIRLIK ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/2h41ueWEYcWLK4SWO3CxgP43jYsiOVSErG3HKfsF.pdf"
+        }
+      ]
+    },
+    {
+      "code": "SNB.009",
+      "name": "Kesme",
+      "domain": "Sanat ve İnce Motor Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "SNB009_Set01",
+          "title": "Düz Şerit Kesme (Kolay)",
+          "tier": "v2",
+          "driveId": "1aAkByVPqVC1nwjMsqryPeuIvMjB3B429",
+          "driveName": "Voxber_SNB_009_SNB009_Set01_Duz_Serit_Kesme_Kolay.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_7f7bee6328.webp",
+          "previewUrl": "https://drive.google.com/file/d/1aAkByVPqVC1nwjMsqryPeuIvMjB3B429/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1aAkByVPqVC1nwjMsqryPeuIvMjB3B429"
+        },
+        {
+          "id": "SNB009_Set02",
+          "title": "Zikzak Kesme (Orta)",
+          "tier": "v2",
+          "driveId": "1DHshSmi2EB4OuLXFHNnzYcBUAJ1b5gD8",
+          "driveName": "Voxber_SNB_009_SNB009_Set02_Zikzak_Kesme_Orta.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_9f61abbf16.webp",
+          "previewUrl": "https://drive.google.com/file/d/1DHshSmi2EB4OuLXFHNnzYcBUAJ1b5gD8/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1DHshSmi2EB4OuLXFHNnzYcBUAJ1b5gD8"
+        },
+        {
+          "id": "SNB009_Set03",
+          "title": "Geometrik Şekil Kesme (İleri)",
+          "tier": "v2",
+          "driveId": "1LW04zbSe8AdAm6i6l04bE9aYseQNF2tb",
+          "driveName": "Voxber_SNB_009_SNB009_Set03_Geometrik_Sekil_Kesme_Ileri.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_1036f80a93.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LW04zbSe8AdAm6i6l04bE9aYseQNF2tb/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LW04zbSe8AdAm6i6l04bE9aYseQNF2tb"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SNB.005",
+      "name": "Çizim Kopyalama",
+      "domain": "Sanat ve İnce Motor Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "SNB005_Set01",
+          "title": "3x3 Nokta Kopyalama (Kolay)",
+          "tier": "v2",
+          "driveId": "184K-lUYA-DLe5hFF7NzYVli7-UTinKsu",
+          "driveName": "Voxber_SNB_005_SNB005_Set01_3x3_Nokta_Kopyalama_Kolay.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_4b1a13efae.webp",
+          "previewUrl": "https://drive.google.com/file/d/184K-lUYA-DLe5hFF7NzYVli7-UTinKsu/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=184K-lUYA-DLe5hFF7NzYVli7-UTinKsu"
+        },
+        {
+          "id": "SNB005_Set02",
+          "title": "4x4 Nokta Kopyalama (Orta)",
+          "tier": "v2",
+          "driveId": "1DB8AochxBgd_nu9o90YgYeMn8mFW6pX2",
+          "driveName": "Voxber_SNB_005_SNB005_Set02_4x4_Nokta_Kopyalama_Orta.pdf",
+          "sizeMb": 0.02,
+          "thumbUrl": "./thumbnails/thumb_accb9b888f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1DB8AochxBgd_nu9o90YgYeMn8mFW6pX2/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1DB8AochxBgd_nu9o90YgYeMn8mFW6pX2"
+        },
+        {
+          "id": "SNB005_Set03",
+          "title": "5x5 Nokta Kopyalama (İleri)",
+          "tier": "v2",
+          "driveId": "13B5Zh3Y9bK89W3Wu0_1uU4c-SLCOrgmR",
+          "driveName": "Voxber_SNB_005_SNB005_Set03_5x5_Nokta_Kopyalama_Ileri.pdf",
+          "sizeMb": 0.03,
+          "thumbUrl": "./thumbnails/thumb_55df028eff.webp",
+          "previewUrl": "https://drive.google.com/file/d/13B5Zh3Y9bK89W3Wu0_1uU4c-SLCOrgmR/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13B5Zh3Y9bK89W3Wu0_1uU4c-SLCOrgmR"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ADB.019",
+      "name": "Görsel Dikkat",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "ADB019_Set01",
+          "title": "Hedef Şekil Bulma (Kolay)",
+          "tier": "v2",
+          "driveId": "1zPhH04wzYwnocY4R-AGRupDg0HPHDCuR",
+          "driveName": "Voxber_ADB_019_ADB019_Set01_Hedef_Sekil_Bulma_Kolay.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_ce7061a278.webp",
+          "previewUrl": "https://drive.google.com/file/d/1zPhH04wzYwnocY4R-AGRupDg0HPHDCuR/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1zPhH04wzYwnocY4R-AGRupDg0HPHDCuR"
+        },
+        {
+          "id": "ADB019_Set02",
+          "title": "3x3 Desen Kopyalama (Orta)",
+          "tier": "v2",
+          "driveId": "1gdrKYIqgAcp40dS9UGcaGCYQtJ9PX72R",
+          "driveName": "Voxber_ADB_019_ADB019_Set02_3x3_Desen_Kopyalama_Orta.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_6dd8c91d00.webp",
+          "previewUrl": "https://drive.google.com/file/d/1gdrKYIqgAcp40dS9UGcaGCYQtJ9PX72R/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1gdrKYIqgAcp40dS9UGcaGCYQtJ9PX72R"
+        },
+        {
+          "id": "ADB019_Set03",
+          "title": "4x4 Desen Kopyalama (İleri)",
+          "tier": "v2",
+          "driveId": "1xWUniaaNo_OuO2Q6DLmVJtBs9pzjxEab",
+          "driveName": "Voxber_ADB_019_ADB019_Set03_4x4_Desen_Kopyalama_Ileri.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_3b2f465257.webp",
+          "previewUrl": "https://drive.google.com/file/d/1xWUniaaNo_OuO2Q6DLmVJtBs9pzjxEab/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xWUniaaNo_OuO2Q6DLmVJtBs9pzjxEab"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SOBE DİKKAT ÇALIŞMALARI-1",
+          "url": "https://www.sobe.org.tr/storage/files/EqqfbSIEWbpuQHD1LasCNk8rR363aK3afhX9przv.pdf"
+        },
+        {
+          "title": "ÖRÜNTÜ ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/JVkDC5pf0wYCkwE3br8mWKStrh4kCqcxrgGAsI2R.pdf"
+        },
+        {
+          "title": "BAK DÜŞÜN BUL ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/a9G9NjpkoSU6s0tLe31VOdsTm6JJBtV6RcgG95lZ.pdf"
+        },
+        {
+          "title": "FARKINI BULMA ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ztYsygGfHhGBm1ZyUN4vj875HmGHSkScDPFicpuE.pdf"
+        }
+      ]
+    },
+    {
+      "code": "ADB.024",
+      "name": "Kavram Tanıma",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB024_Set01",
+          "title": "Temel Renkler",
+          "tier": "v2",
+          "driveId": "1laoUQT-6t1aunPm6Vv8F8j65Hz54J_7q",
+          "driveName": "Voxber_ADB_024_ADB024_Set01_Temel_Renkler.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_8615f8742a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1laoUQT-6t1aunPm6Vv8F8j65Hz54J_7q/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1laoUQT-6t1aunPm6Vv8F8j65Hz54J_7q"
+        },
+        {
+          "id": "ADB024_Set02",
+          "title": "Ara Renkler",
+          "tier": "v2",
+          "driveId": "1LPluCvt-YsNRb9RLc_ywfC3WkO4huFtX",
+          "driveName": "Voxber_ADB_024_ADB024_Set02_Ara_Renkler.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_3d76d95ec6.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LPluCvt-YsNRb9RLc_ywfC3WkO4huFtX/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LPluCvt-YsNRb9RLc_ywfC3WkO4huFtX"
+        },
+        {
+          "id": "ADB024_Set03",
+          "title": "Temel Şekiller",
+          "tier": "v2",
+          "driveId": "131mLfIJpPFtZyhPTQfBLbX6cKDIUylkH",
+          "driveName": "Voxber_ADB_024_ADB024_Set03_Temel_Sekiller.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_ba9bc33aa3.webp",
+          "previewUrl": "https://drive.google.com/file/d/131mLfIJpPFtZyhPTQfBLbX6cKDIUylkH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=131mLfIJpPFtZyhPTQfBLbX6cKDIUylkH"
+        },
+        {
+          "id": "ADB024_Set04",
+          "title": "Boyut ve Miktar Zıtlıkları",
+          "tier": "v2",
+          "driveId": "1fHVIpps9ymCRP1Xv8yfZ4ZsjzqZlKBJe",
+          "driveName": "Voxber_ADB_024_ADB024_Set04_Boyut_ve_Miktar_Zitliklari.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_5386267a4e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1fHVIpps9ymCRP1Xv8yfZ4ZsjzqZlKBJe/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1fHVIpps9ymCRP1Xv8yfZ4ZsjzqZlKBJe"
+        },
+        {
+          "id": "ADB024_Set05",
+          "title": "Konum ve Yön (İçinde-Dışında, Üstünde-Altında)",
+          "tier": "v2",
+          "driveId": "1gBzdNkSVULGvU6bl0-701s5wKArPAteu",
+          "driveName": "Voxber_ADB_024_ADB024_Set05_Konum_ve_Yon_Icinde_Disinda_Ustunde_Altinda.pdf",
+          "sizeMb": 7.94,
+          "thumbUrl": "./thumbnails/thumb_1fb3325e86.webp",
+          "previewUrl": "https://drive.google.com/file/d/1gBzdNkSVULGvU6bl0-701s5wKArPAteu/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1gBzdNkSVULGvU6bl0-701s5wKArPAteu"
+        },
+        {
+          "id": "ADB024_Set06",
+          "title": "Duyusal ve Durum Zıtlıkları (Sıcak-Soğuk, Islak-Kuru)",
+          "tier": "v2",
+          "driveId": "1vOt7ZOxcAdDRW5lsRV4bRI5Ixx_qXz-t",
+          "driveName": "Voxber_ADB_024_ADB024_Set06_Duyusal_ve_Durum_Zitliklari_Sicak_Soguk_Islak_Ku.pdf",
+          "sizeMb": 5.9,
+          "thumbUrl": "./thumbnails/thumb_2cc22fa263.webp",
+          "previewUrl": "https://drive.google.com/file/d/1vOt7ZOxcAdDRW5lsRV4bRI5Ixx_qXz-t/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1vOt7ZOxcAdDRW5lsRV4bRI5Ixx_qXz-t"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TANE ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/DEUaZcezG8gdi6BYtJkupyE0b8PjM1KyYuo1kt44.pdf"
+        },
+        {
+          "title": "SOBE KAVRAMLAR-2",
+          "url": "https://www.sobe.org.tr/storage/files/NISf4pvGMBTBocaeno5rxHb8hhoLvBE9K2ER6dxu.pdf"
+        },
+        {
+          "title": "SOBE KAVRAMLAR-4",
+          "url": "https://www.sobe.org.tr/storage/files/OcupuvBF9Sxzu7yzH1eFxrWoCQ2u3bKE6UmvxPTh.pdf"
+        },
+        {
+          "title": "SOBE KAVRAMLAR-1",
+          "url": "https://www.sobe.org.tr/storage/files/aiqI02ybYGBWRMkbs6IEEMMn7nG4QYbXgFIX0keR.pdf"
+        },
+        {
+          "title": "SÖZCÜKLERİ YAKALA OYUNU",
+          "url": "https://www.sobe.org.tr/storage/files/bWO8AkSMZJEccMVkKE9N3WjYcbU42HRTknOcf1ah.pdf"
+        },
+        {
+          "title": "ÖNCE- SONRA KAVRAMI",
+          "url": "https://www.sobe.org.tr/storage/files/iaZFiHtmbociUFA2PquYEMADScWK0wXUHQaOdObB.pdf"
+        },
+        {
+          "title": "SOBE KAVRAMLAR-3",
+          "url": "https://www.sobe.org.tr/storage/files/nvvAtxHBDDf7i4ehBi1ug0m5SFptj9lK6icnhJ1f.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.144",
+      "name": "Resim Adlandırma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED144_Set01",
+          "title": "Resim Adlandırma Set 1 (6 Kavram)",
+          "tier": "v2",
+          "driveId": "12GANgveDk9DBynYa0biLBM6dAvtHk2r_",
+          "driveName": "Voxber_IED_144_IED144_Set01_Resim_Adlandirma_Set_1_6_Kavram.pdf",
+          "sizeMb": 1.12,
+          "thumbUrl": "./thumbnails/thumb_d6312ee416.webp",
+          "previewUrl": "https://drive.google.com/file/d/12GANgveDk9DBynYa0biLBM6dAvtHk2r_/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=12GANgveDk9DBynYa0biLBM6dAvtHk2r_"
+        },
+        {
+          "id": "IED144_Set02",
+          "title": "Resim Adlandırma Set 2 (6 Kavram)",
+          "tier": "v2",
+          "driveId": "1TBN5kzrhMw7bskD52_DROlTnFfegh2K3",
+          "driveName": "Voxber_IED_144_IED144_Set02_Resim_Adlandirma_Set_2_6_Kavram.pdf",
+          "sizeMb": 0.57,
+          "thumbUrl": "./thumbnails/thumb_920083d1ef.webp",
+          "previewUrl": "https://drive.google.com/file/d/1TBN5kzrhMw7bskD52_DROlTnFfegh2K3/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1TBN5kzrhMw7bskD52_DROlTnFfegh2K3"
+        },
+        {
+          "id": "IED144_Set03",
+          "title": "Resim Adlandırma Set 3 (6 Kavram)",
+          "tier": "v2",
+          "driveId": "1HGjl3ZlpRGbbxuWMFe_zFphlUYk2wvJp",
+          "driveName": "Voxber_IED_144_IED144_Set03_Resim_Adlandirma_Set_3_6_Kavram.pdf",
+          "sizeMb": 0.57,
+          "thumbUrl": "./thumbnails/thumb_aba184ddc0.webp",
+          "previewUrl": "https://drive.google.com/file/d/1HGjl3ZlpRGbbxuWMFe_zFphlUYk2wvJp/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1HGjl3ZlpRGbbxuWMFe_zFphlUYk2wvJp"
+        },
+        {
+          "id": "IED144_Set04",
+          "title": "Resim Adlandırma Set 4 (6 Kavram)",
+          "tier": "v2",
+          "driveId": "19-oGkZe04mm0ZsKZBq614Xoizwo2kpXn",
+          "driveName": "Voxber_IED_144_IED144_Set04_Resim_Adlandirma_Set_4_6_Kavram.pdf",
+          "sizeMb": 0.41,
+          "thumbUrl": "./thumbnails/thumb_d325dd65ad.webp",
+          "previewUrl": "https://drive.google.com/file/d/19-oGkZe04mm0ZsKZBq614Xoizwo2kpXn/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19-oGkZe04mm0ZsKZBq614Xoizwo2kpXn"
+        },
+        {
+          "id": "IED144_Set05",
+          "title": "Resim Adlandırma Set 5 (6 Kavram)",
+          "tier": "v2",
+          "driveId": "1SM2P1Odpvul4GzX8K_XwnTrHFaDFY4Rr",
+          "driveName": "Voxber_IED_144_IED144_Set05_Resim_Adlandirma_Set_5_6_Kavram.pdf",
+          "sizeMb": 0.33,
+          "thumbUrl": "./thumbnails/thumb_8d9d31a8d7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1SM2P1Odpvul4GzX8K_XwnTrHFaDFY4Rr/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1SM2P1Odpvul4GzX8K_XwnTrHFaDFY4Rr"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "EYLEM KARTLARI MATERYALİ",
+          "url": "https://www.sobe.org.tr/storage/files/fdmZluxwpbPcy9yeZ8rhyyiiD0ZEJ6pGHfiszGrQ.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.117",
+      "name": "Hızlı İsimlendirme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "3.2x3.2 (RAN 5x5)",
+      "sets": [
+        {
+          "id": "IED117_Set01",
+          "title": "Hızlı İsimlendirme 5x5 Set 1",
+          "tier": "v2",
+          "driveId": "1VtdT_t5664f0AXF0K7evpMjsoMTcryCS",
+          "driveName": "Voxber_IED_117_IED117_Set01_Hizli_Isimlendirme_5x5_Set_1.pdf",
+          "sizeMb": 0.33,
+          "thumbUrl": "./thumbnails/thumb_79b2e287bf.webp",
+          "previewUrl": "https://drive.google.com/file/d/1VtdT_t5664f0AXF0K7evpMjsoMTcryCS/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1VtdT_t5664f0AXF0K7evpMjsoMTcryCS"
+        },
+        {
+          "id": "IED117_Set02",
+          "title": "Hızlı İsimlendirme 5x5 Set 2",
+          "tier": "v2",
+          "driveId": "1ZV30QfWVAmJvoRNpB4q9i6BrJsb2RrUd",
+          "driveName": "Voxber_IED_117_IED117_Set02_Hizli_Isimlendirme_5x5_Set_2.pdf",
+          "sizeMb": 0.31,
+          "thumbUrl": "./thumbnails/thumb_e556a25bc7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZV30QfWVAmJvoRNpB4q9i6BrJsb2RrUd/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZV30QfWVAmJvoRNpB4q9i6BrJsb2RrUd"
+        },
+        {
+          "id": "IED117_Set03",
+          "title": "Hızlı İsimlendirme 5x5 Set 3",
+          "tier": "v2",
+          "driveId": "1nbfhlrOYrsuFFzo-y2tjlCqROaF8JXYG",
+          "driveName": "Voxber_IED_117_IED117_Set03_Hizli_Isimlendirme_5x5_Set_3.pdf",
+          "sizeMb": 0.39,
+          "thumbUrl": "./thumbnails/thumb_5cdffba7e9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1nbfhlrOYrsuFFzo-y2tjlCqROaF8JXYG/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1nbfhlrOYrsuFFzo-y2tjlCqROaF8JXYG"
+        },
+        {
+          "id": "IED117_Set04",
+          "title": "Hızlı İsimlendirme 5x5 Set 4",
+          "tier": "v2",
+          "driveId": "1H9-53NpSGGfBGAcx0d3gOTR3HYYbo0fU",
+          "driveName": "Voxber_IED_117_IED117_Set04_Hizli_Isimlendirme_5x5_Set_4.pdf",
+          "sizeMb": 0.31,
+          "thumbUrl": "./thumbnails/thumb_793859545f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1H9-53NpSGGfBGAcx0d3gOTR3HYYbo0fU/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1H9-53NpSGGfBGAcx0d3gOTR3HYYbo0fU"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EB.006",
+      "name": "Nesne-Resim İlişkilendirme",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "EB006_Set01",
+          "title": "Nesne-Resim Eşleme Kartları Set 1",
+          "tier": "v2",
+          "driveId": "1C2A_sPpsY6lSFSkq7PsnAxlJzZUjGEGh",
+          "driveName": "Voxber_EB_006_EB006_Set01_Nesne_Resim_Esleme_Kartlari_Set_1.pdf",
+          "sizeMb": 0.33,
+          "thumbUrl": "./thumbnails/thumb_f47a3b6536.webp",
+          "previewUrl": "https://drive.google.com/file/d/1C2A_sPpsY6lSFSkq7PsnAxlJzZUjGEGh/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1C2A_sPpsY6lSFSkq7PsnAxlJzZUjGEGh"
+        },
+        {
+          "id": "EB006_Set02",
+          "title": "Nesne-Resim Eşleme Kartları Set 2",
+          "tier": "v2",
+          "driveId": "1WBBOmkE8pgzTlX345ozbol6c_XksM-qj",
+          "driveName": "Voxber_EB_006_EB006_Set02_Nesne_Resim_Esleme_Kartlari_Set_2.pdf",
+          "sizeMb": 0.32,
+          "thumbUrl": "./thumbnails/thumb_a3ce7188e4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1WBBOmkE8pgzTlX345ozbol6c_XksM-qj/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1WBBOmkE8pgzTlX345ozbol6c_XksM-qj"
+        },
+        {
+          "id": "EB006_Set03",
+          "title": "Nesne-Resim Eşleme Kartları Set 3",
+          "tier": "v2",
+          "driveId": "1wBIuNssEUl90eYii6dUmGJ-WV4Z6s9Jz",
+          "driveName": "Voxber_EB_006_EB006_Set03_Nesne_Resim_Esleme_Kartlari_Set_3.pdf",
+          "sizeMb": 0.37,
+          "thumbUrl": "./thumbnails/thumb_2c4126821c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wBIuNssEUl90eYii6dUmGJ-WV4Z6s9Jz/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wBIuNssEUl90eYii6dUmGJ-WV4Z6s9Jz"
+        },
+        {
+          "id": "EB006_Set04",
+          "title": "Nesne-Resim Eşleme Kartları Set 4",
+          "tier": "v2",
+          "driveId": "1i9bTT_xdi8dYPjRfoC2Lgnd6yenWvGdC",
+          "driveName": "Voxber_EB_006_EB006_Set04_Nesne_Resim_Esleme_Kartlari_Set_4.pdf",
+          "sizeMb": 0.28,
+          "thumbUrl": "./thumbnails/thumb_761f25ff7c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1i9bTT_xdi8dYPjRfoC2Lgnd6yenWvGdC/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1i9bTT_xdi8dYPjRfoC2Lgnd6yenWvGdC"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EB.043",
+      "name": "Resim-resim İlişkilendirme",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "EB043_Set01",
+          "title": "Resim-Resim İlişkilendirme Set 1",
+          "tier": "v2",
+          "driveId": "1aiElWRORr0-w1qEpP9Jy-QJp_jK1pXnq",
+          "driveName": "Voxber_EB_043_EB043_Set01_Resim_Resim_Iliskilendirme_Set_1.pdf",
+          "sizeMb": 0.2,
+          "thumbUrl": "./thumbnails/thumb_f973eb73e8.webp",
+          "previewUrl": "https://drive.google.com/file/d/1aiElWRORr0-w1qEpP9Jy-QJp_jK1pXnq/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1aiElWRORr0-w1qEpP9Jy-QJp_jK1pXnq"
+        },
+        {
+          "id": "EB043_Set02",
+          "title": "Resim-Resim İlişkilendirme Set 2",
+          "tier": "v2",
+          "driveId": "18INOUKXKcshpG626geUddsa5GGxyOnHu",
+          "driveName": "Voxber_EB_043_EB043_Set02_Resim_Resim_Iliskilendirme_Set_2.pdf",
+          "sizeMb": 0.63,
+          "thumbUrl": "./thumbnails/thumb_f6d7dca965.webp",
+          "previewUrl": "https://drive.google.com/file/d/18INOUKXKcshpG626geUddsa5GGxyOnHu/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=18INOUKXKcshpG626geUddsa5GGxyOnHu"
+        },
+        {
+          "id": "EB043_Set03",
+          "title": "Resim-Resim İlişkilendirme Set 3",
+          "tier": "v2",
+          "driveId": "1oHext-yLplAezfAjyefE7KsBLpDfl0yP",
+          "driveName": "Voxber_EB_043_EB043_Set03_Resim_Resim_Iliskilendirme_Set_3.pdf",
+          "sizeMb": 0.15,
+          "thumbUrl": "./thumbnails/thumb_3a09e90444.webp",
+          "previewUrl": "https://drive.google.com/file/d/1oHext-yLplAezfAjyefE7KsBLpDfl0yP/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1oHext-yLplAezfAjyefE7KsBLpDfl0yP"
+        },
+        {
+          "id": "EB043_Set04",
+          "title": "Resim-Resim İlişkilendirme Set 4",
+          "tier": "v2",
+          "driveId": "13fK_r_Kp0rRpPHsiR0qOsRJk9vAl-HHG",
+          "driveName": "Voxber_EB_043_EB043_Set04_Resim_Resim_Iliskilendirme_Set_4.pdf",
+          "sizeMb": 0.5,
+          "thumbUrl": "./thumbnails/thumb_8f28aa58b0.webp",
+          "previewUrl": "https://drive.google.com/file/d/13fK_r_Kp0rRpPHsiR0qOsRJk9vAl-HHG/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13fK_r_Kp0rRpPHsiR0qOsRJk9vAl-HHG"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SZE.070",
+      "name": "Yapboz yapma",
+      "domain": "Serbest Zaman ve Oyun Becerileri",
+      "cardSizeCm": "16.0x16.0",
+      "sets": [
+        {
+          "id": "SZE070_Set01",
+          "title": "2 Parçalı Yapboz (Kolay)",
+          "tier": "v2",
+          "driveId": "1Ld6ZoKO6ad08rHJGGqnZBPVu6Q2pKYVx",
+          "driveName": "Voxber_SZE_070_SZE070_Set01_2_Parcali_Yapboz_Kolay.pdf",
+          "sizeMb": 0.05,
+          "thumbUrl": "./thumbnails/thumb_7573b41c89.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Ld6ZoKO6ad08rHJGGqnZBPVu6Q2pKYVx/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Ld6ZoKO6ad08rHJGGqnZBPVu6Q2pKYVx"
+        },
+        {
+          "id": "SZE070_Set02",
+          "title": "4 Parçalı Yapboz (Orta A)",
+          "tier": "v2",
+          "driveId": "1rDdkWgv-URE4datY1Y8naXHPniUTyN4i",
+          "driveName": "Voxber_SZE_070_SZE070_Set02_4_Parcali_Yapboz_Orta_A.pdf",
+          "sizeMb": 0.05,
+          "thumbUrl": "./thumbnails/thumb_eb3b16e170.webp",
+          "previewUrl": "https://drive.google.com/file/d/1rDdkWgv-URE4datY1Y8naXHPniUTyN4i/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1rDdkWgv-URE4datY1Y8naXHPniUTyN4i"
+        },
+        {
+          "id": "SZE070_Set03",
+          "title": "4 Parçalı Yapboz (Orta B)",
+          "tier": "v2",
+          "driveId": "1mp38gJ9FwGWvj8rNoqzF29WpRBA-14QW",
+          "driveName": "Voxber_SZE_070_SZE070_Set03_4_Parcali_Yapboz_Orta_B.pdf",
+          "sizeMb": 0.04,
+          "thumbUrl": "./thumbnails/thumb_8e1635ac1a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1mp38gJ9FwGWvj8rNoqzF29WpRBA-14QW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1mp38gJ9FwGWvj8rNoqzF29WpRBA-14QW"
+        },
+        {
+          "id": "SZE070_Set04",
+          "title": "6 Parçalı Yapboz (İleri)",
+          "tier": "v2",
+          "driveId": "1kIauMtLHcrxVK2OcflvTzoCXtljwIzuV",
+          "driveName": "Voxber_SZE_070_SZE070_Set04_6_Parcali_Yapboz_Ileri.pdf",
+          "sizeMb": 0.03,
+          "thumbUrl": "./thumbnails/thumb_3977cd06fe.webp",
+          "previewUrl": "https://drive.google.com/file/d/1kIauMtLHcrxVK2OcflvTzoCXtljwIzuV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1kIauMtLHcrxVK2OcflvTzoCXtljwIzuV"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EB.004",
+      "name": "Bir Resmi Zeminden Ayırt Etme",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "EB004_Set01",
+          "title": "Zemin-Şekil Çizgili Zemin (Kolay)",
+          "tier": "v2",
+          "driveId": "16XYwds5hJwK7z4o0M_gOXT_uzf0SMLxs",
+          "driveName": "Voxber_EB_004_EB004_Set01_Zemin_Sekil_Cizgili_Zemin_Kolay.pdf",
+          "sizeMb": 0.34,
+          "thumbUrl": "./thumbnails/thumb_1967e901dc.webp",
+          "previewUrl": "https://drive.google.com/file/d/16XYwds5hJwK7z4o0M_gOXT_uzf0SMLxs/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16XYwds5hJwK7z4o0M_gOXT_uzf0SMLxs"
+        },
+        {
+          "id": "EB004_Set02",
+          "title": "Zemin-Şekil Kareli Zemin (Orta)",
+          "tier": "v2",
+          "driveId": "1nx97v6kdq_U-NmJZS_OHETUu1zye0leS",
+          "driveName": "Voxber_EB_004_EB004_Set02_Zemin_Sekil_Kareli_Zemin_Orta.pdf",
+          "sizeMb": 0.44,
+          "thumbUrl": "./thumbnails/thumb_ddbce740f5.webp",
+          "previewUrl": "https://drive.google.com/file/d/1nx97v6kdq_U-NmJZS_OHETUu1zye0leS/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1nx97v6kdq_U-NmJZS_OHETUu1zye0leS"
+        },
+        {
+          "id": "EB004_Set03",
+          "title": "Zemin-Şekil Benekli Zemin (İleri)",
+          "tier": "v2",
+          "driveId": "10wTacRQ-3ssW61DMEf3DLNA9oKw1Fa3j",
+          "driveName": "Voxber_EB_004_EB004_Set03_Zemin_Sekil_Benekli_Zemin_Ileri.pdf",
+          "sizeMb": 0.38,
+          "thumbUrl": "./thumbnails/thumb_f70bdb6716.webp",
+          "previewUrl": "https://drive.google.com/file/d/10wTacRQ-3ssW61DMEf3DLNA9oKw1Fa3j/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10wTacRQ-3ssW61DMEf3DLNA9oKw1Fa3j"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ADB.022",
+      "name": "Vücut Bölümlerini Ayırt Etme",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB022_Set01",
+          "title": "Yüz Bölümleri (Göz, Kulak, Burun, Ağız)",
+          "tier": "v2",
+          "driveId": "1QFxMzdET535_pITOYo-GOGPdFwMdCLe8",
+          "driveName": "Voxber_ADB_022_ADB022_Set01_Yuz_Bolumleri_Goz_Kulak_Burun_Agiz.pdf",
+          "sizeMb": 5.9,
+          "thumbUrl": "./thumbnails/thumb_b8327a01d9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1QFxMzdET535_pITOYo-GOGPdFwMdCLe8/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1QFxMzdET535_pITOYo-GOGPdFwMdCLe8"
+        },
+        {
+          "id": "ADB022_Set02",
+          "title": "Vücut Bölümleri (El, Ayak, Saç, Diz)",
+          "tier": "v2",
+          "driveId": "1Aq19eVIpHtYl92GwEXutbWYTqyLqdVoa",
+          "driveName": "Voxber_ADB_022_ADB022_Set02_Vucut_Bolumleri_El_Ayak_Sac_Diz.pdf",
+          "sizeMb": 5.73,
+          "thumbUrl": "./thumbnails/thumb_6b1dd35d48.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Aq19eVIpHtYl92GwEXutbWYTqyLqdVoa/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Aq19eVIpHtYl92GwEXutbWYTqyLqdVoa"
+        },
+        {
+          "id": "ADB022_Set03",
+          "title": "Vücut Bölümleri 3 (Omuz, Dirsek, Karın, Sırt)",
+          "tier": "v2",
+          "driveId": "1ZatrJJkb1Avq3qlLEiDz0nzLxMrTrqmH",
+          "driveName": "Voxber_ADB_022_ADB022_Set03_Vucut_Bolumleri_3_Omuz_Dirsek_Karin_Sirt.pdf",
+          "sizeMb": 6.05,
+          "thumbUrl": "./thumbnails/thumb_1b8be902a2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZatrJJkb1Avq3qlLEiDz0nzLxMrTrqmH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZatrJJkb1Avq3qlLEiDz0nzLxMrTrqmH"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ADB.104",
+      "name": "Eylem Tanıma",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB104_Set01",
+          "title": "Temel Eylemler 1 (Su İçme, Elma Yeme, Uyuma, El Yıkama)",
+          "tier": "v2",
+          "driveId": "1iWyb8qKzMYOm9c4Z8BHqLlt1uFQIKgCy",
+          "driveName": "Voxber_ADB_104_ADB104_Set01_Temel_Eylemler_1_Su_Icme_Elma_Yeme_Uyuma_El_Yika.pdf",
+          "sizeMb": 4.56,
+          "thumbUrl": "./thumbnails/thumb_f8546c699a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1iWyb8qKzMYOm9c4Z8BHqLlt1uFQIKgCy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1iWyb8qKzMYOm9c4Z8BHqLlt1uFQIKgCy"
+        },
+        {
+          "id": "ADB104_Set02",
+          "title": "Temel Eylemler 2 (Koşma, Zıplama, Kitap Okuma, Top Atma)",
+          "tier": "v2",
+          "driveId": "1VmGRmDffeFPB8JXgct09jFK-e80qPL0S",
+          "driveName": "Voxber_ADB_104_ADB104_Set02_Temel_Eylemler_2_Kosma_Ziplama_Kitap_Okuma_Top_A.pdf",
+          "sizeMb": 3.65,
+          "thumbUrl": "./thumbnails/thumb_8bd09f2f72.webp",
+          "previewUrl": "https://drive.google.com/file/d/1VmGRmDffeFPB8JXgct09jFK-e80qPL0S/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1VmGRmDffeFPB8JXgct09jFK-e80qPL0S"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TEK BASAMAKLI YÖNERGELER",
+          "url": "https://www.sobe.org.tr/storage/files/DCeIJdGG6SW7Vj2l3Zsm9y9erVUpUnXzmwFnlwtk.pdf"
+        },
+        {
+          "title": "EYLEM KARTLARI MATERYALİ",
+          "url": "https://www.sobe.org.tr/storage/files/fdmZluxwpbPcy9yeZ8rhyyiiD0ZEJ6pGHfiszGrQ.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.268",
+      "name": "Eylem Adlandırma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED268_Set01",
+          "title": "Eylem Adlandırma 1 (Su İçme, Elma Yeme, Uyuma, El Yıkama)",
+          "tier": "v2",
+          "driveId": "1tCoOnlGJpYd3vooaiqKVFyFpn-Pj_N6G",
+          "driveName": "Voxber_IED_268_IED268_Set01_Eylem_Adlandirma_1_Su_Icme_Elma_Yeme_Uyuma_El_Yi.pdf",
+          "sizeMb": 4.56,
+          "thumbUrl": "./thumbnails/thumb_1191a6cd14.webp",
+          "previewUrl": "https://drive.google.com/file/d/1tCoOnlGJpYd3vooaiqKVFyFpn-Pj_N6G/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1tCoOnlGJpYd3vooaiqKVFyFpn-Pj_N6G"
+        },
+        {
+          "id": "IED268_Set02",
+          "title": "Eylem Adlandırma 2 (Koşma, Zıplama, Kitap Okuma, Top Atma)",
+          "tier": "v2",
+          "driveId": "12FoXx4AWf3_pGFhlToaQjPot3Jz-PGcL",
+          "driveName": "Voxber_IED_268_IED268_Set02_Eylem_Adlandirma_2_Kosma_Ziplama_Kitap_Okuma_Top.pdf",
+          "sizeMb": 3.65,
+          "thumbUrl": "./thumbnails/thumb_d7211e5e4e.webp",
+          "previewUrl": "https://drive.google.com/file/d/12FoXx4AWf3_pGFhlToaQjPot3Jz-PGcL/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=12FoXx4AWf3_pGFhlToaQjPot3Jz-PGcL"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "TEK BASAMAKLI YÖNERGELER",
+          "url": "https://www.sobe.org.tr/storage/files/DCeIJdGG6SW7Vj2l3Zsm9y9erVUpUnXzmwFnlwtk.pdf"
+        },
+        {
+          "title": "EYLEM KARTLARI MATERYALİ",
+          "url": "https://www.sobe.org.tr/storage/files/fdmZluxwpbPcy9yeZ8rhyyiiD0ZEJ6pGHfiszGrQ.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.088",
+      "name": "Nesne-Resim Tarif Etme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED088_Set01",
+          "title": "Nesne-Resim Tarif Etme Set 1 (Benekli Şemsiye, Okul Otobüsü, Çizgili Çanta, El Feneri)",
+          "tier": "v2",
+          "driveId": "1ufiYIOBUM4hYkxEupED4twxe2FCoX5OJ",
+          "driveName": "Voxber_IED_088_IED088_Set01_Nesne_Resim_Tarif_Etme_Set_1_Benekli_Semsiye_Oku.pdf",
+          "sizeMb": 4.22,
+          "thumbUrl": "./thumbnails/thumb_e27183f538.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ufiYIOBUM4hYkxEupED4twxe2FCoX5OJ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ufiYIOBUM4hYkxEupED4twxe2FCoX5OJ"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.163",
+      "name": "Şahıs Zamirleri",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED163_Set01",
+          "title": "Şahıs Zamirleri Set 1 (Ben, Sen, O, Onlar)",
+          "tier": "v2",
+          "driveId": "1NwraHgrx-fh1OJLmE-cA9UKkiJmBuXmO",
+          "driveName": "Voxber_IED_163_IED163_Set01_Sahis_Zamirleri_Set_1_Ben_Sen_O_Onlar.pdf",
+          "sizeMb": 3.9,
+          "thumbUrl": "./thumbnails/thumb_275b16b07f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NwraHgrx-fh1OJLmE-cA9UKkiJmBuXmO/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NwraHgrx-fh1OJLmE-cA9UKkiJmBuXmO"
+        },
+        {
+          "id": "IED163_Set02",
+          "title": "Şahıs Zamirleri Set 2 (Biz, Siz, O Kız, O Erkek)",
+          "tier": "v2",
+          "driveId": "1B7VcRbizmR2Q7EOUPj15_3iD18rbdkwd",
+          "driveName": "Voxber_IED_163_IED163_Set02_Sahis_Zamirleri_Set_2_Biz_Siz_O_Kiz_O_Erkek.pdf",
+          "sizeMb": 5.27,
+          "thumbUrl": "./thumbnails/thumb_ff8b5728db.webp",
+          "previewUrl": "https://drive.google.com/file/d/1B7VcRbizmR2Q7EOUPj15_3iD18rbdkwd/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1B7VcRbizmR2Q7EOUPj15_3iD18rbdkwd"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.301",
+      "name": "Evet/Hayır Kullanma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED301_Set01",
+          "title": "Evet/Hayır Kullanma Set 1 (Eylem Kartları)",
+          "tier": "v2",
+          "driveId": "1wRdHzmWoHgI-tIAPNCKEw85_UGs9xU3k",
+          "driveName": "Voxber_IED_301_IED301_Set01_Evet_Hayir_Kullanma_Set_1_Eylem_Kartlari.pdf",
+          "sizeMb": 7.25,
+          "thumbUrl": "./thumbnails/thumb_dfd78b41d1.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wRdHzmWoHgI-tIAPNCKEw85_UGs9xU3k/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wRdHzmWoHgI-tIAPNCKEw85_UGs9xU3k"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.229",
+      "name": "Basit Cümle Kullanma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED229_Set01",
+          "title": "Basit Cümle Kullanma Set 1 (Kız Kitap Okuyor, Kedi Süt İçiyor, Köpek Top Tutuyor, Çocuk Bisiklet Sürüyor)",
+          "tier": "v2",
+          "driveId": "1pYsPghI_LoKOgvxO6fTJ1UOHPeNN2yWy",
+          "driveName": "Voxber_IED_229_IED229_Set01_Basit_Cumle_Kullanma_Set_1_Kiz_Kitap_Okuyor_Kedi.pdf",
+          "sizeMb": 4.34,
+          "thumbUrl": "./thumbnails/thumb_c9cc736ab2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1pYsPghI_LoKOgvxO6fTJ1UOHPeNN2yWy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1pYsPghI_LoKOgvxO6fTJ1UOHPeNN2yWy"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "RESİMLERLE CÜMLE KURUYORUM - 1",
+          "url": "https://www.sobe.org.tr/storage/files/F0ryWeazCJOfGrbnaAM5SeF7mclQ0jOYNevuxRtm.pdf"
+        },
+        {
+          "title": "RESİMLERLE CÜMLE KURUYORUM -2",
+          "url": "https://www.sobe.org.tr/storage/files/hACTiAuq3z4o1plgtuHfwIAqcHn89w0D5sG9GWL7.pdf"
+        }
+      ]
+    },
+    {
+      "code": "ADB.088",
+      "name": "Genel Bilgi Sorularını Cevaplama (Resim/Yazıyla)",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB088_Set01",
+          "title": "Genel Bilgi Kartları Set 1 (İtfaiyeci, Doktor, Güneş, Ay ve Yıldızlar)",
+          "tier": "v2",
+          "driveId": "1ZEF195Kh2WnGffBaD4tXvquAnRQL4vhf",
+          "driveName": "Voxber_ADB_088_ADB088_Set01_Genel_Bilgi_Kartlari_Set_1_Itfaiyeci_Doktor_Gune.pdf",
+          "sizeMb": 6.97,
+          "thumbUrl": "./thumbnails/thumb_2fa2168890.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZEF195Kh2WnGffBaD4tXvquAnRQL4vhf/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZEF195Kh2WnGffBaD4tXvquAnRQL4vhf"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SB.001",
+      "name": "Alternatif Destekleyici İletişim Sistemleri Kullanma",
+      "domain": "Sosyal Beceriler",
+      "cardSizeCm": "5.0x5.0 (PECS)",
+      "sets": [
+        {
+          "id": "SB001_Set01",
+          "title": "PECS Temel İletişim Kartları Set 1 (Su, Elma, Tuvalet, Top, Yardım, Dur, Kitap, Müzik)",
+          "tier": "v2",
+          "driveId": "1HAbxOkifShxQlI9C74pmuDyAV3_nDWOT",
+          "driveName": "Voxber_SB_001_SB001_Set01_PECS_Temel_Iletisim_Kartlari_Set_1_Su_Elma_Tuval.pdf",
+          "sizeMb": 3.79,
+          "thumbUrl": "./thumbnails/thumb_e08b06c839.webp",
+          "previewUrl": "https://drive.google.com/file/d/1HAbxOkifShxQlI9C74pmuDyAV3_nDWOT/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1HAbxOkifShxQlI9C74pmuDyAV3_nDWOT"
+        },
+        {
+          "id": "SB001_Set02",
+          "title": "PECS Yiyecek ve Oyuncak Kartları Set 2 (Süt, Ekmek, Muz, Kurabiye, Araba, Yapboz, Salıncak, Tablet)",
+          "tier": "v2",
+          "driveId": "1ZpGwvra9NnvHeN8KyX6898mozzPCXKyQ",
+          "driveName": "Voxber_SB_001_SB001_Set02_PECS_Yiyecek_ve_Oyuncak_Kartlari_Set_2_Sut_Ekmek.pdf",
+          "sizeMb": 4.85,
+          "thumbUrl": "./thumbnails/thumb_d8903bcac8.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZpGwvra9NnvHeN8KyX6898mozzPCXKyQ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZpGwvra9NnvHeN8KyX6898mozzPCXKyQ"
+        },
+        {
+          "id": "SB001_Set03",
+          "title": "PECS Duygu ve İhtiyaç Kartları Set 3 (Mutlu, Üzgün, Kızgın, Yorgun, Aç, Susamış, Evet, Hayır)",
+          "tier": "v2",
+          "driveId": "17dxlyzgHSoZkSQ-yyk8DFMHzmkDfCnUQ",
+          "driveName": "Voxber_SB_001_SB001_Set03_PECS_Duygu_ve_Ihtiyac_Kartlari_Set_3_Mutlu_Uzgun.pdf",
+          "sizeMb": 6.76,
+          "thumbUrl": "./thumbnails/thumb_9ea5e66a0e.webp",
+          "previewUrl": "https://drive.google.com/file/d/17dxlyzgHSoZkSQ-yyk8DFMHzmkDfCnUQ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=17dxlyzgHSoZkSQ-yyk8DFMHzmkDfCnUQ"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "İLETİŞİM KARTI ÖRNEKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/kNsRKNZ2nUpnKQVDyVebM2v3sgRnE67GQk2gotTL.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EB.001",
+      "name": "Resimdeki Eylemi Taklit Etme",
+      "domain": "Eşleme Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "EB001_Set01",
+          "title": "Resimdeki Eylemi Taklit 1 (Su İçme, Elma Yeme, Uyuma, El Yıkama)",
+          "tier": "v2",
+          "driveId": "1dDob_HNJMZL8YhTbDRJbWI_sl8yAtt5Q",
+          "driveName": "Voxber_EB_001_EB001_Set01_Resimdeki_Eylemi_Taklit_1_Su_Icme_Elma_Yeme_Uyum.pdf",
+          "sizeMb": 4.56,
+          "thumbUrl": "./thumbnails/thumb_48ab67b639.webp",
+          "previewUrl": "https://drive.google.com/file/d/1dDob_HNJMZL8YhTbDRJbWI_sl8yAtt5Q/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1dDob_HNJMZL8YhTbDRJbWI_sl8yAtt5Q"
+        },
+        {
+          "id": "EB001_Set02",
+          "title": "Resimdeki Eylemi Taklit 2 (Koşma, Zıplama, Kitap Okuma, Top Atma)",
+          "tier": "v2",
+          "driveId": "11gZpLr_zoGf2BigEVB7BQtJUSXVaG3t2",
+          "driveName": "Voxber_EB_001_EB001_Set02_Resimdeki_Eylemi_Taklit_2_Kosma_Ziplama_Kitap_Ok.pdf",
+          "sizeMb": 3.65,
+          "thumbUrl": "./thumbnails/thumb_1989efd14b.webp",
+          "previewUrl": "https://drive.google.com/file/d/11gZpLr_zoGf2BigEVB7BQtJUSXVaG3t2/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=11gZpLr_zoGf2BigEVB7BQtJUSXVaG3t2"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.043",
+      "name": "Önce / Sonra Kavramlarını Kullanma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED043_Set01",
+          "title": "Önce-Sonra 1 (Bütün-Yenmiş Elma, Boş-Dolu Bardak)",
+          "tier": "v2",
+          "driveId": "1TVGHble1OtLkxdmrHdnBJBKkBejKLpf5",
+          "driveName": "Voxber_IED_043_IED043_Set01_Once_Sonra_1_Butun_Yenmis_Elma_Bos_Dolu_Bardak.pdf",
+          "sizeMb": 4.67,
+          "thumbUrl": "./thumbnails/thumb_9eb31edd22.webp",
+          "previewUrl": "https://drive.google.com/file/d/1TVGHble1OtLkxdmrHdnBJBKkBejKLpf5/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1TVGHble1OtLkxdmrHdnBJBKkBejKLpf5"
+        },
+        {
+          "id": "IED043_Set02",
+          "title": "Önce-Sonra 2 (Kapalı-Açık Şemsiye, Kirli-Temiz Ayakkabı)",
+          "tier": "v2",
+          "driveId": "1JSELakWWax3FjAPD6ManJ3MM-7KUXvVq",
+          "driveName": "Voxber_IED_043_IED043_Set02_Once_Sonra_2_Kapali_Acik_Semsiye_Kirli_Temiz_Aya.pdf",
+          "sizeMb": 7.26,
+          "thumbUrl": "./thumbnails/thumb_b155dd3729.webp",
+          "previewUrl": "https://drive.google.com/file/d/1JSELakWWax3FjAPD6ManJ3MM-7KUXvVq/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1JSELakWWax3FjAPD6ManJ3MM-7KUXvVq"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "037",
+      "name": "Neden-Sonuç Cümleleri Tamamlama",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "037_Set01",
+          "title": "Neden-Sonuç Kartları Set 1 (Yağmur-Şemsiye, Güneş-Eriyen Dondurma)",
+          "tier": "v2",
+          "driveId": "1roM7vpnZWndTUwIXGGGkh1e6NaU5tNP5",
+          "driveName": "Voxber_037_037_Set01_Neden_Sonuc_Kartlari_Set_1_Yagmur_Semsiye_Gunes_.pdf",
+          "sizeMb": 7.03,
+          "thumbUrl": "./thumbnails/thumb_cbdaebf8e4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1roM7vpnZWndTUwIXGGGkh1e6NaU5tNP5/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1roM7vpnZWndTUwIXGGGkh1e6NaU5tNP5"
+        },
+        {
+          "id": "037_Set02",
+          "title": "Neden-Sonuç Kartları Set 2 (Çok Şeker-Diş Ağrısı, Sulanan Çiçek-Büyüyen Çiçek)",
+          "tier": "v2",
+          "driveId": "1cX--m_7OhsPExQB9v7wokTGLXypGEkWW",
+          "driveName": "Voxber_037_037_Set02_Neden_Sonuc_Kartlari_Set_2_Cok_Seker_Dis_Agrisi_.pdf",
+          "sizeMb": 13.49,
+          "thumbUrl": "./thumbnails/thumb_46758adfef.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cX--m_7OhsPExQB9v7wokTGLXypGEkWW/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cX--m_7OhsPExQB9v7wokTGLXypGEkWW"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.247",
+      "name": "Öykü Sıralama",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED247_Set01",
+          "title": "Öykü Sıralama 1 (Tohumdan Çiçeğe, Elma Toplama)",
+          "tier": "v2",
+          "driveId": "1MSf5TrfYjyeqS4M31YlPy1ljorN-CKB0",
+          "driveName": "Voxber_IED_247_IED247_Set01_Oyku_Siralama_1_Tohumdan_Cicege_Elma_Toplama.pdf",
+          "sizeMb": 9.31,
+          "thumbUrl": "./thumbnails/thumb_58c0b8fde5.webp",
+          "previewUrl": "https://drive.google.com/file/d/1MSf5TrfYjyeqS4M31YlPy1ljorN-CKB0/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1MSf5TrfYjyeqS4M31YlPy1ljorN-CKB0"
+        },
+        {
+          "id": "IED247_Set02",
+          "title": "Öykü Sıralama 2 (Kardan Adam Yapma, El Yıkama)",
+          "tier": "v2",
+          "driveId": "1bWCHSaUYZZh8bRr95nGB_3NzqnyOO1kN",
+          "driveName": "Voxber_IED_247_IED247_Set02_Oyku_Siralama_2_Kardan_Adam_Yapma_El_Yikama.pdf",
+          "sizeMb": 11.83,
+          "thumbUrl": "./thumbnails/thumb_47666795a1.webp",
+          "previewUrl": "https://drive.google.com/file/d/1bWCHSaUYZZh8bRr95nGB_3NzqnyOO1kN/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1bWCHSaUYZZh8bRr95nGB_3NzqnyOO1kN"
+        },
+        {
+          "id": "IED247_Set03",
+          "title": "Öykü Sıralama 3 (Market Alışverişi, Doktor Muayenesi)",
+          "tier": "v2",
+          "driveId": "1D2DFNZoVGvMlXYO9sawHdpHNcoV4K5tV",
+          "driveName": "Voxber_IED_247_IED247_Set03_Oyku_Siralama_3_Market_Alisverisi_Doktor_Muayene.pdf",
+          "sizeMb": 19.6,
+          "thumbUrl": "./thumbnails/thumb_ba42233349.webp",
+          "previewUrl": "https://drive.google.com/file/d/1D2DFNZoVGvMlXYO9sawHdpHNcoV4K5tV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1D2DFNZoVGvMlXYO9sawHdpHNcoV4K5tV"
+        },
+        {
+          "id": "IED247_Set04",
+          "title": "Öykü Sıralama 4 (Fidan Dikme, Salata Hazırlama)",
+          "tier": "v2",
+          "driveId": "1b745v-f1_Z82IAyJPBvTl9YfoAKapQzL",
+          "driveName": "Voxber_IED_247_IED247_Set04_Oyku_Siralama_4_Fidan_Dikme_Salata_Hazirlama.pdf",
+          "sizeMb": 13.4,
+          "thumbUrl": "./thumbnails/thumb_fb0e670e8a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1b745v-f1_Z82IAyJPBvTl9YfoAKapQzL/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1b745v-f1_Z82IAyJPBvTl9YfoAKapQzL"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "OLAY SIRALAMA KARTLARI (3'LÜ)",
+          "url": "https://www.sobe.org.tr/storage/files/1zi74pJqANQDfZ9NfnCNR4Tpe6J6VEd17mjajQgt.pdf"
+        },
+        {
+          "title": "OLAY SIRALAMA KARTLARI (5'Lİ)",
+          "url": "https://www.sobe.org.tr/storage/files/DbIwjYK4XLsXDDwPwFkFbItxulfsgXboUVYc84Q4.pdf"
+        },
+        {
+          "title": "OLAY SIRALAMA KARTLARI (4'LÜ)",
+          "url": "https://www.sobe.org.tr/storage/files/tkW9jUG7IEYci9fTGBBwByIQHhzxlUbfcaAeebKG.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.203",
+      "name": "Soru Cevaplama: Bu Resimde Yanlış Olan Ne?",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED203_Set01",
+          "title": "Bu Resimde Yanlış Olan Ne? Set 1",
+          "tier": "v2",
+          "driveId": "1VqZZEDpZFUIx7iNYLt0xzJh2-RHU1-HV",
+          "driveName": "Voxber_IED_203_IED203_Set01_Bu_Resimde_Yanlis_Olan_Ne_Set_1.pdf",
+          "sizeMb": 24.12,
+          "thumbUrl": "./thumbnails/thumb_b3bcddaa4e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1VqZZEDpZFUIx7iNYLt0xzJh2-RHU1-HV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1VqZZEDpZFUIx7iNYLt0xzJh2-RHU1-HV"
+        },
+        {
+          "id": "IED203_Set02",
+          "title": "Bu Resimde Yanlış Olan Ne? Set 2 (Buzdolabında Ayakkabı, Odada Bisiklet)",
+          "tier": "v2",
+          "driveId": "1S5Uyta6lLSyJoU6b42b3WGnFXXLy4Rvy",
+          "driveName": "Voxber_IED_203_IED203_Set02_Bu_Resimde_Yanlis_Olan_Ne_Set_2_Buzdolabinda_Aya.pdf",
+          "sizeMb": 24.08,
+          "thumbUrl": "./thumbnails/thumb_5cb6967fd6.webp",
+          "previewUrl": "https://drive.google.com/file/d/1S5Uyta6lLSyJoU6b42b3WGnFXXLy4Rvy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1S5Uyta6lLSyJoU6b42b3WGnFXXLy4Rvy"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "YANLIŞ OLANI BUL ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ajDHtTKlmZCyF9YKa5TLvphAUiuOIbX2Q5MlVTBl.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.288",
+      "name": "5N1K",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED288_Set01",
+          "title": "5N1K Sahne Kartları Set 1 (Piknik ve Okul Yolu)",
+          "tier": "v2",
+          "driveId": "1fvLPvIJ39xaBiSeEwXj2gRJCIgeP5pHO",
+          "driveName": "Voxber_IED_288_IED288_Set01_5N1K_Sahne_Kartlari_Set_1_Piknik_ve_Okul_Yolu.pdf",
+          "sizeMb": 25.77,
+          "thumbUrl": "./thumbnails/thumb_3ebccbd755.webp",
+          "previewUrl": "https://drive.google.com/file/d/1fvLPvIJ39xaBiSeEwXj2gRJCIgeP5pHO/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1fvLPvIJ39xaBiSeEwXj2gRJCIgeP5pHO"
+        },
+        {
+          "id": "IED288_Set02",
+          "title": "5N1K Odak KİM? (Doktor, İtfaiyeci, Öğretmen, Aşçı)",
+          "tier": "v2",
+          "driveId": "1ZUW4Yn81gh4MlfN98Ni-DkfU6es_Nnuz",
+          "driveName": "Voxber_IED_288_IED288_Set02_5N1K_Odak_KIM_Doktor_Itfaiyeci_Ogretmen_Asci.pdf",
+          "sizeMb": 12.1,
+          "thumbUrl": "./thumbnails/thumb_5f7661547e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZUW4Yn81gh4MlfN98Ni-DkfU6es_Nnuz/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZUW4Yn81gh4MlfN98Ni-DkfU6es_Nnuz"
+        },
+        {
+          "id": "IED288_Set03",
+          "title": "5N1K Odak NE YAPIYOR? (Koşma, Zıplama, Okuma, Top Atma)",
+          "tier": "v2",
+          "driveId": "1uogknMjj-F-JRSoRtO1eu8lzuiHhAgxH",
+          "driveName": "Voxber_IED_288_IED288_Set03_5N1K_Odak_NE_YAPIYOR_Kosma_Ziplama_Okuma_Top_Atm.pdf",
+          "sizeMb": 6.33,
+          "thumbUrl": "./thumbnails/thumb_136cd38051.webp",
+          "previewUrl": "https://drive.google.com/file/d/1uogknMjj-F-JRSoRtO1eu8lzuiHhAgxH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1uogknMjj-F-JRSoRtO1eu8lzuiHhAgxH"
+        },
+        {
+          "id": "IED288_Set04",
+          "title": "5N1K Odak NEREDE? (Hastane, Market, Kütüphane, Plaj)",
+          "tier": "v2",
+          "driveId": "1IvyZg_rY2JeLOr1Lo1x-2p0-kDlf1Nna",
+          "driveName": "Voxber_IED_288_IED288_Set04_5N1K_Odak_NEREDE_Hastane_Market_Kutuphane_Plaj.pdf",
+          "sizeMb": 19.98,
+          "thumbUrl": "./thumbnails/thumb_9ad629ceb2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1IvyZg_rY2JeLOr1Lo1x-2p0-kDlf1Nna/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1IvyZg_rY2JeLOr1Lo1x-2p0-kDlf1Nna"
+        },
+        {
+          "id": "IED288_Set05",
+          "title": "5N1K Odak NE ZAMAN? (Sabah, Öğlen, Akşam, Gece)",
+          "tier": "v2",
+          "driveId": "16SSsFdsQODp9ZGoPhT898w2K_VKw-deC",
+          "driveName": "Voxber_IED_288_IED288_Set05_5N1K_Odak_NE_ZAMAN_Sabah_Oglen_Aksam_Gece.pdf",
+          "sizeMb": 25.21,
+          "thumbUrl": "./thumbnails/thumb_aa069ca06f.webp",
+          "previewUrl": "https://drive.google.com/file/d/16SSsFdsQODp9ZGoPhT898w2K_VKw-deC/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=16SSsFdsQODp9ZGoPhT898w2K_VKw-deC"
+        },
+        {
+          "id": "IED288_Set06",
+          "title": "5N1K Odak NASIL? (Doğum Günü Mutlu ve Kırık Oyuncak Üzgün)",
+          "tier": "v2",
+          "driveId": "1XORas6CjFIrQzBySfSYMcopPu_B61Gl3",
+          "driveName": "Voxber_IED_288_IED288_Set06_5N1K_Odak_NASIL_Dogum_Gunu_Mutlu_ve_Kirik_Oyunca.pdf",
+          "sizeMb": 34.51,
+          "thumbUrl": "./thumbnails/thumb_0303e6e1fe.webp",
+          "previewUrl": "https://drive.google.com/file/d/1XORas6CjFIrQzBySfSYMcopPu_B61Gl3/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1XORas6CjFIrQzBySfSYMcopPu_B61Gl3"
+        },
+        {
+          "id": "IED288_Set07",
+          "title": "5N1K Odak NİÇİN? (Yağmurda Şemsiye ve Diş Ağrısı)",
+          "tier": "v2",
+          "driveId": "1DuGAoiLVkWT927R3YUeew-NdVV9WTAp4",
+          "driveName": "Voxber_IED_288_IED288_Set07_5N1K_Odak_NICIN_Yagmurda_Semsiye_ve_Dis_Agrisi.pdf",
+          "sizeMb": 36.35,
+          "thumbUrl": "./thumbnails/thumb_a446fc320d.webp",
+          "previewUrl": "https://drive.google.com/file/d/1DuGAoiLVkWT927R3YUeew-NdVV9WTAp4/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1DuGAoiLVkWT927R3YUeew-NdVV9WTAp4"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE ZAMAN?)",
+          "url": "https://www.sobe.org.tr/storage/files/5p9DfPyKZ1fMz96GlCP0oWxbhra16DDJYiacEBA7.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (SOBE)",
+          "url": "https://www.sobe.org.tr/storage/files/7DNWBP9TqUlJnxErCGYnyLyCv5e6Z3y6LUNdWlwn.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE OLDU?)",
+          "url": "https://www.sobe.org.tr/storage/files/EKTrZeZHSs5BN602w3zFeBTuBtpCJkeH6Gs5mnu9.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NEDEN/NASIL?)",
+          "url": "https://www.sobe.org.tr/storage/files/FnNSJIx9bZi5qmeA9wC6Q6ocbFypV0xPJcXu62rz.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE?)",
+          "url": "https://www.sobe.org.tr/storage/files/OtGKsgauWHtoQuVqmr7yZ0H40s9pFIvXGoDipNZB.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (KİM?)",
+          "url": "https://www.sobe.org.tr/storage/files/tbJ7XoUegobVn5TKhqMstG1DKdgXXzV8gx9u8iKf.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NEREDE?)",
+          "url": "https://www.sobe.org.tr/storage/files/xbzdgYJm7PQMlLcSeXvRcXcrcai6t2xIkMNT3pHg.pdf"
+        }
+      ]
+    },
+    {
+      "code": "033",
+      "name": "5N1K Soruları Cevaplama",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "033_Set01",
+          "title": "5N1K Soruları Cevaplama Set 1 (Piknik ve Okul Yolu)",
+          "tier": "v2",
+          "driveId": "1Ib-Yw9w9EAyiABE-XF6rrANoQwkVjXke",
+          "driveName": "Voxber_033_033_Set01_5N1K_Sorulari_Cevaplama_Set_1_Piknik_ve_Okul_Yol.pdf",
+          "sizeMb": 25.77,
+          "thumbUrl": "./thumbnails/thumb_edbc969c95.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Ib-Yw9w9EAyiABE-XF6rrANoQwkVjXke/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Ib-Yw9w9EAyiABE-XF6rrANoQwkVjXke"
+        },
+        {
+          "id": "033_Set02",
+          "title": "5N1K Soruları Cevaplama: KİM? (Set 2)",
+          "tier": "v2",
+          "driveId": "1U4xWvUEPrORhz_2ZafdbLSiGmEIJ78ph",
+          "driveName": "Voxber_033_033_Set02_5N1K_Sorulari_Cevaplama_KIM_Set_2.pdf",
+          "sizeMb": 12.1,
+          "thumbUrl": "./thumbnails/thumb_ac1a9b2111.webp",
+          "previewUrl": "https://drive.google.com/file/d/1U4xWvUEPrORhz_2ZafdbLSiGmEIJ78ph/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1U4xWvUEPrORhz_2ZafdbLSiGmEIJ78ph"
+        },
+        {
+          "id": "033_Set03",
+          "title": "5N1K Soruları Cevaplama: NE YAPIYOR? (Set 3)",
+          "tier": "v2",
+          "driveId": "1K20J8bcQ1lyA1N0fV6s7SgKCUC-e0V8O",
+          "driveName": "Voxber_033_033_Set03_5N1K_Sorulari_Cevaplama_NE_YAPIYOR_Set_3.pdf",
+          "sizeMb": 6.33,
+          "thumbUrl": "./thumbnails/thumb_4c6a3751a4.webp",
+          "previewUrl": "https://drive.google.com/file/d/1K20J8bcQ1lyA1N0fV6s7SgKCUC-e0V8O/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1K20J8bcQ1lyA1N0fV6s7SgKCUC-e0V8O"
+        },
+        {
+          "id": "033_Set04",
+          "title": "5N1K Soruları Cevaplama: NEREDE? (Set 4)",
+          "tier": "v2",
+          "driveId": "1wefvxq0f7JEW29_rU7Xyu7TLxBKv3Q84",
+          "driveName": "Voxber_033_033_Set04_5N1K_Sorulari_Cevaplama_NEREDE_Set_4.pdf",
+          "sizeMb": 19.98,
+          "thumbUrl": "./thumbnails/thumb_18de973948.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wefvxq0f7JEW29_rU7Xyu7TLxBKv3Q84/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wefvxq0f7JEW29_rU7Xyu7TLxBKv3Q84"
+        },
+        {
+          "id": "033_Set05",
+          "title": "5N1K Soruları Cevaplama: NE ZAMAN? (Set 5)",
+          "tier": "v2",
+          "driveId": "123salA8Jq_BiHyPalIsjlJi2_WlXLShb",
+          "driveName": "Voxber_033_033_Set05_5N1K_Sorulari_Cevaplama_NE_ZAMAN_Set_5.pdf",
+          "sizeMb": 25.21,
+          "thumbUrl": "./thumbnails/thumb_63aaaa8293.webp",
+          "previewUrl": "https://drive.google.com/file/d/123salA8Jq_BiHyPalIsjlJi2_WlXLShb/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=123salA8Jq_BiHyPalIsjlJi2_WlXLShb"
+        },
+        {
+          "id": "033_Set06",
+          "title": "5N1K Soruları Cevaplama: NASIL? (Set 6)",
+          "tier": "v2",
+          "driveId": "1d2wsHGB4JUdg_hpCd0gSLmKhPaGtUZCX",
+          "driveName": "Voxber_033_033_Set06_5N1K_Sorulari_Cevaplama_NASIL_Set_6.pdf",
+          "sizeMb": 34.51,
+          "thumbUrl": "./thumbnails/thumb_3b931f925c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1d2wsHGB4JUdg_hpCd0gSLmKhPaGtUZCX/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1d2wsHGB4JUdg_hpCd0gSLmKhPaGtUZCX"
+        },
+        {
+          "id": "033_Set07",
+          "title": "5N1K Soruları Cevaplama: NİÇİN? (Set 7)",
+          "tier": "v2",
+          "driveId": "1b820EDsBgoClONzKHKmhwOcq4tU0h647",
+          "driveName": "Voxber_033_033_Set07_5N1K_Sorulari_Cevaplama_NICIN_Set_7.pdf",
+          "sizeMb": 36.35,
+          "thumbUrl": "./thumbnails/thumb_e83b358049.webp",
+          "previewUrl": "https://drive.google.com/file/d/1b820EDsBgoClONzKHKmhwOcq4tU0h647/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1b820EDsBgoClONzKHKmhwOcq4tU0h647"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE ZAMAN?)",
+          "url": "https://www.sobe.org.tr/storage/files/5p9DfPyKZ1fMz96GlCP0oWxbhra16DDJYiacEBA7.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (SOBE)",
+          "url": "https://www.sobe.org.tr/storage/files/7DNWBP9TqUlJnxErCGYnyLyCv5e6Z3y6LUNdWlwn.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE OLDU?)",
+          "url": "https://www.sobe.org.tr/storage/files/EKTrZeZHSs5BN602w3zFeBTuBtpCJkeH6Gs5mnu9.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NEDEN/NASIL?)",
+          "url": "https://www.sobe.org.tr/storage/files/FnNSJIx9bZi5qmeA9wC6Q6ocbFypV0xPJcXu62rz.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NE?)",
+          "url": "https://www.sobe.org.tr/storage/files/OtGKsgauWHtoQuVqmr7yZ0H40s9pFIvXGoDipNZB.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (KİM?)",
+          "url": "https://www.sobe.org.tr/storage/files/tbJ7XoUegobVn5TKhqMstG1DKdgXXzV8gx9u8iKf.pdf"
+        },
+        {
+          "title": "5N1K SORULARINI CEVAPLAMA (NEREDE?)",
+          "url": "https://www.sobe.org.tr/storage/files/xbzdgYJm7PQMlLcSeXvRcXcrcai6t2xIkMNT3pHg.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.289",
+      "name": "Resimdeki Soruları Cevaplandırma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED289_Set01",
+          "title": "Resimdeki Soruları Cevaplandırma Set 1 (Çiftlik ve Mutfak)",
+          "tier": "v2",
+          "driveId": "1LrTqBFZvFnefYaHk7iL-GKxUo1dSftBt",
+          "driveName": "Voxber_IED_289_IED289_Set01_Resimdeki_Sorulari_Cevaplandirma_Set_1_Ciftlik_v.pdf",
+          "sizeMb": 19.82,
+          "thumbUrl": "./thumbnails/thumb_747a914b6b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LrTqBFZvFnefYaHk7iL-GKxUo1dSftBt/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LrTqBFZvFnefYaHk7iL-GKxUo1dSftBt"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.304",
+      "name": "Zihin Kuramı",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED304_Set01",
+          "title": "Zihin Kuramı Set 1 (Yanlış İnanç ve Duygu Anlama)",
+          "tier": "v2",
+          "driveId": "18q_fQraJFOB4cPtp0ZmzKR1bz1vlee-i",
+          "driveName": "Voxber_IED_304_IED304_Set01_Zihin_Kurami_Set_1_Yanlis_Inanc_ve_Duygu_Anlama.pdf",
+          "sizeMb": 24.66,
+          "thumbUrl": "./thumbnails/thumb_b8e60fd8b4.webp",
+          "previewUrl": "https://drive.google.com/file/d/18q_fQraJFOB4cPtp0ZmzKR1bz1vlee-i/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=18q_fQraJFOB4cPtp0ZmzKR1bz1vlee-i"
+        },
+        {
+          "id": "IED304_Set02",
+          "title": "Zihin Kuramı Set 2 (Kutudaki Kalem ve İstek Anlama)",
+          "tier": "v2",
+          "driveId": "1wPtb92ebTglT0AUzX-PQQwMrlksJM0gp",
+          "driveName": "Voxber_IED_304_IED304_Set02_Zihin_Kurami_Set_2_Kutudaki_Kalem_ve_Istek_Anlam.pdf",
+          "sizeMb": 25.27,
+          "thumbUrl": "./thumbnails/thumb_3f7354d59f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wPtb92ebTglT0AUzX-PQQwMrlksJM0gp/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wPtb92ebTglT0AUzX-PQQwMrlksJM0gp"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "DUYGULARI TANIMA ETKİNLİKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/LSbAIMJ5ACV5nOTKkdPfUsf60OKs9Eiv1AMqtDQX.pdf"
+        },
+        {
+          "title": "ZİHİN KURAMI ETKİNLİKLERİ-1",
+          "url": "https://www.sobe.org.tr/storage/files/OjiWW3w0UMDkajzFCZo5ai81NkwMYgL527HsRPLE.pdf"
+        },
+        {
+          "title": "ZİHİN KURAMI ETKİNLİKLERİ-2",
+          "url": "https://www.sobe.org.tr/storage/files/Yms7G5JxpAsjuCbZcxPJrc0qvjOBwQjuVRzin2lv.pdf"
+        },
+        {
+          "title": "ZİHİN KURAMI ETKİNLİKLERİ-3",
+          "url": "https://www.sobe.org.tr/storage/files/bgjlLp7sVRLubk8dAj3Nif61Pu1FojYEYnNoHEFZ.pdf"
+        },
+        {
+          "title": "SOBE PERSPEKTİF ALMA ÇALIŞMALARI",
+          "url": "https://www.sobe.org.tr/storage/files/j0vSII1MOno0F9meHBMSprcCFf9SJnvxjRGdAgG2.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.060",
+      "name": "Fotoğraf İpuçlarını Kullanarak Sohbet Başlatma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED060_Set01",
+          "title": "Fotoğraf İpuçlarıyla Sohbet Başlatma Set 1 (Doğum Günü ve Plaj)",
+          "tier": "v2",
+          "driveId": "1dJduUEVY3vneuqT21YOpJpULG1pG5Boi",
+          "driveName": "Voxber_IED_060_IED060_Set01_Fotograf_Ipuclariyla_Sohbet_Baslatma_Set_1_Dogum.pdf",
+          "sizeMb": 22.57,
+          "thumbUrl": "./thumbnails/thumb_7e2752ce4f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1dJduUEVY3vneuqT21YOpJpULG1pG5Boi/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1dJduUEVY3vneuqT21YOpJpULG1pG5Boi"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ADB.005",
+      "name": "Hikaye Kitabından Resim İşaret Etme",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "ADB005_Set01",
+          "title": "Hikaye Kitabından Resim İşaret Etme Set 1 (Orman ve Oyun Parkı)",
+          "tier": "v2",
+          "driveId": "1JyBG6jhf4othlOy_99oIpHnrMeq1DzHH",
+          "driveName": "Voxber_ADB_005_ADB005_Set01_Hikaye_Kitabindan_Resim_Isaret_Etme_Set_1_Orman_.pdf",
+          "sizeMb": 21.02,
+          "thumbUrl": "./thumbnails/thumb_019756560f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1JyBG6jhf4othlOy_99oIpHnrMeq1DzHH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1JyBG6jhf4othlOy_99oIpHnrMeq1DzHH"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SOBE KONUŞMA KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/3KKckzlv1Mw76C9U4wTKhAgNij0bEGU0zZDjHJrP.pdf"
+        },
+        {
+          "title": "SOBE SES KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/sKXdU5HYoQHa0lQXEcylIcbwtfYbrWAYuiZvtplc.pdf"
+        },
+        {
+          "title": "SOHBET KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/ygy8lIDapYU5Bultmp23yXl1B5Ti8iHunDUR0uNa.pdf"
+        }
+      ]
+    },
+    {
+      "code": "ADB.077",
+      "name": "Ne Yapmalıyız ?",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "ADB077_Set01",
+          "title": "Ne Yapmalıyız? Set 1 (Dökülen Süt ve Yaya Geçidi)",
+          "tier": "v2",
+          "driveId": "1XI6Onk372ae1BOzuJlm3RKo22RkM88rH",
+          "driveName": "Voxber_ADB_077_ADB077_Set01_Ne_Yapmaliyiz_Set_1_Dokulen_Sut_ve_Yaya_Gecidi.pdf",
+          "sizeMb": 23.32,
+          "thumbUrl": "./thumbnails/thumb_2fe6071be2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1XI6Onk372ae1BOzuJlm3RKo22RkM88rH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1XI6Onk372ae1BOzuJlm3RKo22RkM88rH"
+        },
+        {
+          "id": "ADB077_Set02",
+          "title": "Ne Yapmalıyız? Set 2 (Yere Düşen Arkadaş ve Kırılan Bardak)",
+          "tier": "v2",
+          "driveId": "1j3bGnMEteC3jN_hS2LyQsCQMFwSnnWbe",
+          "driveName": "Voxber_ADB_077_ADB077_Set02_Ne_Yapmaliyiz_Set_2_Yere_Dusen_Arkadas_ve_Kirila.pdf",
+          "sizeMb": 24.38,
+          "thumbUrl": "./thumbnails/thumb_4800781385.webp",
+          "previewUrl": "https://drive.google.com/file/d/1j3bGnMEteC3jN_hS2LyQsCQMFwSnnWbe/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1j3bGnMEteC3jN_hS2LyQsCQMFwSnnWbe"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "027",
+      "name": "Etkinlik Çizelgesi Takip Etme",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4 + 4.5x4.5",
+      "sets": [
+        {
+          "id": "027_Set01",
+          "title": "Etkinlik Çizelgesi Panosu ve Kesimlik Kartlar Set 1",
+          "tier": "v2",
+          "driveId": "11Kaw2WRXaV2tkpFfaBsmbHcWspIa0O28",
+          "driveName": "Voxber_027_027_Set01_Etkinlik_Cizelgesi_Panosu_ve_Kesimlik_Kartlar_Se.pdf",
+          "sizeMb": 8.22,
+          "thumbUrl": "./thumbnails/thumb_1ffbb894ee.webp",
+          "previewUrl": "https://drive.google.com/file/d/11Kaw2WRXaV2tkpFfaBsmbHcWspIa0O28/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=11Kaw2WRXaV2tkpFfaBsmbHcWspIa0O28"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "GÜNLÜK RUTİNLER VE ÇİZELGE ÖRNEKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ml07gzrVk4Puh26qp7RSfA5sGM13qlZBYgbPFCus.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EC.011",
+      "name": "Legodan Model Yaparak Çizelge Takip Etme",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "EC011_Set01",
+          "title": "Legodan Model Yapma Çizelgesi (Kule, Köprü, Merdiven)",
+          "tier": "v2",
+          "driveId": "1Pc11Q2ZOVeJNJLS7gaUXm5JxkXMO4I1h",
+          "driveName": "Voxber_EC_011_EC011_Set01_Legodan_Model_Yapma_Cizelgesi_Kule_Kopru_Merdive.pdf",
+          "sizeMb": 0.03,
+          "thumbUrl": "./thumbnails/thumb_87cc0c8bca.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Pc11Q2ZOVeJNJLS7gaUXm5JxkXMO4I1h/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Pc11Q2ZOVeJNJLS7gaUXm5JxkXMO4I1h"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EC.016",
+      "name": "Etkinlik Çizelgesini Takip Etme: Harf, Sayı ya da Resim İpucu Kullanma",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "EC016_Set01",
+          "title": "Sayı, Harf ve Şekil İpuçlu Etkinlik Çizelgesi",
+          "tier": "v2",
+          "driveId": "1xZzSXXZz9ZMhJoUh8hfvp0aOui2iEI-J",
+          "driveName": "Voxber_EC_016_EC016_Set01_Sayi_Harf_ve_Sekil_Ipuclu_Etkinlik_Cizelgesi.pdf",
+          "sizeMb": 2.7,
+          "thumbUrl": "./thumbnails/thumb_e90c17e3e2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1xZzSXXZz9ZMhJoUh8hfvp0aOui2iEI-J/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1xZzSXXZz9ZMhJoUh8hfvp0aOui2iEI-J"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "GÜNLÜK RUTİNLER VE ÇİZELGE ÖRNEKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ml07gzrVk4Puh26qp7RSfA5sGM13qlZBYgbPFCus.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EC.029",
+      "name": "Fotoğraflı Etkinlik Çizelgesi Takip Etme",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4 + 4.0x4.0",
+      "sets": [
+        {
+          "id": "EC029_Set01",
+          "title": "Fotoğraflı Etkinlik Çizelgesi Set 1 (8 Eylem)",
+          "tier": "v2",
+          "driveId": "1NS5_eSXOLmlf2wpmAY4fpunoW6k_FaqR",
+          "driveName": "Voxber_EC_029_EC029_Set01_Fotografli_Etkinlik_Cizelgesi_Set_1_8_Eylem.pdf",
+          "sizeMb": 4.57,
+          "thumbUrl": "./thumbnails/thumb_64a405ead7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NS5_eSXOLmlf2wpmAY4fpunoW6k_FaqR/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NS5_eSXOLmlf2wpmAY4fpunoW6k_FaqR"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "GÜNLÜK RUTİNLER VE ÇİZELGE ÖRNEKLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/ml07gzrVk4Puh26qp7RSfA5sGM13qlZBYgbPFCus.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EC.051",
+      "name": "Çizelge Takip Ederek Spor Hareketlerini Yapma",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4 + 5.2x5.2",
+      "sets": [
+        {
+          "id": "EC051_Set01",
+          "title": "Spor Hareketleri Çizelgesi (Isınma ve Denge)",
+          "tier": "v2",
+          "driveId": "1EMIfECHYdpu8ddu7vYSykhTmDmSQsAAI",
+          "driveName": "Voxber_EC_051_EC051_Set01_Spor_Hareketleri_Cizelgesi_Isinma_ve_Denge.pdf",
+          "sizeMb": 0.03,
+          "thumbUrl": "./thumbnails/thumb_4e9fa811fc.webp",
+          "previewUrl": "https://drive.google.com/file/d/1EMIfECHYdpu8ddu7vYSykhTmDmSQsAAI/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1EMIfECHYdpu8ddu7vYSykhTmDmSQsAAI"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ÖZB.050",
+      "name": "El Yıkama",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "OZB050_Set01",
+          "title": "El Yıkama Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1wCYAhg7CDLOSV5k7lG6Dqi_1OZQ3NOy2",
+          "driveName": "Voxber_OZB_050_OZB050_Set01_El_Yikama_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 8.86,
+          "thumbUrl": "./thumbnails/thumb_11aaa9d403.webp",
+          "previewUrl": "https://drive.google.com/file/d/1wCYAhg7CDLOSV5k7lG6Dqi_1OZQ3NOy2/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1wCYAhg7CDLOSV5k7lG6Dqi_1OZQ3NOy2"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ÖZB.085",
+      "name": "Diş Fırçalama",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "OZB085_Set01",
+          "title": "Diş Fırçalama Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1GO1b2NAAsW2clKBbtnPkMnT4k8v3a6gD",
+          "driveName": "Voxber_OZB_085_OZB085_Set01_Dis_Fircalama_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_e47217be05.webp",
+          "previewUrl": "https://drive.google.com/file/d/1GO1b2NAAsW2clKBbtnPkMnT4k8v3a6gD/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1GO1b2NAAsW2clKBbtnPkMnT4k8v3a6gD"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ÖZB.026",
+      "name": "Kendi Başına Giyinme Ve Soyunma",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "OZB026_Set01",
+          "title": "Kendi Başına Giyinme Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1yZP7oio8r9FubVUgXu_oJ85M8hhsjVh8",
+          "driveName": "Voxber_OZB_026_OZB026_Set01_Kendi_Basina_Giyinme_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_f1131c132b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1yZP7oio8r9FubVUgXu_oJ85M8hhsjVh8/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1yZP7oio8r9FubVUgXu_oJ85M8hhsjVh8"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ÖZB.030",
+      "name": "Mont, Ceket ya da Kazak Giyme",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "OZB030_Set01",
+          "title": "Mont ve Ceket Giyme Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1NbPm9iQ_s3hezrliTSB_YjAZ7RHczXwj",
+          "driveName": "Voxber_OZB_030_OZB030_Set01_Mont_ve_Ceket_Giyme_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_1ec9f9f227.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NbPm9iQ_s3hezrliTSB_YjAZ7RHczXwj/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NbPm9iQ_s3hezrliTSB_YjAZ7RHczXwj"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ÖZB.102",
+      "name": "Tuvalet Becerilerini Kazanma (Belirti)",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "OZB102_Set01",
+          "title": "Tuvalet Becerileri Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "17O7-PEQrcUybLfESmnTAaw5Q6WdoXLz7",
+          "driveName": "Voxber_OZB_102_OZB102_Set01_Tuvalet_Becerileri_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_6ae1de7fc1.webp",
+          "previewUrl": "https://drive.google.com/file/d/17O7-PEQrcUybLfESmnTAaw5Q6WdoXLz7/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=17O7-PEQrcUybLfESmnTAaw5Q6WdoXLz7"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "GYB.024",
+      "name": "Sandviç Yapma",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "GYB024_Set01",
+          "title": "Sandviç Yapma Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1cCnA5l0nJjYC8PhXI7r3LCCettenLMwV",
+          "driveName": "Voxber_GYB_024_GYB024_Set01_Sandvic_Yapma_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_ad7f6fdc99.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cCnA5l0nJjYC8PhXI7r3LCCettenLMwV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cCnA5l0nJjYC8PhXI7r3LCCettenLMwV"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "GYB.067",
+      "name": "Çamaşır Katlama",
+      "domain": "Özbakım ve Günlük Yaşam Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "GYB067_Set01",
+          "title": "Çamaşır Katlama Adım Şeridi (4 Adım)",
+          "tier": "v2",
+          "driveId": "1Cq2TkLpTSy3o3MNJbXmwOW-c92-0pGco",
+          "driveName": "Voxber_GYB_067_GYB067_Set01_Camasir_Katlama_Adim_Seridi_4_Adim.pdf",
+          "sizeMb": 2.69,
+          "thumbUrl": "./thumbnails/thumb_f3ccb20bf5.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Cq2TkLpTSy3o3MNJbXmwOW-c92-0pGco/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Cq2TkLpTSy3o3MNJbXmwOW-c92-0pGco"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SNB.002",
+      "name": "Boyama",
+      "domain": "Sanat ve İnce Motor Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "SNB002_Set01",
+          "title": "Boyama Kalın Çizgili Şekiller (Kolay)",
+          "tier": "v2",
+          "driveId": "1lHHvvpIh0Yfcc0oJV4Nw2zP3hK1x-OC0",
+          "driveName": "Voxber_SNB_002_SNB002_Set01_Boyama_Kalin_Cizgili_Sekiller_Kolay.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_65c65f3981.webp",
+          "previewUrl": "https://drive.google.com/file/d/1lHHvvpIh0Yfcc0oJV4Nw2zP3hK1x-OC0/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1lHHvvpIh0Yfcc0oJV4Nw2zP3hK1x-OC0"
+        },
+        {
+          "id": "SNB002_Set02",
+          "title": "Boyama Vektörel Figürler (Orta)",
+          "tier": "v2",
+          "driveId": "1bGp8u4mEKilU3kV6_6JXmvEgRR3JSiLy",
+          "driveName": "Voxber_SNB_002_SNB002_Set02_Boyama_Vektorel_Figurler_Orta.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_88e9b9e514.webp",
+          "previewUrl": "https://drive.google.com/file/d/1bGp8u4mEKilU3kV6_6JXmvEgRR3JSiLy/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1bGp8u4mEKilU3kV6_6JXmvEgRR3JSiLy"
+        },
+        {
+          "id": "SNB002_Set03",
+          "title": "Boyama Nesne Konturları (İleri)",
+          "tier": "v2",
+          "driveId": "1RQ-VpXfKpk5XImRFVc4sHt7y_u-V7SIa",
+          "driveName": "Voxber_SNB_002_SNB002_Set03_Boyama_Nesne_Konturlari_Ileri.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_a5bf24588f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1RQ-VpXfKpk5XImRFVc4sHt7y_u-V7SIa/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1RQ-VpXfKpk5XImRFVc4sHt7y_u-V7SIa"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.029",
+      "name": "Telaffuz",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED029_Set01",
+          "title": "Telaffuz Dudak ve Geniz Sesleri (b,p,m,f,v)",
+          "tier": "v2",
+          "driveId": "13tAVnxtqED8FmQOBwnZ03xbiEdhyID15",
+          "driveName": "Voxber_IED_029_IED029_Set01_Telaffuz_Dudak_ve_Geniz_Sesleri_b_p_m_f_v.pdf",
+          "sizeMb": 3.58,
+          "thumbUrl": "./thumbnails/thumb_2d9cf79076.webp",
+          "previewUrl": "https://drive.google.com/file/d/13tAVnxtqED8FmQOBwnZ03xbiEdhyID15/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=13tAVnxtqED8FmQOBwnZ03xbiEdhyID15"
+        },
+        {
+          "id": "IED029_Set02",
+          "title": "Telaffuz Diş ve Dişeti Sesleri (d,t,n,l,r,s,z,c,ç,ş)",
+          "tier": "v2",
+          "driveId": "12KCocSgSFkDSrG5Zach1HxPw2qltHNEU",
+          "driveName": "Voxber_IED_029_IED029_Set02_Telaffuz_Dis_ve_Diseti_Sesleri_d_t_n_l_r_s_z_c_c.pdf",
+          "sizeMb": 3.05,
+          "thumbUrl": "./thumbnails/thumb_576fe80a57.webp",
+          "previewUrl": "https://drive.google.com/file/d/12KCocSgSFkDSrG5Zach1HxPw2qltHNEU/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=12KCocSgSFkDSrG5Zach1HxPw2qltHNEU"
+        },
+        {
+          "id": "IED029_Set03",
+          "title": "Telaffuz Damak ve Gırtlak Sesleri (k,g,h,y)",
+          "tier": "v2",
+          "driveId": "1CuZklB5nfHFmAmUbwueozO8Y9VKpbHMV",
+          "driveName": "Voxber_IED_029_IED029_Set03_Telaffuz_Damak_ve_Girtlak_Sesleri_k_g_h_y.pdf",
+          "sizeMb": 3.49,
+          "thumbUrl": "./thumbnails/thumb_38d077ac5c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1CuZklB5nfHFmAmUbwueozO8Y9VKpbHMV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1CuZklB5nfHFmAmUbwueozO8Y9VKpbHMV"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "STB.016",
+      "name": "Ses Taklit Etme",
+      "domain": "Ses Taklit Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "STB016_Set01",
+          "title": "Ses Taklit Hayvan Yansıma Sesleri Set 1",
+          "tier": "v2",
+          "driveId": "1B4Tu-NOhR-y4z5tUYuoBImXyqMBnXvnc",
+          "driveName": "Voxber_STB_016_STB016_Set01_Ses_Taklit_Hayvan_Yansima_Sesleri_Set_1.pdf",
+          "sizeMb": 3.15,
+          "thumbUrl": "./thumbnails/thumb_b036eb3eac.webp",
+          "previewUrl": "https://drive.google.com/file/d/1B4Tu-NOhR-y4z5tUYuoBImXyqMBnXvnc/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1B4Tu-NOhR-y4z5tUYuoBImXyqMBnXvnc"
+        },
+        {
+          "id": "STB016_Set02",
+          "title": "Ses Taklit Taşıt ve Nesne Sesleri Set 2",
+          "tier": "v2",
+          "driveId": "1NCn60smhb8Ajpq8Nv_Ly5oMMvo_xoq00",
+          "driveName": "Voxber_STB_016_STB016_Set02_Ses_Taklit_Tasit_ve_Nesne_Sesleri_Set_2.pdf",
+          "sizeMb": 3.34,
+          "thumbUrl": "./thumbnails/thumb_fd1c254d23.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NCn60smhb8Ajpq8Nv_Ly5oMMvo_xoq00/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NCn60smhb8Ajpq8Nv_Ly5oMMvo_xoq00"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "STB.017",
+      "name": "Sözcük Taklit Etme",
+      "domain": "Ses Taklit Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "STB017_Set01",
+          "title": "Sözcük Taklit Temel Kelimeler Set 1",
+          "tier": "v2",
+          "driveId": "1Sd55Ll-rsIm-dgfioCQQBamOf85QXtaI",
+          "driveName": "Voxber_STB_017_STB017_Set01_Sozcuk_Taklit_Temel_Kelimeler_Set_1.pdf",
+          "sizeMb": 0.37,
+          "thumbUrl": "./thumbnails/thumb_d0c4917c7f.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Sd55Ll-rsIm-dgfioCQQBamOf85QXtaI/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Sd55Ll-rsIm-dgfioCQQBamOf85QXtaI"
+        },
+        {
+          "id": "STB017_Set02",
+          "title": "Sözcük Taklit Temel Kelimeler Set 2",
+          "tier": "v2",
+          "driveId": "1vOcGYyiPJ9i7tKzr_xUya51fpDYVrpJt",
+          "driveName": "Voxber_STB_017_STB017_Set02_Sozcuk_Taklit_Temel_Kelimeler_Set_2.pdf",
+          "sizeMb": 0.31,
+          "thumbUrl": "./thumbnails/thumb_2967500592.webp",
+          "previewUrl": "https://drive.google.com/file/d/1vOcGYyiPJ9i7tKzr_xUya51fpDYVrpJt/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1vOcGYyiPJ9i7tKzr_xUya51fpDYVrpJt"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SZE.011",
+      "name": "Kutu Oyunu Oynama",
+      "domain": "Serbest Zaman ve Oyun Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "SZE011_Set01",
+          "title": "Kutu Oyunu Yol Panosu ve Piyon/Zar",
+          "tier": "v2",
+          "driveId": "1Z1kzyizUgOf-SqlWamAFYX2R7T4dhGqe",
+          "driveName": "Voxber_SZE_011_SZE011_Set01_Kutu_Oyunu_Yol_Panosu_ve_Piyon_Zar.pdf",
+          "sizeMb": 0.01,
+          "thumbUrl": "./thumbnails/thumb_9bf190a46e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1Z1kzyizUgOf-SqlWamAFYX2R7T4dhGqe/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1Z1kzyizUgOf-SqlWamAFYX2R7T4dhGqe"
+        },
+        {
+          "id": "SZE011_Set02",
+          "title": "Kutu Oyunu 3x3 Resimli Tombala ve Eşleme",
+          "tier": "v2",
+          "driveId": "1LKEWOqksyMm2r1tdFTpTIIzoZACMm-_j",
+          "driveName": "Voxber_SZE_011_SZE011_Set02_Kutu_Oyunu_3x3_Resimli_Tombala_ve_Esleme.pdf",
+          "sizeMb": 0.75,
+          "thumbUrl": "./thumbnails/thumb_31e1a49f2e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LKEWOqksyMm2r1tdFTpTIIzoZACMm-_j/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LKEWOqksyMm2r1tdFTpTIIzoZACMm-_j"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "YTB.025",
+      "name": "Çok Basamaklı Yönergeleri Takip Etme",
+      "domain": "Yönerge Takip Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "YTB025_Set01",
+          "title": "Çok Basamaklı Yönerge 2 Basamaklı (Orta)",
+          "tier": "v2",
+          "driveId": "1BUMhoDQ4fd_oMSfsODbNGptetS8Vv7Hb",
+          "driveName": "Voxber_YTB_025_YTB025_Set01_Cok_Basamakli_Yonerge_2_Basamakli_Orta.pdf",
+          "sizeMb": 2.93,
+          "thumbUrl": "./thumbnails/thumb_a9145be708.webp",
+          "previewUrl": "https://drive.google.com/file/d/1BUMhoDQ4fd_oMSfsODbNGptetS8Vv7Hb/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1BUMhoDQ4fd_oMSfsODbNGptetS8Vv7Hb"
+        },
+        {
+          "id": "YTB025_Set02",
+          "title": "Çok Basamaklı Yönerge 3 Basamaklı (İleri)",
+          "tier": "v2",
+          "driveId": "1SIWn5XIy__TZ6MdWgT6EVF0Ky8JNvvac",
+          "driveName": "Voxber_YTB_025_YTB025_Set02_Cok_Basamakli_Yonerge_3_Basamakli_Ileri.pdf",
+          "sizeMb": 2.89,
+          "thumbUrl": "./thumbnails/thumb_b793b13170.webp",
+          "previewUrl": "https://drive.google.com/file/d/1SIWn5XIy__TZ6MdWgT6EVF0Ky8JNvvac/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1SIWn5XIy__TZ6MdWgT6EVF0Ky8JNvvac"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "YTB.032",
+      "name": "Koşullu Yönergeleri Takip Etme",
+      "domain": "Yönerge Takip Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "YTB032_Set01",
+          "title": "Koşullu Yönergeleri Takip Etme Set 1",
+          "tier": "v2",
+          "driveId": "1ApKsaJ7jHzVkDqXoYllDZZsQo65zNV3A",
+          "driveName": "Voxber_YTB_032_YTB032_Set01_Kosullu_Yonergeleri_Takip_Etme_Set_1.pdf",
+          "sizeMb": 2.97,
+          "thumbUrl": "./thumbnails/thumb_6aa3d71f03.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ApKsaJ7jHzVkDqXoYllDZZsQo65zNV3A/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ApKsaJ7jHzVkDqXoYllDZZsQo65zNV3A"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.135",
+      "name": "İstek Bildirme (İpuçlu)",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "Tam A4 + 5.0x5.0",
+      "sets": [
+        {
+          "id": "IED135_Set01",
+          "title": "İstek Bildirme (İpuçlu) Panosu ve Kartları",
+          "tier": "v2",
+          "driveId": "1aFLzLGnrjdPy3JZ8Stt0rwi_HJCblIF6",
+          "driveName": "Voxber_IED_135_IED135_Set01_Istek_Bildirme_Ipuclu_Panosu_ve_Kartlari.pdf",
+          "sizeMb": 0.32,
+          "thumbUrl": "./thumbnails/thumb_34d71f8a0e.webp",
+          "previewUrl": "https://drive.google.com/file/d/1aFLzLGnrjdPy3JZ8Stt0rwi_HJCblIF6/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1aFLzLGnrjdPy3JZ8Stt0rwi_HJCblIF6"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.136",
+      "name": "İstek Bildirme (İpuçsuz)",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "Tam A4 + 5.0x5.0",
+      "sets": [
+        {
+          "id": "IED136_Set01",
+          "title": "İstek Bildirme (İpuçsuz) Seçim Panosu",
+          "tier": "v2",
+          "driveId": "1y6RoQWYMgr5vHQrrK4gMy_iotBLxy_YM",
+          "driveName": "Voxber_IED_136_IED136_Set01_Istek_Bildirme_Ipucsuz_Secim_Panosu.pdf",
+          "sizeMb": 0.38,
+          "thumbUrl": "./thumbnails/thumb_8e35f1a53c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1y6RoQWYMgr5vHQrrK4gMy_iotBLxy_YM/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1y6RoQWYMgr5vHQrrK4gMy_iotBLxy_YM"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "270.004",
+      "name": "İstek Belirtme (İPUÇLU)",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "Tam A4 + 5.0x5.0",
+      "sets": [
+        {
+          "id": "270004_Set01",
+          "title": "İstek Belirtme (İpuçlu) Pano ve Kartları",
+          "tier": "v2",
+          "driveId": "1n34jmykK7BM69LHuErh2J7ApUCZqAVnV",
+          "driveName": "Voxber_270_004_270004_Set01_Istek_Belirtme_Ipuclu_Pano_ve_Kartlari.pdf",
+          "sizeMb": 0.22,
+          "thumbUrl": "./thumbnails/thumb_445605c5c2.webp",
+          "previewUrl": "https://drive.google.com/file/d/1n34jmykK7BM69LHuErh2J7ApUCZqAVnV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1n34jmykK7BM69LHuErh2J7ApUCZqAVnV"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "ADB.102",
+      "name": "Eylem Dramatize Etme",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB102_Set01",
+          "title": "Eylem Dramatize Etme 1 (Su İçme, Elma Yeme, Uyuma, El Yıkama)",
+          "tier": "v2",
+          "driveId": "1v4YAlAiuJX_TH3vA0_PSb11i0nY54N6G",
+          "driveName": "Voxber_ADB_102_ADB102_Set01_Eylem_Dramatize_Etme_1_Su_Icme_Elma_Yeme_Uyuma_E.pdf",
+          "sizeMb": 4.56,
+          "thumbUrl": "./thumbnails/thumb_bed5cf33ac.webp",
+          "previewUrl": "https://drive.google.com/file/d/1v4YAlAiuJX_TH3vA0_PSb11i0nY54N6G/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1v4YAlAiuJX_TH3vA0_PSb11i0nY54N6G"
+        },
+        {
+          "id": "ADB102_Set02",
+          "title": "Eylem Dramatize Etme 2 (Koşma, Zıplama, Kitap Okuma, Top Atma)",
+          "tier": "v2",
+          "driveId": "1gdFIzmgmXfnXyuN44knRET3PIopixGzA",
+          "driveName": "Voxber_ADB_102_ADB102_Set02_Eylem_Dramatize_Etme_2_Kosma_Ziplama_Kitap_Okuma.pdf",
+          "sizeMb": 3.65,
+          "thumbUrl": "./thumbnails/thumb_0f6ddac51d.webp",
+          "previewUrl": "https://drive.google.com/file/d/1gdFIzmgmXfnXyuN44knRET3PIopixGzA/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1gdFIzmgmXfnXyuN44knRET3PIopixGzA"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SZE.052",
+      "name": "Etkinlik Çizelgesi Takip Ederek Lego'dan Model Yapma",
+      "domain": "Serbest Zaman ve Oyun Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "SZE052_Set01",
+          "title": "Lego Model Çizelgesi (Ev, Araba, Uçak)",
+          "tier": "v2",
+          "driveId": "1rUyxFVguc0h0qgfUH7O7xg3_alZ_4i6e",
+          "driveName": "Voxber_SZE_052_SZE052_Set01_Lego_Model_Cizelgesi_Ev_Araba_Ucak.pdf",
+          "sizeMb": 0.02,
+          "thumbUrl": "./thumbnails/thumb_75547608e9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1rUyxFVguc0h0qgfUH7O7xg3_alZ_4i6e/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1rUyxFVguc0h0qgfUH7O7xg3_alZ_4i6e"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EV.TK.1-00007",
+      "name": "Etkinlik Çizelgesini Takip Etme: Harf, Sayı ya da Resim İpucu Kullanma (Ev programı)",
+      "domain": "Etkinlik Çizelgesi Becerileri",
+      "cardSizeCm": "Tam A4 + 4.5x4.5",
+      "sets": [
+        {
+          "id": "EVTK007_Set01",
+          "title": "Ev Programı Sayı ve Harf İpuçlu Çizelge",
+          "tier": "v2",
+          "driveId": "1NgW15rwMUP-SE3tdP-Dxh4kIipLjyVQJ",
+          "driveName": "Voxber_EV_TK_1_00007_EVTK007_Set01_Ev_Programi_Sayi_ve_Harf_Ipuclu_Cizelge.pdf",
+          "sizeMb": 4.56,
+          "thumbUrl": "./thumbnails/thumb_b13ac4c2db.webp",
+          "previewUrl": "https://drive.google.com/file/d/1NgW15rwMUP-SE3tdP-Dxh4kIipLjyVQJ/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1NgW15rwMUP-SE3tdP-Dxh4kIipLjyVQJ"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.176",
+      "name": "Genel Bilgi Sorularını Cevaplama",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED176_Set01",
+          "title": "Genel Bilgi 4 Mevsim Kartları (İlkbahar, Yaz, Sonbahar, Kış)",
+          "tier": "v2",
+          "driveId": "1pikRGVbcwyPlrrdCcV2o9jee6OrsmUu0",
+          "driveName": "Voxber_IED_176_IED176_Set01_Genel_Bilgi_4_Mevsim_Kartlari_Ilkbahar_Yaz_Sonba.pdf",
+          "sizeMb": 16.37,
+          "thumbUrl": "./thumbnails/thumb_19bfe351f0.webp",
+          "previewUrl": "https://drive.google.com/file/d/1pikRGVbcwyPlrrdCcV2o9jee6OrsmUu0/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1pikRGVbcwyPlrrdCcV2o9jee6OrsmUu0"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "MTB.020",
+      "name": "Oral Motor Taklit",
+      "domain": "Motor Taklit Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "MTB020_Set01",
+          "title": "Oral Motor Taklit (Dil Çıkarma, Dudak Büzme, Yanak Şişirme, Mum Üfleme)",
+          "tier": "v2",
+          "driveId": "1ZJod2lnBV61H3teYwfRv5m4ffnUhJ_5u",
+          "driveName": "Voxber_MTB_020_MTB020_Set01_Oral_Motor_Taklit_Dil_Cikarma_Dudak_Buzme_Yanak_.pdf",
+          "sizeMb": 6.74,
+          "thumbUrl": "./thumbnails/thumb_341a68e6c9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ZJod2lnBV61H3teYwfRv5m4ffnUhJ_5u/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZJod2lnBV61H3teYwfRv5m4ffnUhJ_5u"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.111",
+      "name": "Selam Verme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED111_Set01",
+          "title": "Selam Verme (Merhaba, Günaydın, Hoşçakal, El Sıkışma)",
+          "tier": "v2",
+          "driveId": "1gmxKSvzWspO-Xfe2hm6pDVx2qxp_o9zT",
+          "driveName": "Voxber_IED_111_IED111_Set01_Selam_Verme_Merhaba_Gunaydin_Hoscakal_El_Sikisma.pdf",
+          "sizeMb": 12.02,
+          "thumbUrl": "./thumbnails/thumb_0c5d6528af.webp",
+          "previewUrl": "https://drive.google.com/file/d/1gmxKSvzWspO-Xfe2hm6pDVx2qxp_o9zT/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1gmxKSvzWspO-Xfe2hm6pDVx2qxp_o9zT"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.019",
+      "name": "Mantık Sorularına Cevap Verme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED019_Set01",
+          "title": "Mantık Sorularına Cevap Verme Set 1 (Karda Tişört ve Kırık Şemsiye)",
+          "tier": "v2",
+          "driveId": "19bDJW-djeW436Hy_mFuRVtjwm6sKw3Ea",
+          "driveName": "Voxber_IED_019_IED019_Set01_Mantik_Sorularina_Cevap_Verme_Set_1_Karda_Tisort.pdf",
+          "sizeMb": 26.07,
+          "thumbUrl": "./thumbnails/thumb_2f23afbed7.webp",
+          "previewUrl": "https://drive.google.com/file/d/19bDJW-djeW436Hy_mFuRVtjwm6sKw3Ea/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19bDJW-djeW436Hy_mFuRVtjwm6sKw3Ea"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.023",
+      "name": "Hikaye Kitabı Hakkında Sohbet Etme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED023_Set01",
+          "title": "Hikaye Kitabı Hakkında Sohbet Etme Set 1 (Orman Pikniği ve Yelkenli)",
+          "tier": "v2",
+          "driveId": "1diMKE5tH6rxscSLQPGieuLkX7eJNQwWO",
+          "driveName": "Voxber_IED_023_IED023_Set01_Hikaye_Kitabi_Hakkinda_Sohbet_Etme_Set_1_Orman_P.pdf",
+          "sizeMb": 26.04,
+          "thumbUrl": "./thumbnails/thumb_c68d74c38c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1diMKE5tH6rxscSLQPGieuLkX7eJNQwWO/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1diMKE5tH6rxscSLQPGieuLkX7eJNQwWO"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SOBE KONUŞMA KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/3KKckzlv1Mw76C9U4wTKhAgNij0bEGU0zZDjHJrP.pdf"
+        },
+        {
+          "title": "SOBE SES KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/sKXdU5HYoQHa0lQXEcylIcbwtfYbrWAYuiZvtplc.pdf"
+        },
+        {
+          "title": "SOHBET KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/ygy8lIDapYU5Bultmp23yXl1B5Ti8iHunDUR0uNa.pdf"
+        }
+      ]
+    },
+    {
+      "code": "İED.048",
+      "name": "Sohbet Başlatma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED048_Set01",
+          "title": "Sohbet Başlatma Set 1 (Parkta Yeni Arkadaş ve Oyuncak Paylaşma)",
+          "tier": "v2",
+          "driveId": "1j_9w1es4wA_9H9eWeBmMBU7he9IQMjn-",
+          "driveName": "Voxber_IED_048_IED048_Set01_Sohbet_Baslatma_Set_1_Parkta_Yeni_Arkadas_ve_Oyu.pdf",
+          "sizeMb": 27.35,
+          "thumbUrl": "./thumbnails/thumb_b89d768e1c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1j_9w1es4wA_9H9eWeBmMBU7he9IQMjn-/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1j_9w1es4wA_9H9eWeBmMBU7he9IQMjn-"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.055",
+      "name": "Bir Konu Hakkında Sohbet Etme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "IED055_Set01",
+          "title": "Bir Konu Hakkında Sohbet Etme Set 1 (Hayvanat Bahçesi ve Kurabiye)",
+          "tier": "v2",
+          "driveId": "1z2sFigIwxuSuxOKnBOlW4sDn7hxhKimH",
+          "driveName": "Voxber_IED_055_IED055_Set01_Bir_Konu_Hakkinda_Sohbet_Etme_Set_1_Hayvanat_Bah.pdf",
+          "sizeMb": 26.79,
+          "thumbUrl": "./thumbnails/thumb_afc13a8c04.webp",
+          "previewUrl": "https://drive.google.com/file/d/1z2sFigIwxuSuxOKnBOlW4sDn7hxhKimH/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1z2sFigIwxuSuxOKnBOlW4sDn7hxhKimH"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SB.006",
+      "name": "Bekleme (Ayakta)",
+      "domain": "Sosyal Beceriler",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "SB006_Set01",
+          "title": "Bekleme (Ayakta) Görsel Destek Set 1 (Sıra ve Asansör)",
+          "tier": "v2",
+          "driveId": "1zIUCbR6dH7XAcFlPHciX_lfO3vuqyNNf",
+          "driveName": "Voxber_SB_006_SB006_Set01_Bekleme_Ayakta_Gorsel_Destek_Set_1_Sira_ve_Asans.pdf",
+          "sizeMb": 22.77,
+          "thumbUrl": "./thumbnails/thumb_1b6fc08edb.webp",
+          "previewUrl": "https://drive.google.com/file/d/1zIUCbR6dH7XAcFlPHciX_lfO3vuqyNNf/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1zIUCbR6dH7XAcFlPHciX_lfO3vuqyNNf"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "BEKLEME KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/uKNMQbxWrEQIyYTr4DjLydTjv1ocfB8lwGyU8HnE.pdf"
+        }
+      ]
+    },
+    {
+      "code": "SB.007",
+      "name": "Bekleme (Oturarak)",
+      "domain": "Sosyal Beceriler",
+      "cardSizeCm": "18.0x12.5",
+      "sets": [
+        {
+          "id": "SB007_Set01",
+          "title": "Bekleme (Oturarak) Görsel Destek Set 1 (Sınıf ve Salon)",
+          "tier": "v2",
+          "driveId": "1t9Pf1NLwvYMoLN5xDgOz1ZMMalIzYBN7",
+          "driveName": "Voxber_SB_007_SB007_Set01_Bekleme_Oturarak_Gorsel_Destek_Set_1_Sinif_ve_Sa.pdf",
+          "sizeMb": 23.94,
+          "thumbUrl": "./thumbnails/thumb_390ceb7850.webp",
+          "previewUrl": "https://drive.google.com/file/d/1t9Pf1NLwvYMoLN5xDgOz1ZMMalIzYBN7/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1t9Pf1NLwvYMoLN5xDgOz1ZMMalIzYBN7"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "BEKLEME KARTLARI",
+          "url": "https://www.sobe.org.tr/storage/files/uKNMQbxWrEQIyYTr4DjLydTjv1ocfB8lwGyU8HnE.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MTB.010",
+      "name": "Kalem Kullanarak Taklit Etme",
+      "domain": "Motor Taklit Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "MTB010_Set01",
+          "title": "Kalem Kullanarak Taklit Etme (Çizgi ve Şekil)",
+          "tier": "v2",
+          "driveId": "1EOvDTDJCQlkAzP7Gxc4zkFo-8Bfb3m_2",
+          "driveName": "Voxber_MTB_010_MTB010_Set01_Kalem_Kullanarak_Taklit_Etme_Cizgi_ve_Sekil.pdf",
+          "sizeMb": 0.0,
+          "thumbUrl": "./thumbnails/thumb_25372695f7.webp",
+          "previewUrl": "https://drive.google.com/file/d/1EOvDTDJCQlkAzP7Gxc4zkFo-8Bfb3m_2/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1EOvDTDJCQlkAzP7Gxc4zkFo-8Bfb3m_2"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "EMO.006",
+      "name": "Belirlenen Etkinlikle Meşgul Olma",
+      "domain": "Serbest Zaman ve Oyun Becerileri",
+      "cardSizeCm": "Tam A4 + 5.0x5.0",
+      "sets": [
+        {
+          "id": "EMO006_Set01",
+          "title": "Bağımsız Etkinlik Meşguliyet Panosu ve Kartları",
+          "tier": "v2",
+          "driveId": "1dO7Xz07WEMpo4jT2H7-eKH44eQsQxHPf",
+          "driveName": "Voxber_EMO_006_EMO006_Set01_Bagimsiz_Etkinlik_Mesguliyet_Panosu_ve_Kartlari.pdf",
+          "sizeMb": 0.17,
+          "thumbUrl": "./thumbnails/thumb_77119e7d07.webp",
+          "previewUrl": "https://drive.google.com/file/d/1dO7Xz07WEMpo4jT2H7-eKH44eQsQxHPf/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1dO7Xz07WEMpo4jT2H7-eKH44eQsQxHPf"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.221",
+      "name": "Sıralı Etkileşim",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED221_Set01",
+          "title": "Sıralı Etkileşim (Sıra Panosu ve Sohbet Kartları) A",
+          "tier": "v2",
+          "driveId": "1-nY5kgUe225Jm77ogb1UrcLQugEAyrQO",
+          "driveName": "Voxber_IED_221_IED221_Set01_Sirali_Etkilesim_Sira_Panosu_ve_Sohbet_Kartlari_.pdf",
+          "sizeMb": 2.79,
+          "thumbUrl": "./thumbnails/thumb_c09577b65a.webp",
+          "previewUrl": "https://drive.google.com/file/d/1-nY5kgUe225Jm77ogb1UrcLQugEAyrQO/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1-nY5kgUe225Jm77ogb1UrcLQugEAyrQO"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.222",
+      "name": "Sıralı Etkileşim",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED222_Set01",
+          "title": "Sıralı Etkileşim (Sıra Panosu ve Sohbet Kartları) B",
+          "tier": "v2",
+          "driveId": "10GXNE43O3_y7WioOWfhr1Bs0lEIfThct",
+          "driveName": "Voxber_IED_222_IED222_Set01_Sirali_Etkilesim_Sira_Panosu_ve_Sohbet_Kartlari_.pdf",
+          "sizeMb": 2.86,
+          "thumbUrl": "./thumbnails/thumb_2423a9b86e.webp",
+          "previewUrl": "https://drive.google.com/file/d/10GXNE43O3_y7WioOWfhr1Bs0lEIfThct/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=10GXNE43O3_y7WioOWfhr1Bs0lEIfThct"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.217",
+      "name": "Ödülleri Hakkında Etkileşime Girme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "Tam A4 + 5.0x5.0",
+      "sets": [
+        {
+          "id": "IED217_Set01",
+          "title": "Ödül Seçim Panosu ve Kesimlik Kartlar",
+          "tier": "v2",
+          "driveId": "19Iu7HDeSY2pcPnpWQK5EICzZETcrZ5ZV",
+          "driveName": "Voxber_IED_217_IED217_Set01_Odul_Secim_Panosu_ve_Kesimlik_Kartlar.pdf",
+          "sizeMb": 0.37,
+          "thumbUrl": "./thumbnails/thumb_bf4e38a13a.webp",
+          "previewUrl": "https://drive.google.com/file/d/19Iu7HDeSY2pcPnpWQK5EICzZETcrZ5ZV/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=19Iu7HDeSY2pcPnpWQK5EICzZETcrZ5ZV"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.070",
+      "name": "Çizimi Hakkında Etkileşime Girme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "Tam A4",
+      "sets": [
+        {
+          "id": "IED070_Set01",
+          "title": "Çizimi Hakkında Etkileşime Girme Çerçevesi",
+          "tier": "v2",
+          "driveId": "1yyQzVkzVArfBgf9UFUqdF7A9WoZfFCWM",
+          "driveName": "Voxber_IED_070_IED070_Set01_Cizimi_Hakkinda_Etkilesime_Girme_Cercevesi.pdf",
+          "sizeMb": 2.68,
+          "thumbUrl": "./thumbnails/thumb_92a4f03f0c.webp",
+          "previewUrl": "https://drive.google.com/file/d/1yyQzVkzVArfBgf9UFUqdF7A9WoZfFCWM/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1yyQzVkzVArfBgf9UFUqdF7A9WoZfFCWM"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.264",
+      "name": "Bilgi Aktarma",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED264_Set01",
+          "title": "Bilgi Aktarma Kategori İpucu Kartları",
+          "tier": "v2",
+          "driveId": "1MTFJ_hPkE0BDZvknQazZj4cK9Hp9SjC-",
+          "driveName": "Voxber_IED_264_IED264_Set01_Bilgi_Aktarma_Kategori_Ipucu_Kartlari.pdf",
+          "sizeMb": 3.1,
+          "thumbUrl": "./thumbnails/thumb_25dae4a0d5.webp",
+          "previewUrl": "https://drive.google.com/file/d/1MTFJ_hPkE0BDZvknQazZj4cK9Hp9SjC-/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1MTFJ_hPkE0BDZvknQazZj4cK9Hp9SjC-"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.065",
+      "name": "Etkinlikleri Hakkında İletişime Girme",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED065_Set01",
+          "title": "Etkinlikleri Hakkında İletişime Girme Set 1",
+          "tier": "v2",
+          "driveId": "1LybLbiMtmQY89nwh45kRZsdTlX_KwBCu",
+          "driveName": "Voxber_IED_065_IED065_Set01_Etkinlikleri_Hakkinda_Iletisime_Girme_Set_1.pdf",
+          "sizeMb": 6.33,
+          "thumbUrl": "./thumbnails/thumb_d570ea1ed9.webp",
+          "previewUrl": "https://drive.google.com/file/d/1LybLbiMtmQY89nwh45kRZsdTlX_KwBCu/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1LybLbiMtmQY89nwh45kRZsdTlX_KwBCu"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "AE.007",
+      "name": "Akran Öğretimi",
+      "domain": "Akran Etkileşimi ve Oyun Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "AE007_Set01",
+          "title": "Akran Öğretimi Sıra ve Paylaşım Panosu",
+          "tier": "v2",
+          "driveId": "1jvk3vL1-dFNECSh2MG6wfKjenoip7pdo",
+          "driveName": "Voxber_AE_007_AE007_Set01_Akran_Ogretimi_Sira_ve_Paylasim_Panosu.pdf",
+          "sizeMb": 2.92,
+          "thumbUrl": "./thumbnails/thumb_05563e8a68.webp",
+          "previewUrl": "https://drive.google.com/file/d/1jvk3vL1-dFNECSh2MG6wfKjenoip7pdo/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1jvk3vL1-dFNECSh2MG6wfKjenoip7pdo"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "AE.030",
+      "name": "Akranıyla Oyun Oynama",
+      "domain": "Akran Etkileşimi ve Oyun Becerileri",
+      "cardSizeCm": "5.5x5.5",
+      "sets": [
+        {
+          "id": "AE030_Set01",
+          "title": "Akranıyla Oyun Oynama Eşleme Kartları",
+          "tier": "v2",
+          "driveId": "1cBy6UN9TJPni-RZGH26Z5onWtNapSmPB",
+          "driveName": "Voxber_AE_030_AE030_Set01_Akraniyla_Oyun_Oynama_Esleme_Kartlari.pdf",
+          "sizeMb": 2.86,
+          "thumbUrl": "./thumbnails/thumb_b17583441b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1cBy6UN9TJPni-RZGH26Z5onWtNapSmPB/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1cBy6UN9TJPni-RZGH26Z5onWtNapSmPB"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "AE.033",
+      "name": "Akran Öğretimi (Öğretmen)",
+      "domain": "Akran Etkileşimi ve Oyun Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "AE033_Set01",
+          "title": "Akran Öğretimi (Öğretmen Rolü) Kartları",
+          "tier": "v2",
+          "driveId": "1vDqHEZgNSqGiASn0LQaalyrUumsDpLsM",
+          "driveName": "Voxber_AE_033_AE033_Set01_Akran_Ogretimi_Ogretmen_Rolu_Kartlari.pdf",
+          "sizeMb": 3.0,
+          "thumbUrl": "./thumbnails/thumb_90ad3b6367.webp",
+          "previewUrl": "https://drive.google.com/file/d/1vDqHEZgNSqGiASn0LQaalyrUumsDpLsM/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1vDqHEZgNSqGiASn0LQaalyrUumsDpLsM"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "AE.034",
+      "name": "Akran Öğretimi (Öğrenci)",
+      "domain": "Akran Etkileşimi ve Oyun Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "AE034_Set01",
+          "title": "Akran Öğretimi (Öğrenci Rolü) Kartları",
+          "tier": "v2",
+          "driveId": "1ypC5qDAZWp1woXBdLERXutnElZRk9eR4",
+          "driveName": "Voxber_AE_034_AE034_Set01_Akran_Ogretimi_Ogrenci_Rolu_Kartlari.pdf",
+          "sizeMb": 3.14,
+          "thumbUrl": "./thumbnails/thumb_2fd5c29788.webp",
+          "previewUrl": "https://drive.google.com/file/d/1ypC5qDAZWp1woXBdLERXutnElZRk9eR4/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1ypC5qDAZWp1woXBdLERXutnElZRk9eR4"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "SZE.044",
+      "name": "Senaryolaştırılmış Oyun Oynama",
+      "domain": "Serbest Zaman ve Oyun Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "SZE044_Set01",
+          "title": "Senaryolaştırılmış Oyun (Evcilik Çay Saati ve Doktorculuk)",
+          "tier": "v2",
+          "driveId": "1RjajhgR-guGQlscfiH_JOgUhmp8kYP2t",
+          "driveName": "Voxber_SZE_044_SZE044_Set01_Senaryolastirilmis_Oyun_Evcilik_Cay_Saati_ve_Dok.pdf",
+          "sizeMb": 11.89,
+          "thumbUrl": "./thumbnails/thumb_c05d394fb8.webp",
+          "previewUrl": "https://drive.google.com/file/d/1RjajhgR-guGQlscfiH_JOgUhmp8kYP2t/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1RjajhgR-guGQlscfiH_JOgUhmp8kYP2t"
+        }
+      ],
+      "externalLinks": [
+        {
+          "title": "SENARYOLAŞTIRILMIŞ OYUN MATERYALLERİ",
+          "url": "https://www.sobe.org.tr/storage/files/0k1kZtur3czfifRTSruIUVFLOLbnxpyOSQOsQEoc.pdf"
+        },
+        {
+          "title": "SEMBOL PANOLARI",
+          "url": "https://www.sobe.org.tr/storage/files/Qyt16PDek0rSlP6153DgMaZDuxQDFMNicdGv1q8C.pdf"
+        },
+        {
+          "title": "SÖZCÜKLERİ YAKALA OYUNU",
+          "url": "https://www.sobe.org.tr/storage/files/bWO8AkSMZJEccMVkKE9N3WjYcbU42HRTknOcf1ah.pdf"
+        }
+      ]
+    },
+    {
+      "code": "ADB.067",
+      "name": "Şarkı, Dize ya da Cümle Tamamlama",
+      "domain": "Alıcı Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "ADB067_Set01",
+          "title": "Şarkı Dize Tamamlama (Kuş, Kırmızı Balık, Çiftlik, Arı)",
+          "tier": "v2",
+          "driveId": "1U5q6vtxJpANy1tG_I_Rc_3Pnv35WyFv7",
+          "driveName": "Voxber_ADB_067_ADB067_Set01_Sarki_Dize_Tamamlama_Kus_Kirmizi_Balik_Ciftlik_A.pdf",
+          "sizeMb": 13.56,
+          "thumbUrl": "./thumbnails/thumb_8659d42cca.webp",
+          "previewUrl": "https://drive.google.com/file/d/1U5q6vtxJpANy1tG_I_Rc_3Pnv35WyFv7/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1U5q6vtxJpANy1tG_I_Rc_3Pnv35WyFv7"
+        }
+      ],
+      "externalLinks": []
+    },
+    {
+      "code": "İED.172",
+      "name": "Sesli Oyun",
+      "domain": "İfade Edici Dil Becerileri",
+      "cardSizeCm": "8.5x8.5",
+      "sets": [
+        {
+          "id": "IED172_Set01",
+          "title": "Sesli Oyun (Araba, Telefon, Bebek, Tren)",
+          "tier": "v2",
+          "driveId": "1VnHMoCB1Ibcn2sD6YqZbtxlKEkOHeRnG",
+          "driveName": "Voxber_IED_172_IED172_Set01_Sesli_Oyun_Araba_Telefon_Bebek_Tren.pdf",
+          "sizeMb": 9.4,
+          "thumbUrl": "./thumbnails/thumb_561d30454b.webp",
+          "previewUrl": "https://drive.google.com/file/d/1VnHMoCB1Ibcn2sD6YqZbtxlKEkOHeRnG/preview",
+          "downloadUrl": "https://drive.google.com/uc?export=download&id=1VnHMoCB1Ibcn2sD6YqZbtxlKEkOHeRnG"
+        }
+      ],
+      "externalLinks": []
+    }
+  ],
+  "printPackages": [
+    {
+      "id": "01_Akran_Etkilesimi_ve_Oyun_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Akran Etkileşimi ve Oyun Becerileri",
+      "setCount": 4,
+      "totalPages": 12,
+      "sizeMb": 11.85,
+      "codes": [
+        "AE.007",
+        "AE.030",
+        "AE.033",
+        "AE.034"
+      ],
+      "driveId": "1YPpD-8rrBFI7wUX4pStpVuKht0otZnNd",
+      "thumbUrl": "./thumbnails/thumb_ca9d9d1fd7.webp",
+      "previewUrl": "https://drive.google.com/file/d/1YPpD-8rrBFI7wUX4pStpVuKht0otZnNd/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1YPpD-8rrBFI7wUX4pStpVuKht0otZnNd"
+    },
+    {
+      "id": "02_Alici_Dil_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Alıcı Dil Becerileri",
+      "setCount": 21,
+      "totalPages": 40,
+      "sizeMb": 24.32,
+      "codes": [
+        "ADB.005",
+        "ADB.019",
+        "ADB.022",
+        "ADB.024",
+        "ADB.067",
+        "ADB.077",
+        "ADB.088",
+        "ADB.102",
+        "ADB.104"
+      ],
+      "driveId": "1L8wzL2VY6fkUTMBhRWYPDwhu_FCDLnHH",
+      "thumbUrl": "./thumbnails/thumb_5950b104d8.webp",
+      "previewUrl": "https://drive.google.com/file/d/1L8wzL2VY6fkUTMBhRWYPDwhu_FCDLnHH/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1L8wzL2VY6fkUTMBhRWYPDwhu_FCDLnHH"
+    },
+    {
+      "id": "03_Alici_Dil_Becerileri_Eski_Fabrika_ADB_042.pdf",
+      "groupType": "alana_gore",
+      "title": "Alıcı Dil Becerileri (Eski Fabrika — ADB.042)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 11.19,
+      "codes": [
+        "ADB.042"
+      ],
+      "driveId": "19fjNLib83MG5DX-91mDtuMSMfYZdQVdI",
+      "thumbUrl": "./thumbnails/thumb_105fb00aee.webp",
+      "previewUrl": "https://drive.google.com/file/d/19fjNLib83MG5DX-91mDtuMSMfYZdQVdI/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=19fjNLib83MG5DX-91mDtuMSMfYZdQVdI"
+    },
+    {
+      "id": "04_Etkinlik_Cizelgesi_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Etkinlik Çizelgesi Becerileri",
+      "setCount": 6,
+      "totalPages": 19,
+      "sizeMb": 5.51,
+      "codes": [
+        "027",
+        "EC.011",
+        "EC.016",
+        "EC.029",
+        "EC.051",
+        "EV.TK.1-00007"
+      ],
+      "driveId": "1ai3LnbsNGmMRm9r5okWTjHLdWLBhtRGK",
+      "thumbUrl": "./thumbnails/thumb_3d202d16bc.webp",
+      "previewUrl": "https://drive.google.com/file/d/1ai3LnbsNGmMRm9r5okWTjHLdWLBhtRGK/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1ai3LnbsNGmMRm9r5okWTjHLdWLBhtRGK"
+    },
+    {
+      "id": "05_Esleme_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Eşleme Becerileri",
+      "setCount": 13,
+      "totalPages": 23,
+      "sizeMb": 3.61,
+      "codes": [
+        "EB.001",
+        "EB.004",
+        "EB.006",
+        "EB.043"
+      ],
+      "driveId": "1-Ur2XcK4AUHPhE3LjZn7__S55qaofra7",
+      "thumbUrl": "./thumbnails/thumb_f1c3aa9bc9.webp",
+      "previewUrl": "https://drive.google.com/file/d/1-Ur2XcK4AUHPhE3LjZn7__S55qaofra7/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1-Ur2XcK4AUHPhE3LjZn7__S55qaofra7"
+    },
+    {
+      "id": "06_Esleme_Becerileri_Eski_Fabrika_EB_008.pdf",
+      "groupType": "alana_gore",
+      "title": "Eşleme Becerileri (Eski Fabrika — EB.008)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 19.32,
+      "codes": [
+        "EB.008"
+      ],
+      "driveId": "1lYRrggYF_iNGwK-2M843g4eA61wXjoOt",
+      "thumbUrl": "./thumbnails/thumb_22076b5f3b.webp",
+      "previewUrl": "https://drive.google.com/file/d/1lYRrggYF_iNGwK-2M843g4eA61wXjoOt/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1lYRrggYF_iNGwK-2M843g4eA61wXjoOt"
+    },
+    {
+      "id": "07_Esleme_Becerileri_Eski_Fabrika_EB_022.pdf",
+      "groupType": "alana_gore",
+      "title": "Eşleme Becerileri (Eski Fabrika — EB.022)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 10.62,
+      "codes": [
+        "EB.022"
+      ],
+      "driveId": "1DIb-tZCNGXsqiW0JTTFrhbl1xqiUJT9M",
+      "thumbUrl": "./thumbnails/thumb_9df0d42215.webp",
+      "previewUrl": "https://drive.google.com/file/d/1DIb-tZCNGXsqiW0JTTFrhbl1xqiUJT9M/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1DIb-tZCNGXsqiW0JTTFrhbl1xqiUJT9M"
+    },
+    {
+      "id": "08_Esleme_Becerileri_Eski_Fabrika_EB_033.pdf",
+      "groupType": "alana_gore",
+      "title": "Eşleme Becerileri (Eski Fabrika — EB.033)",
+      "setCount": 20,
+      "totalPages": 81,
+      "sizeMb": 33.07,
+      "codes": [
+        "EB.033"
+      ],
+      "driveId": "1wH6DG_eXJLpgzd4yF-v55UhkfMq3c8Pe",
+      "thumbUrl": "./thumbnails/thumb_4dca24feaa.webp",
+      "previewUrl": "https://drive.google.com/file/d/1wH6DG_eXJLpgzd4yF-v55UhkfMq3c8Pe/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1wH6DG_eXJLpgzd4yF-v55UhkfMq3c8Pe"
+    },
+    {
+      "id": "09_Matematik_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Matematik Becerileri",
+      "setCount": 15,
+      "totalPages": 35,
+      "sizeMb": 40.32,
+      "codes": [
+        "MA.NI.1",
+        "MA.NU.1",
+        "MB.013",
+        "MB.039"
+      ],
+      "driveId": "12Deu3AluI0lSVXDiAZs0SReg7-rQTsZX",
+      "thumbUrl": "./thumbnails/thumb_b4ab37046b.webp",
+      "previewUrl": "https://drive.google.com/file/d/12Deu3AluI0lSVXDiAZs0SReg7-rQTsZX/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=12Deu3AluI0lSVXDiAZs0SReg7-rQTsZX"
+    },
+    {
+      "id": "10_Motor_Taklit_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Motor Taklit Becerileri",
+      "setCount": 2,
+      "totalPages": 5,
+      "sizeMb": 1.88,
+      "codes": [
+        "MTB.010",
+        "MTB.020"
+      ],
+      "driveId": "1DVX8LQamVw7dwG7bT01MSFB2winAs86T",
+      "thumbUrl": "./thumbnails/thumb_63e6e919bd.webp",
+      "previewUrl": "https://drive.google.com/file/d/1DVX8LQamVw7dwG7bT01MSFB2winAs86T/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1DVX8LQamVw7dwG7bT01MSFB2winAs86T"
+    },
+    {
+      "id": "11_Sanat_ve_Ince_Motor_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Sanat ve İnce Motor Becerileri",
+      "setCount": 9,
+      "totalPages": 13,
+      "sizeMb": 1.12,
+      "codes": [
+        "SNB.002",
+        "SNB.005",
+        "SNB.009"
+      ],
+      "driveId": "1-29fmbf2TiX-CnSI9zsUIrfQ1JV5-bzB",
+      "thumbUrl": "./thumbnails/thumb_6640696d9a.webp",
+      "previewUrl": "https://drive.google.com/file/d/1-29fmbf2TiX-CnSI9zsUIrfQ1JV5-bzB/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1-29fmbf2TiX-CnSI9zsUIrfQ1JV5-bzB"
+    },
+    {
+      "id": "12_Serbest_Zaman_ve_Oyun_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Serbest Zaman ve Oyun Becerileri",
+      "setCount": 9,
+      "totalPages": 20,
+      "sizeMb": 2.73,
+      "codes": [
+        "EMO.006",
+        "SZE.011",
+        "SZE.044",
+        "SZE.052",
+        "SZE.070"
+      ],
+      "driveId": "1E5nlhOmEvN18XoDCdxQCmRqz92SbB3yw",
+      "thumbUrl": "./thumbnails/thumb_a295173e04.webp",
+      "previewUrl": "https://drive.google.com/file/d/1E5nlhOmEvN18XoDCdxQCmRqz92SbB3yw/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1E5nlhOmEvN18XoDCdxQCmRqz92SbB3yw"
+    },
+    {
+      "id": "13_Ses_Taklit_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Ses Taklit Becerileri",
+      "setCount": 4,
+      "totalPages": 11,
+      "sizeMb": 6.8,
+      "codes": [
+        "STB.016",
+        "STB.017"
+      ],
+      "driveId": "1XSjEOe0ikKAWry0vl0ouyAR-WRHoYJ8r",
+      "thumbUrl": "./thumbnails/thumb_19b1be1295.webp",
+      "previewUrl": "https://drive.google.com/file/d/1XSjEOe0ikKAWry0vl0ouyAR-WRHoYJ8r/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1XSjEOe0ikKAWry0vl0ouyAR-WRHoYJ8r"
+    },
+    {
+      "id": "14_Sosyal_Beceriler.pdf",
+      "groupType": "alana_gore",
+      "title": "Sosyal Beceriler",
+      "setCount": 5,
+      "totalPages": 11,
+      "sizeMb": 11.39,
+      "codes": [
+        "SB.001",
+        "SB.006",
+        "SB.007"
+      ],
+      "driveId": "1kfM-B7NbryRc2iOq4wLYrwNvYRQEXsTz",
+      "thumbUrl": "./thumbnails/thumb_b243007d52.webp",
+      "previewUrl": "https://drive.google.com/file/d/1kfM-B7NbryRc2iOq4wLYrwNvYRQEXsTz/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1kfM-B7NbryRc2iOq4wLYrwNvYRQEXsTz"
+    },
+    {
+      "id": "15_Yazma_ve_Cizgi_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Yazma ve Çizgi Becerileri",
+      "setCount": 4,
+      "totalPages": 11,
+      "sizeMb": 6.34,
+      "codes": [
+        "YZB.015"
+      ],
+      "driveId": "1Xtx77c_quVQOiLZncwDP4tw56ZeVjxlQ",
+      "thumbUrl": "./thumbnails/thumb_e74da9556d.webp",
+      "previewUrl": "https://drive.google.com/file/d/1Xtx77c_quVQOiLZncwDP4tw56ZeVjxlQ/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1Xtx77c_quVQOiLZncwDP4tw56ZeVjxlQ"
+    },
+    {
+      "id": "16_Yonerge_Takip_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Yönerge Takip Becerileri",
+      "setCount": 3,
+      "totalPages": 7,
+      "sizeMb": 9.09,
+      "codes": [
+        "YTB.025",
+        "YTB.032"
+      ],
+      "driveId": "1T9atsmhQ6qVO72wy_tzGK1a9Ae1fUE_g",
+      "thumbUrl": "./thumbnails/thumb_a70b33ed31.webp",
+      "previewUrl": "https://drive.google.com/file/d/1T9atsmhQ6qVO72wy_tzGK1a9Ae1fUE_g/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1T9atsmhQ6qVO72wy_tzGK1a9Ae1fUE_g"
+    },
+    {
+      "id": "17_Ozbakim_ve_Gunluk_Yasam_Becerileri.pdf",
+      "groupType": "alana_gore",
+      "title": "Özbakım ve Günlük Yaşam Becerileri",
+      "setCount": 7,
+      "totalPages": 15,
+      "sizeMb": 19.59,
+      "codes": [
+        "GYB.024",
+        "GYB.067",
+        "ÖZB.026",
+        "ÖZB.030",
+        "ÖZB.050",
+        "ÖZB.085",
+        "ÖZB.102"
+      ],
+      "driveId": "13bbP41-XMXzrbcvkAZGcvuPnbGknqo3K",
+      "thumbUrl": "./thumbnails/thumb_cf2d542f94.webp",
+      "previewUrl": "https://drive.google.com/file/d/13bbP41-XMXzrbcvkAZGcvuPnbGknqo3K/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=13bbP41-XMXzrbcvkAZGcvuPnbGknqo3K"
+    },
+    {
+      "id": "18_Ifade_Edici_Dil_Becerileri_Cilt_1.pdf",
+      "groupType": "alana_gore",
+      "title": "İfade Edici Dil Becerileri (Cilt 1/2)",
+      "setCount": 52,
+      "totalPages": 121,
+      "sizeMb": 111.99,
+      "codes": [
+        "033",
+        "037",
+        "270.004",
+        "İED.029",
+        "İED.043",
+        "İED.060",
+        "İED.088",
+        "İED.111",
+        "İED.117",
+        "İED.135",
+        "İED.136",
+        "İED.144",
+        "İED.163",
+        "İED.176",
+        "İED.203",
+        "İED.229",
+        "İED.247",
+        "İED.268",
+        "İED.288",
+        "İED.289",
+        "İED.301",
+        "İED.304"
+      ],
+      "driveId": "1qb-GWGRK-ZqnKZ6AR6Iv4V3_qawhg-SM",
+      "thumbUrl": "./thumbnails/thumb_e63d8e1b86.webp",
+      "previewUrl": "https://drive.google.com/file/d/1qb-GWGRK-ZqnKZ6AR6Iv4V3_qawhg-SM/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1qb-GWGRK-ZqnKZ6AR6Iv4V3_qawhg-SM"
+    },
+    {
+      "id": "18_Ifade_Edici_Dil_Becerileri_Cilt_2.pdf",
+      "groupType": "alana_gore",
+      "title": "İfade Edici Dil Becerileri (Cilt 2/2)",
+      "setCount": 11,
+      "totalPages": 28,
+      "sizeMb": 38.08,
+      "codes": [
+        "İED.019",
+        "İED.023",
+        "İED.048",
+        "İED.055",
+        "İED.065",
+        "İED.070",
+        "İED.172",
+        "İED.217",
+        "İED.221",
+        "İED.222",
+        "İED.264"
+      ],
+      "driveId": "1ikdOH085Z6g7wtzGiNm53HNNzue5Cs9b",
+      "thumbUrl": "./thumbnails/thumb_6ec0aa0bb5.webp",
+      "previewUrl": "https://drive.google.com/file/d/1ikdOH085Z6g7wtzGiNm53HNNzue5Cs9b/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1ikdOH085Z6g7wtzGiNm53HNNzue5Cs9b"
+    },
+    {
+      "id": "01_Kesimlik_Kartlar_8_5x8_5cm_Cilt_1.pdf",
+      "groupType": "formata_gore",
+      "title": "Kesimlik Kartlar (8.5×8.5 cm) (Cilt 1/2)",
+      "setCount": 57,
+      "totalPages": 120,
+      "sizeMb": 61.56,
+      "codes": [
+        "037",
+        "ADB.022",
+        "ADB.024",
+        "ADB.088",
+        "ADB.104",
+        "EB.001",
+        "EB.004",
+        "EB.006",
+        "EB.043",
+        "MA.NI.1",
+        "MA.NU.1",
+        "MB.039",
+        "İED.029",
+        "İED.043",
+        "İED.088",
+        "İED.144",
+        "İED.163",
+        "İED.229",
+        "İED.247",
+        "İED.268",
+        "İED.301"
+      ],
+      "driveId": "1jbqCOLPWAzWIfh37m2TdZP0Zu-URs0Qz",
+      "thumbUrl": "./thumbnails/thumb_735eba6108.webp",
+      "previewUrl": "https://drive.google.com/file/d/1jbqCOLPWAzWIfh37m2TdZP0Zu-URs0Qz/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1jbqCOLPWAzWIfh37m2TdZP0Zu-URs0Qz"
+    },
+    {
+      "id": "01_Kesimlik_Kartlar_8_5x8_5cm_Cilt_2.pdf",
+      "groupType": "formata_gore",
+      "title": "Kesimlik Kartlar (8.5×8.5 cm) (Cilt 2/2)",
+      "setCount": 21,
+      "totalPages": 57,
+      "sizeMb": 47.25,
+      "codes": [
+        "ADB.067",
+        "ADB.102",
+        "AE.007",
+        "AE.033",
+        "AE.034",
+        "MTB.020",
+        "STB.016",
+        "STB.017",
+        "SZE.044",
+        "İED.029",
+        "İED.065",
+        "İED.111",
+        "İED.172",
+        "İED.176",
+        "İED.221",
+        "İED.222",
+        "İED.264"
+      ],
+      "driveId": "121rXDXRZ1hCwP-BlV20z9cmsRvcU-pyJ",
+      "thumbUrl": "./thumbnails/thumb_651e3de2ac.webp",
+      "previewUrl": "https://drive.google.com/file/d/121rXDXRZ1hCwP-BlV20z9cmsRvcU-pyJ/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=121rXDXRZ1hCwP-BlV20z9cmsRvcU-pyJ"
+    },
+    {
+      "id": "02_Yarim_A4_Detayli_Sahneler_18x12_5cm.pdf",
+      "groupType": "formata_gore",
+      "title": "Yarım A4 Detaylı Sahneler (18.0×12.5 cm)",
+      "setCount": 29,
+      "totalPages": 67,
+      "sizeMb": 116.25,
+      "codes": [
+        "033",
+        "ADB.005",
+        "ADB.077",
+        "SB.006",
+        "SB.007",
+        "İED.019",
+        "İED.023",
+        "İED.048",
+        "İED.055",
+        "İED.060",
+        "İED.203",
+        "İED.288",
+        "İED.289",
+        "İED.304"
+      ],
+      "driveId": "12Zc7Qpwpp786kNw3-XjiIWJTI2rlz7eU",
+      "thumbUrl": "./thumbnails/thumb_201a36436a.webp",
+      "previewUrl": "https://drive.google.com/file/d/12Zc7Qpwpp786kNw3-XjiIWJTI2rlz7eU/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=12Zc7Qpwpp786kNw3-XjiIWJTI2rlz7eU"
+    },
+    {
+      "id": "03_Tam_A4_Calisma_Yapraklari.pdf",
+      "groupType": "formata_gore",
+      "title": "Tam A4 Çalışma Yaprakları (Vektörel)",
+      "setCount": 25,
+      "totalPages": 44,
+      "sizeMb": 27.32,
+      "codes": [
+        "ADB.019",
+        "MB.013",
+        "MTB.010",
+        "SNB.002",
+        "SNB.005",
+        "SNB.009",
+        "YTB.025",
+        "YTB.032",
+        "YZB.015",
+        "İED.070"
+      ],
+      "driveId": "159xy0U6fERIPHdhmhEaZ9H8mpg4e5kCP",
+      "thumbUrl": "./thumbnails/thumb_90917d02b0.webp",
+      "previewUrl": "https://drive.google.com/file/d/159xy0U6fERIPHdhmhEaZ9H8mpg4e5kCP/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=159xy0U6fERIPHdhmhEaZ9H8mpg4e5kCP"
+    },
+    {
+      "id": "04_Cizelge_Yapboz_PECS_ve_Ozel_Kartlar.pdf",
+      "groupType": "formata_gore",
+      "title": "Çizelge, Yapboz, PECS ve Özel Ölçü Kartlar",
+      "setCount": 33,
+      "totalPages": 75,
+      "sizeMb": 29.35,
+      "codes": [
+        "027",
+        "270.004",
+        "AE.030",
+        "EC.011",
+        "EC.016",
+        "EC.029",
+        "EC.051",
+        "EMO.006",
+        "EV.TK.1-00007",
+        "GYB.024",
+        "GYB.067",
+        "SB.001",
+        "SZE.011",
+        "SZE.052",
+        "SZE.070",
+        "ÖZB.026",
+        "ÖZB.030",
+        "ÖZB.050",
+        "ÖZB.085",
+        "ÖZB.102",
+        "İED.117",
+        "İED.135",
+        "İED.136",
+        "İED.217"
+      ],
+      "driveId": "1AGk74_leju9vFx3wcGqqfUoiAqgSacWK",
+      "thumbUrl": "./thumbnails/thumb_69645f1361.webp",
+      "previewUrl": "https://drive.google.com/file/d/1AGk74_leju9vFx3wcGqqfUoiAqgSacWK/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1AGk74_leju9vFx3wcGqqfUoiAqgSacWK"
+    },
+    {
+      "id": "05_Eski_Fabrika_EB022_Resim_Esleme_6x6cm.pdf",
+      "groupType": "formata_gore",
+      "title": "Eski Fabrika — EB.022 Resim Eşleme (6.0×6.0 cm)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 10.62,
+      "codes": [
+        "EB.022"
+      ],
+      "driveId": "1-i1_dkVlKAFW_KIEWG8jBzJ8ZnnhRH5G",
+      "thumbUrl": "./thumbnails/thumb_eceac6545f.webp",
+      "previewUrl": "https://drive.google.com/file/d/1-i1_dkVlKAFW_KIEWG8jBzJ8ZnnhRH5G/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1-i1_dkVlKAFW_KIEWG8jBzJ8ZnnhRH5G"
+    },
+    {
+      "id": "06_Eski_Fabrika_ADB042_Resim_Ayirt_Etme_7x7cm.pdf",
+      "groupType": "formata_gore",
+      "title": "Eski Fabrika — ADB.042 Resim Ayırt Etme (7.0×7.0 cm)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 11.19,
+      "codes": [
+        "ADB.042"
+      ],
+      "driveId": "1MV7e2CJubWceCAsuLB6h0uKomTMDUJhw",
+      "thumbUrl": "./thumbnails/thumb_aa431402a7.webp",
+      "previewUrl": "https://drive.google.com/file/d/1MV7e2CJubWceCAsuLB6h0uKomTMDUJhw/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1MV7e2CJubWceCAsuLB6h0uKomTMDUJhw"
+    },
+    {
+      "id": "07_Eski_Fabrika_EB033_Siniflandirma_5x5cm.pdf",
+      "groupType": "formata_gore",
+      "title": "Eski Fabrika — EB.033 Sınıflandırma (5.0×5.0 cm + Kolaj)",
+      "setCount": 20,
+      "totalPages": 81,
+      "sizeMb": 33.07,
+      "codes": [
+        "EB.033"
+      ],
+      "driveId": "1GADaHfT7qNJREq_08BIR-x8glVFrWWEv",
+      "thumbUrl": "./thumbnails/thumb_cf2bd3837c.webp",
+      "previewUrl": "https://drive.google.com/file/d/1GADaHfT7qNJREq_08BIR-x8glVFrWWEv/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1GADaHfT7qNJREq_08BIR-x8glVFrWWEv"
+    },
+    {
+      "id": "08_Eski_Fabrika_EB008_Iliski_Kurma_6x6cm.pdf",
+      "groupType": "formata_gore",
+      "title": "Eski Fabrika — EB.008 İlişki Kurma (6.0×6.0 cm)",
+      "setCount": 20,
+      "totalPages": 41,
+      "sizeMb": 19.32,
+      "codes": [
+        "EB.008"
+      ],
+      "driveId": "14xKhK8NNkSobZX6yLLa_GPvxf2svRTjV",
+      "thumbUrl": "./thumbnails/thumb_6b84b5562f.webp",
+      "previewUrl": "https://drive.google.com/file/d/14xKhK8NNkSobZX6yLLa_GPvxf2svRTjV/preview",
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=14xKhK8NNkSobZX6yLLa_GPvxf2svRTjV"
+    }
+  ],
+  "labelsPdf": {
+    "id": "00_Sinif_Dolabi_ve_Kutu_Etiketleri.pdf",
+    "title": "Sınıf Dolabı, Kutu ve Zarf Etiketleri",
+    "totalPages": 12,
+    "sizeMb": 1.26,
+    "driveId": "1hYGg-e0j4VmdWYb6QVt90HTaLtCEpbS-",
+    "thumbUrl": "./thumbnails/thumb_49b432eab8.webp",
+    "previewUrl": "https://drive.google.com/file/d/1hYGg-e0j4VmdWYb6QVt90HTaLtCEpbS-/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1hYGg-e0j4VmdWYb6QVt90HTaLtCEpbS-"
+  }
+}
