@@ -1,19 +1,47 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
   ChevronRight,
-  Compass,
   Download,
   ExternalLink,
   Eye,
   FolderOpen,
   Layers,
+  Moon,
   Package,
+  PanelLeftClose,
+  PanelLeftOpen,
   Search,
+  Sun,
   Tag,
 } from 'lucide-react';
 import catalog from './data/publicCatalog.json';
+
+const LOGO_URL = `${import.meta.env.BASE_URL}voxber-logo.webp`;
+const THEME_KEY = 'voxber_theme';
+const SIDEBAR_KEY = 'voxber_sidebar_collapsed';
+
+function getInitialTheme() {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === 'light' || saved === 'dark') return saved;
+  } catch {
+    // ignore storage access errors
+  }
+  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
+  }
+  return 'light';
+}
+
+function getInitialSidebarCollapsed() {
+  try {
+    return localStorage.getItem(SIDEBAR_KEY) === 'true';
+  } catch {
+    return false;
+  }
+}
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('programs');
@@ -21,6 +49,35 @@ export default function App() {
   const [selectedDomain, setSelectedDomain] = useState('ALL');
   const [packageFilter, setPackageFilter] = useState('all');
   const [expandedCodes, setExpandedCodes] = useState(() => new Set());
+  const [theme, setTheme] = useState(getInitialTheme);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(getInitialSidebarCollapsed);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+    const themeColorMeta = document.querySelector('meta[name="theme-color"]:not([media])')
+      || document.querySelector('meta[name="theme-color"]');
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute('content', theme === 'dark' ? '#000000' : '#f2f2f7');
+    }
+  }, [theme]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(SIDEBAR_KEY, String(sidebarCollapsed));
+    } catch {
+      // ignore storage access errors
+    }
+  }, [sidebarCollapsed]);
+
+  const handleThemeChange = (nextTheme) => {
+    setTheme(nextTheme);
+    try {
+      localStorage.setItem(THEME_KEY, nextTheme);
+    } catch {
+      // ignore storage access errors
+    }
+  };
 
   const normalizedQuery = query.trim().toLocaleLowerCase('tr-TR');
 
@@ -82,20 +139,41 @@ export default function App() {
   };
 
   return (
-    <div className="hig-shell">
+    <div className={`hig-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
       {/* macOS-style Glass Sidebar (>= 900px) */}
-      <aside className="hig-sidebar glass-surface" aria-label="Gezinme Menüsü">
+      <aside
+        className={`hig-sidebar glass-surface ${sidebarCollapsed ? 'collapsed' : ''}`}
+        aria-label="Gezinme Menüsü"
+      >
         <div className="hig-sidebar-brand">
-          <div className="hig-brand-icon" aria-hidden="true">
-            <Compass size={18} />
+          <div className="hig-sidebar-brand-left">
+            <div className="hig-brand-icon" aria-hidden="true">
+              <img src={LOGO_URL} alt="" className="hig-brand-logo" />
+            </div>
+            <span className="hig-brand-name">{catalog.brand}</span>
           </div>
-          <span className="hig-brand-name">{catalog.brand}</span>
+          <button
+            type="button"
+            className="hig-icon-btn hig-sidebar-toggle"
+            aria-expanded={!sidebarCollapsed}
+            aria-label={sidebarCollapsed ? 'Kenar çubuğunu genişlet' : 'Kenar çubuğunu küçült'}
+            title={sidebarCollapsed ? 'Kenar çubuğunu genişlet' : 'Kenar çubuğunu küçült'}
+            onClick={() => setSidebarCollapsed((prev) => !prev)}
+          >
+            {sidebarCollapsed ? (
+              <PanelLeftOpen size={18} aria-hidden="true" />
+            ) : (
+              <PanelLeftClose size={18} aria-hidden="true" />
+            )}
+          </button>
         </div>
 
         <button
           type="button"
           className={`hig-sidebar-row ${activeTab === 'programs' && selectedDomain === 'ALL' ? 'active' : ''}`}
           aria-current={activeTab === 'programs' && selectedDomain === 'ALL' ? 'page' : undefined}
+          aria-label="Program Setleri"
+          title="Program Setleri"
           onClick={() => selectDomainAndShowPrograms('ALL')}
         >
           <span className="hig-sidebar-row-left">
@@ -109,6 +187,8 @@ export default function App() {
           type="button"
           className={`hig-sidebar-row ${activeTab === 'packages' ? 'active' : ''}`}
           aria-current={activeTab === 'packages' ? 'page' : undefined}
+          aria-label="Toplu Baskı"
+          title="Toplu Baskı"
           onClick={() => setActiveTab('packages')}
         >
           <span className="hig-sidebar-row-left">
@@ -118,39 +198,68 @@ export default function App() {
           <span className="hig-sidebar-count">{catalog.summary.packageCount}</span>
         </button>
 
-        <div className="hig-sidebar-section">Beceri Alanları</div>
-        {catalog.domains.map((dom) => {
-          const isCurrent = activeTab === 'programs' && selectedDomain === dom.name;
-          return (
-            <button
-              key={dom.name}
-              type="button"
-              className={`hig-sidebar-row ${isCurrent ? 'active' : ''}`}
-              aria-current={isCurrent ? 'page' : undefined}
-              onClick={() => selectDomainAndShowPrograms(dom.name)}
-              title={dom.name}
-            >
-              <span className="hig-sidebar-row-left">
-                <Layers size={16} aria-hidden="true" />
-                <span>{dom.name}</span>
-              </span>
-              <span className="hig-sidebar-count">{dom.programCount}</span>
-            </button>
-          );
-        })}
+        <div className="hig-sidebar-domains">
+          <div className="hig-sidebar-section">Beceri Alanları</div>
+          {catalog.domains.map((dom) => {
+            const isCurrent = activeTab === 'programs' && selectedDomain === dom.name;
+            return (
+              <button
+                key={dom.name}
+                type="button"
+                className={`hig-sidebar-row ${isCurrent ? 'active' : ''}`}
+                aria-current={isCurrent ? 'page' : undefined}
+                onClick={() => selectDomainAndShowPrograms(dom.name)}
+                title={dom.name}
+              >
+                <span className="hig-sidebar-row-left">
+                  <Layers size={16} aria-hidden="true" />
+                  <span>{dom.name}</span>
+                </span>
+                <span className="hig-sidebar-count">{dom.programCount}</span>
+              </button>
+            );
+          })}
+        </div>
       </aside>
 
       <div className="hig-main">
         {/* Sticky Glass Toolbar */}
         <header className="hig-toolbar glass-surface">
-          <div className="hig-brand">
-            <div className="hig-brand-icon" aria-hidden="true">
-              <Compass size={18} />
+          <div className="hig-toolbar-left">
+            <div className="hig-brand">
+              <div className="hig-brand-icon" aria-hidden="true">
+                <img src={LOGO_URL} alt="" className="hig-brand-logo" />
+              </div>
+              <span className="hig-brand-name">{catalog.brand}</span>
             </div>
-            <span className="hig-brand-name">{catalog.brand}</span>
           </div>
 
           <div className="hig-toolbar-actions">
+            <div className="hig-theme-switch" role="group" aria-label="Tema seçimi">
+              <button
+                type="button"
+                className={`hig-theme-opt ${theme === 'light' ? 'active' : ''}`}
+                aria-pressed={theme === 'light'}
+                aria-label="Açık tema"
+                title="Açık tema"
+                onClick={() => handleThemeChange('light')}
+              >
+                <Sun size={15} aria-hidden="true" />
+                <span>Açık</span>
+              </button>
+              <button
+                type="button"
+                className={`hig-theme-opt ${theme === 'dark' ? 'active' : ''}`}
+                aria-pressed={theme === 'dark'}
+                aria-label="Koyu tema"
+                title="Koyu tema"
+                onClick={() => handleThemeChange('dark')}
+              >
+                <Moon size={15} aria-hidden="true" />
+                <span>Koyu</span>
+              </button>
+            </div>
+
             <a
               className="hig-btn hig-btn-prominent"
               href={catalog.driveFolderUrl}

@@ -37,8 +37,47 @@
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --accent: #0a84ff;
+  --accent-fill: #0974df;
+  --accent-text: #3f9eff;
+  --red: #ff453a;
+  --red-fill: #d83b31;
+  --orange: #ffa056;
+  --green: #30d158;
+  --gray: #8e8e93;
+
+  --label: #ffffff;
+  --label-2: rgba(235, 235, 245, 0.6);
+  --label-3: rgba(235, 235, 245, 0.3);
+  --label-4: rgba(235, 235, 245, 0.16);
+  --placeholder: rgba(235, 235, 245, 0.6);
+  --separator: rgba(84, 84, 88, 0.6);
+
+  --bg: #000000;
+  --bg-2: #1c1c1e;
+  --bg-cell: #1c1c1e;
+  --bg-grouped: #000000;
+  --bg-elevated: #1c1c1e;
+
+  --fill: rgba(120, 120, 128, 0.36);
+  --fill-2: rgba(120, 120, 128, 0.24);
+
+  --segment-track: rgba(118, 118, 128, 0.24);
+  --segment-selected: #636366;
+
+  --glass-bg: rgba(30, 30, 32, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --accent: #0a84ff;
     --accent-fill: #0974df;
     --accent-text: #3f9eff;
@@ -79,8 +118,13 @@
     --label-3: rgba(60, 60, 67, 0.7);
     --separator: rgba(60, 60, 67, 0.7);
   }
+  :root[data-theme='dark'] {
+    --label-2: rgba(235, 235, 245, 0.85);
+    --label-3: rgba(235, 235, 245, 0.7);
+    --separator: rgba(235, 235, 245, 0.5);
+  }
   @media (prefers-color-scheme: dark) {
-    :root {
+    :root:not([data-theme='light']) {
       --label-2: rgba(235, 235, 245, 0.85);
       --label-3: rgba(235, 235, 245, 0.7);
       --separator: rgba(235, 235, 245, 0.5);
@@ -172,6 +216,13 @@ button {
   flex-wrap: wrap;
 }
 
+.hig-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
 .hig-brand {
   display: flex;
   align-items: center;
@@ -180,14 +231,21 @@ button {
 }
 
 .hig-brand-icon {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
-  background: var(--accent-fill);
-  color: #ffffff;
-  display: grid;
-  place-items: center;
+  overflow: hidden;
+  background: #0d1628;
+  border: 0.5px solid rgba(255, 255, 255, 0.14);
   flex-shrink: 0;
+  display: block;
+}
+
+.hig-brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .hig-brand-name {
@@ -202,8 +260,74 @@ button {
 .hig-toolbar-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   margin-left: auto;
+}
+
+.hig-icon-btn {
+  display: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: none;
+  background: var(--fill-2);
+  color: var(--label);
+  place-items: center;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.hig-icon-btn:hover {
+  background: var(--fill);
+}
+
+.hig-icon-btn:active {
+  transform: scale(0.95);
+}
+
+.hig-theme-switch {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 10px;
+  background: var(--segment-track);
+}
+
+.hig-theme-opt {
+  min-height: 34px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--label-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hig-theme-opt:hover {
+  color: var(--label);
+}
+
+.hig-theme-opt.active {
+  background: var(--segment-selected);
+  color: var(--label);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 539px) {
+  .hig-theme-opt {
+    padding: 0 9px;
+  }
+
+  .hig-theme-opt span {
+    display: none;
+  }
 }
 
 /* Buttons (Apple HIG: 44x44 min touch target on mobile, 14px radius, press feedback) */
@@ -659,16 +783,63 @@ button {
     top: 0;
     height: 100vh;
     overflow-y: auto;
+    overflow-x: hidden;
     padding: 16px;
     gap: 4px;
     border-right: 0.5px solid var(--separator);
+    transition: width 0.22s ease, padding 0.22s ease;
+  }
+
+  .hig-sidebar.collapsed {
+    width: 72px;
+    padding: 16px 12px;
+    align-items: center;
   }
 
   .hig-sidebar-brand {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 4px 14px;
+  }
+
+  .hig-sidebar-brand-left {
+    display: flex;
+    align-items: center;
     gap: 10px;
-    padding: 6px 8px 14px;
+    min-width: 0;
+  }
+
+  .hig-sidebar.collapsed .hig-sidebar-brand {
+    flex-direction: column;
+    padding: 4px 0 12px;
+    gap: 10px;
+  }
+
+  .hig-sidebar.collapsed .hig-brand-name,
+  .hig-sidebar.collapsed .hig-sidebar-section,
+  .hig-sidebar.collapsed .hig-sidebar-count,
+  .hig-sidebar.collapsed .hig-sidebar-row-left span,
+  .hig-sidebar.collapsed .hig-sidebar-domains {
+    display: none;
+  }
+
+  .hig-sidebar.collapsed .hig-sidebar-row {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .hig-icon-btn.hig-sidebar-toggle {
+    display: inline-grid;
+  }
+
+  .hig-sidebar-domains {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
   }
 
   .hig-sidebar-section {
@@ -733,9 +904,18 @@ button {
     display: none;
   }
 
+  .hig-shell.sidebar-collapsed .hig-toolbar .hig-brand {
+    display: flex;
+  }
+
   .hig-content {
     max-width: 960px;
     padding: 24px 28px 48px;
+    transition: max-width 0.22s ease;
+  }
+
+  .hig-shell.sidebar-collapsed .hig-content {
+    max-width: 1120px;
   }
 
   .hig-sets-grid {
